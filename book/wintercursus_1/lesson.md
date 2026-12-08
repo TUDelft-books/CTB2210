@@ -1,3 +1,3 @@
-# 14 december: Wintercursus krachtenmethode, verplaatsingenmethodes en matrixmethode
+# 14 december: Wintercursus
 
-In deze les herhaal je de krachtenmethode, verplaatsingenmethodes en matrixmethode voor statisch onbepaalde constructies.
+In deze les herhaal je statisch onbepaalde constructies.

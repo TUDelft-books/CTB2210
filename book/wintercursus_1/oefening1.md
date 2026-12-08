@@ -2,174 +2,170 @@
 ```{attributiongrey} Bronvermelding
 :class: attribution
 
-Deze pagina is aangepast van https://oit.tudelft.nl/CT1000/2025/week_7/session_1/intro.html
+Deze oefening is aangepast de [les van 19 oktober](https://oit.tudelft.nl/CT1000/2025/week_7/session_1/intro.html) van {cite:ts}`CT1000`
+
 
 ```
 ````
 
-# Begeleide oefening 1: Krachtenmethode en verplaatsingenmethode
+# Begeleide oefening 1: Krachtenmethode
 
 Gegeven is de volgende constructie:
 
 ```{figure} ./lesoefening1_data/constructie.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-
-Constructie
+:number:
+:figclass: sticky-margin
 ```
 
-:::::{exercise}
-:nonumber: true
+::::{question} Opgave
+:type: multiple-choice
+:variant: single-select
+:admonition:
+:class: exercise
+:nocaption:
 
-```{h5p} https://tudelft.h5p.com/content/1292761970500067547/embed
-```
-
-:::::
-
-::::{admonition} Oplossing
-:class: solution, dropdown
-
-Ja, want de constructie is open. Het wel of niet hebben van scharnieren beïnvloedt niet het verschil tussen uitwendige en inwendige statisch onbepaaldheid
+Is de graad van uitwendige statisch onbepaaldheid gelijk aan de graad inwendige statisch onbepaaldheid?
+---
+[x] Ja, want de constructie is open
+[ ] Ja, want de constructie bevat een scharnier
+> Het wel of niet hebben van scharnieren beïnvloedt niet het verschil tussen uitwendige en inwendige statisch onbepaaldheid
+[ ] Nee, want de constructie is gesloten
+> De constructie is open
+[ ] Nee, want de constructie bevat een scharnier
+> Het wel of niet hebben van scharnieren beïnvloedt niet het verschil tussen uitwendige en inwendige statisch onbepaaldheid
+---
 
 ::::
 
-:::::{exercise}
-:nonumber: true
+::::{question} Opgave
+:type: short-answer
+:variant: gaps
+:admonition:
+:class: exercise
+:nocaption:
 
-```{h5p} https://tudelft.h5p.com/content/1292761973993222987/embed
-```
+---
+M[5]
+M[2]
+M[7]
+^^^
+? Splits de constructie in alle vormvaste delen die ten opzichte van elkaar kunnen roteren als je de opleggingen zou weghalen. Teken het vrijlichaamsschema van deze scharnierende delen. Houd geen rekening met reductie van het aantal onbekenden en evenwichtsvergelijkingen van pendelstaven.
 
-:::::
-
-::::{admonition} Oplossing
-:class: solution, dropdown
-
-Er zijn 4 onbekende oplegreacties en 1 onbekende verbindingskrachten. Dat zijn 5 onbekende krachten in totaal.
-
-Als je 3 onbekende oplegreacties hebt geantwoord omdat je de horizontale oplegreactie bij B al hebt geëlimineerd is dat ook goed. Het aantal evenwichtsvergelijkingen is dan ook eentje minder
-::::
-
-:::::{exercise}
-:nonumber: true
-
-```{h5p} https://tudelft.h5p.com/content/1292761975857105107/embed
-```
-
-:::::
-
-::::{admonition} Oplossing
-:class: solution, dropdown
-
-Er zijn 4 evenwichtsvergelijkingen.
-
-Als je 3 hebt geantwoord omdat je deze al hebt gebruikt om de horizontale evenwichtsvergelijking bij B te elimineren is dat ook goed.
-::::
-
-:::::{exercise}
-:nonumber: true
-
-```{h5p} https://tudelft.h5p.com/content/1292761976954444857/embed
-```
-
-:::::
-
-::::{admonition} Oplossing
-:class: solution, dropdown
-
-De constructie is 1ste graads uitwendig statisch onbepaald
+Er zijn {gap} onbekende oplegreacties en {gap} onbekende verbindingskrachten. Dat zijn {gap} onbekende krachten in totaal.
+---
 
 ::::
 
-:::::{exercise}
-:nonumber: true
+::::{question} Opgave
+:type: short-answer
+:variant: gaps
+:admonition:
+:class: exercise
+:nocaption:
 
-Welke van de volgende statisch bepaalde systemen kan gebruikt worden voor toepassing van de krachtenmethode, en voor sommige systemen voor toepassing van de verplaatsingenmethode met statisch onbepaalde verplaatsingen?
+---
+M[6]
+^^^
+? Tel het evenwichtsvergelijkingen: 3 evenwichtsvergelijkingen per vormvaste deel van de constructie
 
-```{h5p} https://tudelft.h5p.com/content/1292761985601316837/embed
-```
+Er zijn {gap} evenwichtsvergelijkingen
+---
 
-:::::
+::::
 
-:::::::{admonition} Oplossing
-:class: solution, dropdown
+::::{question} Opgave
+:type: short-answer
+:variant: gaps
+:admonition:
+:class: exercise
+:nocaption:
 
-`````{tab-set}
-````{tab-item} Pendelstaaf doorgesneden net onder C
+---
+M[1]
+^^^
+? De graad van statisch onbepaaldheid is het aantal oplegreacties + verbindingskrachten - aantal evenwichtsvergelijkingen
 
+De constructie is {gap}ste/de graads uitwendig statisch onbepaald
+---
+
+::::
+
+::::{question} Opgave
+:variant: multiple-select
+:admonition:
+:class: exercise
+:nocaption:
+
+Welke van de volgende is geen optie om de constructie statisch bepaald te maken als je de constructie op wilt lossen? Sluit ook de gevallen uit waarvoor geen vergeet-me-nietjes zijn of de verplaatsingen relatief complex zijn.
+---
+[ ]
 ```{figure} ./lesoefening1_data/optie1.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
+:class: no-zoomies
 ```
-
-Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode of verplaatsingenmethode met statisch onbepaalde verplaatsingen.
-````
-
-````{tab-item} Horizontale oplegging bij D weggehaald
+> Dit is een statisch bepaalde constructie
+[x] 
 ```{figure} ./lesoefening1_data/optie2.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
+:class: no-zoomies
 ```
-
-Deze constructie is geen geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode, want de constructie is een mechanisme.
-````
-
-````{tab-item} Verticale oplegging bij D weggehaald
+[ ] 
 ```{figure} ./lesoefening1_data/optie3.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
+:class: no-zoomies
 ```
-
-Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode.
-````
-
-````{tab-item} Verticale oplegging bij B weggehaald
+> Dit is een statisch bepaalde constructie
+[x] 
 ```{figure} ./lesoefening1_data/optie4.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
+:class: no-zoomies
 ```
-
-Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode. Deze constructie is echter niet zo handig, omdat er geen vergeet-me-nietjes zijn voor ligger $ABC$
-````
-
-````{tab-item} Horizontale oplegging bij B weggehaald
+[x] 
 ```{figure} ./lesoefening1_data/optie5.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
+:class: no-zoomies
 ```
-
-Deze constructie is geen geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode, want de constructie is een mechanisme.
-````
-
-````{tab-item} Horizontale oplegging bij B weggehaald
+[ ] 
 ```{figure} ./lesoefening1_data/optie6.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
+:class: no-zoomies
 ```
-
-Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode.
-````
-
-````{tab-item} Scharnier toegevoegd tussen B en C
+> Dit is een statisch bepaalde constructie
+[ ] 
 ```{figure} ./lesoefening1_data/optie7.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
+:class: no-zoomies
 ```
-
-Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode of verplaatsingenmethode met statisch onbepaalde verplaatsingen.
-````
-
-````{tab-item} Scharnier toegevoegd tussen C en D
+> Dit is een statisch bepaalde constructie
+[x] 
 ```{figure} ./lesoefening1_data/optie8.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
+:class: no-zoomies
 ```
+---
 
-Deze constructie is geen geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode of verplaatsingenmethode met statisch onbepaalde verplaatsingen, want de constructie is een mechanisme.
-````
+::::
 
-`````
-
-:::::::
+```{hide-sticky-margin}
+```
 
 ## Krachtenmethode
 
@@ -178,7 +174,8 @@ Er wordt gekozen voor het volgende statisch bepaalde systeem:
 ```{figure} ./lesoefening1_data/statisch_onbepaald_krachtenmethode.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-Statistisch bepaalde constructie
+:number:
+:figclass: sticky-margin
 ```
 
 :::::{exercise}
