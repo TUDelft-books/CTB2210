@@ -25,6 +25,7 @@ Gegeven is de volgende constructie:
 :admonition:
 :class: exercise
 :nocaption:
+:showanswer:
 
 Is de graad van uitwendige statisch onbepaaldheid gelijk aan de graad inwendige statisch onbepaaldheid?
 ---
@@ -45,6 +46,7 @@ Is de graad van uitwendige statisch onbepaaldheid gelijk aan de graad inwendige 
 :admonition:
 :class: exercise
 :nocaption:
+:showanswer:
 
 ---
 M[5]
@@ -64,6 +66,7 @@ Er zijn {gap} onbekende oplegreacties en {gap} onbekende verbindingskrachten. Da
 :admonition:
 :class: exercise
 :nocaption:
+:showanswer:
 
 ---
 M[6]
@@ -81,6 +84,7 @@ Er zijn {gap} evenwichtsvergelijkingen
 :admonition:
 :class: exercise
 :nocaption:
+:showanswer:
 
 ---
 M[1]
@@ -97,6 +101,7 @@ De constructie is {gap}ste/de graads uitwendig statisch onbepaald
 :admonition:
 :class: exercise
 :nocaption:
+:showanswer:
 
 Welke van de volgende is geen optie om de constructie statisch bepaald te maken als je de constructie op wilt lossen? Sluit ook de gevallen uit waarvoor geen vergeet-me-nietjes zijn of de verplaatsingen relatief complex zijn.
 ---
@@ -178,15 +183,28 @@ Er wordt gekozen voor het volgende statisch bepaalde systeem:
 :figclass: sticky-margin
 ```
 
-:::::{exercise}
-:nonumber: true
+::::{question} Opgave
+:type: short-answer
+:variant: gaps
+:admonition:
+:class: exercise
+:nocaption:
+:showanswer:
 
-Los $w_{\rm{C}}^{\rm{BC}}$ en $w_{\rm{C}}^{\rm{CD}}$ op als functie $N_{\rm{CD}}$.
+---
+M[0.0005]
+M[-0.018]
+M[-0.004]
+M[0]
+^^^
+? Bepaal de $w_{\rm{C}}^{\rm{BC}}$ en $w_{\rm{C}}^{\rm{CD}}$ als functie van $N_{\rm{CD}}$, met $N_{\rm{CD}}$ in $\rm{kN}$ en $w$ in $\rm{m}$.
 
-```{h5p} https://tudelft.h5p.com/content/1292762000009609427/embed
-```
+- $w_{\rm{C}}^{\rm{BC}} \left( N_{\rm{CD}} \right) = $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot N_{\rm{CD}} + $ {gap} $\left(\rm{in} \, \rm{rad}\right)$
+- $w_{\rm{C}}^{\rm{CD}} \left( N_{\rm{CD}} \right) = $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot N_{\rm{CD}} + $ {gap} $\left(\rm{in} \, \rm{rad}\right)$
 
-:::::
+---
+
+::::
 
 :::::::{admonition} Oplossing
 :class: solution, dropdown
@@ -196,6 +214,7 @@ Het moment in $\rm{B}$ kan worden gevonden met behulp van evenwicht:
 ```{figure} lesoefening1_data/MB.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
 ```
 
 $$
@@ -207,6 +226,7 @@ Met vergeet-me-nietjes kan de rotatie van $\rm{B}$ worden gevonden:
 ```{figure} lesoefening1_data/AB.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
 ```
 
 $$
@@ -218,6 +238,7 @@ De verplaatsing van $\rm{C}$ kan worden gevonden door de rotatie van $\rm{B}$ ov
 ```{figure} lesoefening1_data/BCw.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
 ```
 
 $$
@@ -229,6 +250,7 @@ Voor het andere deel kan de verplaatsing van $\rm{C}$ worden gevonden met behulp
 ```{figure} lesoefening1_data/CD.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
+:number:
 ```
 
 $$
@@ -237,16 +259,24 @@ $$
 
 :::::::
 
+::::{question} Opgave
+:type: short-answer
+:variant: gaps
+:admonition:
+:class: exercise
+:nocaption:
+:showanswer:
 
-:::::{exercise}
-:nonumber: true
+---
+M[4]
+^^^
+? Los de vormveranderingsvoorwaarde op om $N_{\rm{BC}}$ te vinden.
 
-Los $N_{\rm{CD}}$ op.
+$N_{\rm{BC}}= $ {gap} $\rm{kN}$
 
-```{h5p} https://tudelft.h5p.com/content/1292772525099117437/embed
-```
+---
 
-:::::
+::::
 
 :::::::{admonition} Oplossing
 :class: solution, dropdown
