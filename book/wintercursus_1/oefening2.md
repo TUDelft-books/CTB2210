@@ -7,7 +7,7 @@ Deze pagina is aangepast van https://oit.tudelft.nl/CT1000/2025/week_8/session_1
 ```
 ````
 
-# Begeleide oefening 3: Stijfheidsinvloeden
+# Begeleide oefening 2: Verplaatsingenmethode en stijfheidsinvloeden
 
 Gegeven is de volgende constructie:
 

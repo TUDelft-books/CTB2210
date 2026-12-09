@@ -8,7 +8,7 @@ Deze oefening is aangepast de [les van 20 oktober](https://oit.tudelft.nl/CT1000
 ```
 ````
 
-# Begeleide oefening 2: Temperatuursinvloeden
+# Begeleide oefening 3: Krachtenmethode en temperatuursinvloeden
 
 Gegeven is de volgende constructie:
 
@@ -26,6 +26,155 @@ Gegeven is de volgende constructie:
 
 ```{figure-end}
 ```
+
+:::::{exercise}
+:nonumber: true
+
+```{h5p} https://tudelft.h5p.com/content/1292772401151751837/embed
+```
+
+:::::
+
+::::{admonition} Oplossing
+:class: solution, dropdown
+
+De constructie is open, dus de graad van uitwendige statisch onbepaaldheid is gelijk aan de graad van inwendige statisch onbepaaldheid.
+
+::::
+
+:::::{exercise}
+:nonumber: true
+
+```{h5p} https://tudelft.h5p.com/content/1292772402864340307/embed
+```
+
+:::::
+
+::::{admonition} Oplossing
+:class: solution, dropdown
+
+Er zijn 5 onbekende oplegreacties:
+
+```{figure} oefening1_data/stat_onbepaaldheid.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+
+Vrijlichaamsschema van de gehele constructie met 5 onbekende oplegreacties
+```
+
+::::
+
+:::::{exercise}
+:nonumber: true
+
+```{h5p} https://tudelft.h5p.com/content/1292772403342515597/embed
+```
+
+:::::
+
+::::{admonition} Oplossing
+:class: solution, dropdown
+
+Er zijn 3 evenwichtsvergelijkingen.
+
+::::
+
+:::::{exercise}
+:nonumber: true
+
+```{h5p} https://tudelft.h5p.com/content/1292772403877668617/embed
+```
+
+:::::
+
+::::{admonition} Oplossing
+:class: solution, dropdown
+
+De constructie is 2de graads statisch onbepaald.
+
+::::
+
+:::::{exercise}
+:nonumber: true
+
+Welke van de volgende statisch bepaalde systemen kan gebruikt worden voor toepassing van de krachtenmethode?
+
+```{h5p} https://tudelft.h5p.com/content/1292772408785381147/embed
+```
+
+:::::
+
+::::{admonition} Oplossing
+:class: solution, dropdown
+
+`````{tab-set}
+````{tab-item} Horizontale oplegging bij A weggehaald en scharnier toegevoegd bij C
+
+```{figure} ./oefening1_data/variant1.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+```
+
+Deze constructie is geen geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode want het is een mechanisme.
+````
+
+````{tab-item} Horizontale oplegging bij A en B weggehaald en rotatie vrijgemaakt bij B
+```{figure} ./oefening1_data/variant2.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+```
+
+Deze constructie is geen geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode, want hoewel de constructie tweedegraads statisch onbepaald is zijn er zelfs drie statisch onbepaalde krachten toegevoegd. Daarmee is deze constructie sowieso een mechanisme geworden.
+````
+
+````{tab-item} Scharnierende oplegging bij A weggehaald
+```{figure} ./oefening1_data/variant3.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+```
+
+Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode.
+````
+
+````{tab-item} Verticale en rotatie oplegging bij B weggehaald
+```{figure} ./oefening1_data/variant4.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+```
+
+Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode. Het is alleen geen hele handige constructie omdat we geen vergeet-me-nietjes hebben die de vervormingen van deze constructie beschrijven.
+````
+
+````{tab-item} Horizontale oplegging bij A weggehaald en rotatie vrijgemaakt bij B.
+```{figure} ./oefening1_data/variant5.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+```
+
+Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode. Het is alleen geen hele handige constructie omdat we geen vergeet-me-nietjes hebben die de vervormingen van deze constructie beschrijven.
+````
+
+````{tab-item} Verticale oplegging bij B weggehaald en scharnier toegevoegd bij C.
+```{figure} ./oefening1_data/variant6.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+```
+
+Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode.
+````
+
+````{tab-item} Scharnier toegevoegd bij C en rotatie vrijgemaakt in B
+```{figure} ./oefening1_data/variant7.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+```
+
+Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode, het is tevens de methode van hoekveranderingsvergelijkingen.
+````
+
+`````
+
+::::
 
 Welke wordt opgelost met de krachtenmethode met de volgende statisch bepaalde constructie:
 
@@ -207,7 +356,7 @@ MAP[0]
 
 ::::
 
-::::{admonition} Oplossing
+::::{admonition} Uitwerking
 :class: solution, dropdown
 
 $$
