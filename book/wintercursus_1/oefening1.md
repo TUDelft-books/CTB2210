@@ -176,11 +176,17 @@ Welke van de volgende is geen optie om de constructie statisch bepaald te maken 
 
 Er wordt gekozen voor het volgende statisch bepaalde systeem:
 
-```{figure} ./lesoefening1_data/statisch_onbepaald_krachtenmethode.svg
+```{figure-start} ./lesoefening1_data/statisch_onbepaald_krachtenmethode.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
 :number:
 :figclass: sticky-margin
+```
+
+- $EA = 1250 \, \rm{kN}$
+- $EI = 42 \, \rm{MNm^2}$
+
+```{figure-end}
 ```
 
 ::::{question} Opgave
@@ -230,7 +236,7 @@ Met vergeet-me-nietjes kan de rotatie van $\rm{B}$ worden gevonden:
 ```
 
 $$
-\varphi_{\rm{B}} = \cfrac{94.5 \cdot 4^3}{3 \cdot 420000} - \cfrac{N_{\rm{CD}} \cdot 4}{3 \cdot 420000} = \cfrac{3}{500} - \cfrac{N_{\rm{CD}}}{10500} \approx 0.006 - 9.52 \cdot 10^{-5} \cdot N_{\rm{CD}}
+\varphi_{\rm{B}} = \cfrac{94.5 \cdot 4^3}{24 \cdot 42000} - \cfrac{N_{\rm{CD}} \cdot 3 \cdot 4}{3 \cdot 42000} = \cfrac{3}{500} - \cfrac{N_{\rm{CD}}}{10500} \approx 0.006 - 9.52 \cdot 10^{-5} \cdot N_{\rm{CD}}
 $$
 
 De verplaatsing van $\rm{C}$ kan worden gevonden door de rotatie van $\rm{B}$ over de lengte van ligger $\rm{BC}$ door te trekken en daar nog extra doorbuiging door een vergeet-me-nietje bij op te tellen:
@@ -242,7 +248,7 @@ De verplaatsing van $\rm{C}$ kan worden gevonden door de rotatie van $\rm{B}$ ov
 ```
 
 $$
-w_{\rm{C}}^{\rm{BC}} = -\varphi_{\rm{B}} \cdot 3 + \cfrac{N_{\rm{CD}} \cdot 3^3}{3 \cdot 420000} = \cfrac{-9}{500} + \cfrac{1}{2000} \cdot N_{\rm{CD}} = -0.018 + 5 \cdot 10^{-4} \cdot N_{\rm{CD}}
+w_{\rm{C}}^{\rm{BC}} = -\varphi_{\rm{B}} \cdot 3 + \cfrac{N_{\rm{CD}} \cdot 3^3}{3 \cdot 42000} = \cfrac{-9}{500} + \cfrac{1}{2000} \cdot N_{\rm{CD}} = -0.018 + 5 \cdot 10^{-4} \cdot N_{\rm{CD}}
 $$
 
 Voor het andere deel kan de verplaatsing van $\rm{C}$ worden gevonden met behulp van de relaties voor een staaf onder trek:

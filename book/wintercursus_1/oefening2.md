@@ -2,7 +2,8 @@
 ```{attributiongrey} Bronvermelding
 :class: attribution
 
-Deze pagina is aangepast van https://oit.tudelft.nl/CT1000/2025/week_7/session_1/intro.html
+Deze oefening is aangepast de [les van 19 oktober](https://oit.tudelft.nl/CT1000/2025/week_7/session_1/intro.html) van {cite:ts}`CT1000`
+
 
 ```
 ````
@@ -14,8 +15,8 @@ Gegeven is de volgende constructie:
 ```{figure} ./lesoefening1_data/constructie2.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_1
-
-Constructie
+:number:
+:figclass: sticky-margin
 ```
 
 Gegeven is $\mathbf{u} = \begin{bmatrix} \varphi_{\rm{A}} & \varphi_{\rm{B}} & \varphi_{\rm{C}} & \varphi_{\rm{D}} \end{bmatrix}^T$.
