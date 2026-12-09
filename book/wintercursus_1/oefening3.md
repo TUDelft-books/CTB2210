@@ -2,76 +2,138 @@
 ```{attributiongrey} Bronvermelding
 :class: attribution
 
-Deze pagina is aangepast van https://oit.tudelft.nl/CT1000/2025/week_8/session_1/intro.html
+Deze oefening is aangepast de [les van 20 oktober](https://oit.tudelft.nl/CT1000/2025/week_8/session_1/intro.html) van {cite:ts}`CT1000`
+
 
 ```
 ````
 
-# Begeleide oefening 3: Temperatuursinvloeden
+# Begeleide oefening 2: Temperatuursinvloeden
 
 Gegeven is de volgende constructie:
 
-```{figure} ./oefening1_data/temp.svg
+```{figure-start} ./oefening1_data/temp.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-
-Constructie
+:number:
+:figclass: sticky-margin
 ```
 
-Als je [](./oefening2.md) hebt overgeslagen, maak dan alsnog de eerste paar vragen van [die oefening](./oefening2.md) om de graad van statische onbepaaldheid te bepalen en een statisch bepaalde constructie te kiezen.
+- $ EI = 320 \, \rm{MNm}^2$
+- $ EA \gg EI$
+- $\Delta T = 32 \, \degree \rm{C}$
+- $\alpha = 10^{-5} \, \degree \rm{C}^{-1}$
 
-```{figure} oefening1_data/stat_bepaald_temp.svg
+```{figure-end}
+```
+
+Welke wordt opgelost met de krachtenmethode met de volgende statisch bepaalde constructie:
+
+```{figure-start} oefening1_data/stat_bepaald_temp.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-
-Statisch bepaalde constructie
+:figclass: sticky-margin
+:number:
 ```
 
-:::::{exercise}
-:nonumber: true
+- $ EI = 320 \, \rm{MNm}^2$
+- $ EA \gg EI$
+- $\Delta T = 32 \, \degree \rm{C}$
+- $\alpha = 10^{-5} \, \degree \rm{C}^{-1}$
 
-Gegeven vier krommingsdiagrammen ten gevolge van temperatuursinvloeden:
+```{figure-end}
+```
 
-```{figure} oefening1_data/kappaT.svg
+::::{question} Opgave
+:variant: single-select
+:admonition:
+:class: exercise
+:nocaption:
+:showanswer:
+:columns: 1 2 2 2
+
+Gegeven vier krommingsdiagrammen ten gevolge van temperatuursinvloeden.
+
+Wat is de correcte kromming ten gevolge van de temperatuursinvloed in de statisch bepaalde constructie?
+---
+[x]
+```{figure} ./oefening1_data/optie1.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-
-Vier mogelijke krommingen ten gevolge van temperatuursinvloeden
+:number:
+:class: no-zoomies
 ```
-
-```{h5p} https://tudelft.h5p.com/content/1292772461750466947/embed
+> Correct, hoewel de invloed van de extensie nog wel ontbreekt (die is niet zichtbaar in het krommingsdiagram)
+[ ] 
+```{figure} ./oefening1_data/optie2.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+:number:
+:class: no-zoomies
 ```
+> Welke kant wordt warmer? Zet het materiaal dan uit of krimpt het? Welke krommingsrichting heeft dat tot gevolg?
+[ ] 
+```{figure} ./oefening1_data/optie3.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+:number:
+:class: no-zoomies
+```
+> De temperatuursinvloed is constant.
+[ ] 
+```{figure} ./oefening1_data/optie4.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+:number:
+:class: no-zoomies
+```
+> De temperatuursinvloed is constant.
+---
 
-:::::
-
-::::{admonition} Oplossing
-:class: solution, dropdown
-
-De temperatuur zorgt voor verlenging aan de bovenkant, dus kromming met de bolle kant naar boven. Daarnaast is de kromming constant over de lengte van de balk, dus optie 1 is correct.
 ::::
 
-:::::{exercise}
-:nonumber: true
+::::{question} Opgave
+:type: short-answer
+:variant: gaps
+:admonition:
+:class: exercise
+:nocaption:
+:showanswer:
 
-```{h5p} https://tudelft.h5p.com/content/1292772462811195267/embed
-```
+---
+M[0.0016]
+^^^
+?
+Wat is de kromming ten gevolge van de temperatuurverandering?
 
-:::::
+- $\kappa^{\rm{T}} = $ {gap} $\rm{m}^{-1}$
 
-::::{admonition} Oplossing
+---
+::::
+
+::::{admonition} Uitwerking
 :class: solution, dropdown
 
 $$\kappa^{\rm{T}} = \alpha \cfrac{\Delta T}{h} = 10^{-5} \cdot \cfrac{32}{0.2} = 0.0016 \, \rm{(1/m)}$$
 
 ::::
 
+```{hide-sticky-margin}
+```
+
 Gekozen wordt voor de volgende statisch bepaalde constructie met een kinematisch equivalente belasting om de temperatuursinvloeden van buiging te modelleren:
 
-```{figure} oefening1_data/kinem.svg
+```{figure-start} oefening1_data/kinem.svg
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
+:number:
+:figclass: sticky-margin
+```
 
-Statisch bepaalde constructie met kinematisch equivalente belasting. De extensie van staaf $\rm{BCD}$ wordt niet gemodelleerd met een kinematisch equivalente belasting.
+- $ EI = 320 \, \rm{MNm}^2$
+- $ EA \gg EI$
+
+```{figure-end}
 ```
 
 De zakking en rotatie van $\rm{C}$ zijn berekend:
@@ -85,20 +147,33 @@ w_{\rm{C}} &=-\cfrac{A_{\rm{h}}}{6400} - \cfrac{A_{\rm{v}}}{7680} + \cfrac{1663}
 \end{align*}
 $$
 
-:::::{exercise}
-:nonumber: true
+::::{question} Opgave
+:type: short-answer
+:variant: gaps
+:admonition:
+:class: exercise
+:nocaption:
+:showanswer:
 
-Bepaal de verplaatsing van $\rm{A}$.
+---
+MRPE[-1/6400;0.025;5]
+MRPE[-256003/12000;0.025;5]
+MRPE[6123/80000;0.025;5]
+MRPE[-1/7680;0.025;5]
+MRPE[-1/6400;0.025;5]
+MRPE[1663/32000;0.025;5]
+^^^
+? Bepaal de $w_{\rm{A,h}}$ en $w_{\rm{A}}^{\rm{v}}$ als functie van $A_{\rm{v}}$ en $A_{\rm{h}}$, met $A_{\rm{v}}$ en $A_{\rm{h}}$ in $\rm{kN}$ en $w$ in $\rm{m}$.
 
-```{h5p} https://tudelft.h5p.com/content/1292772452651361377/embed
-```
+- $w_{\rm{A,h}} \left( A_{\rm{v}}, A_{\rm{h}} \right) = $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot A_{\rm{v}} + $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot A_{\rm{h}} + $ {gap} $\left(\rm{in} \, \rm{rad}\right)$
+- $w_{\rm{A,v}} \left( A_{\rm{v}}, A_{\rm{h}} \right) = $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot A_{\rm{h}} + $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot A_{\rm{v}} + $ {gap} $\left(\rm{in} \, \rm{rad}\right)$
 
-:::::
+---
 
-::::{admonition} Oplossing
+::::
+
+::::{admonition} Uitwerking
 :class: solution, dropdown
-
-De verplaatsing van $\rm{C}$ kan op [dezelfde manier worden berekend als eerder](./oefening2.md), maar nu inclusief de rek van $\rm{BC}$:
 
 $$
 \begin{align*}
@@ -111,15 +186,26 @@ $$
 
 ::::
 
-:::::{exercise}
-:nonumber: true
+::::{question} Opgave
+:type: short-answer
+:variant: gaps
+:admonition:
+:class: exercise
+:nocaption:
+:showanswer:
 
-Los $A_{\rm{v}}$ en $A_{\rm{h}}$ op.
+---
+MAP[400]
+MAP[0]
+^^^
+? Los de vormveranderingsvoorwaardes op om $A_{\rm{v}}$ en $A_{\rm{h}}$ te vinden.
 
-```{h5p} https://tudelft.h5p.com/content/1292772452994493917/embed
-```
+- $A_{\rm{v}} \approx $ {gap} $\rm{kN}$
+- $A_{\rm{h}} \approx $ {gap} $\rm{kN}$
 
-:::::
+---
+
+::::
 
 ::::{admonition} Oplossing
 :class: solution, dropdown

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Gegenereerd door Microsoft Visio, SVG Export optie4.svg Pagina-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="3.57456in" height="1.60605in"
+		viewBox="0 0 257.368 115.636" xml:space="preserve" color-interpolation-filters="sRGB" class="st4">
+	<v:documentProperties v:langID="1043" v:metric="true" v:viewMarkup="false"/>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.25}
+		.st2 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st3 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.25}
+		.st4 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Pagina-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<g id="shape1541-1" v:mID="1541" v:groupContext="shape" transform="translate(-1.125,114.511) rotate(-90)">
+			<title>Ligger, 2 pt.1541</title>
+			<path d="M0 115.64 L113.39 115.64" class="st1"/>
+		</g>
+		<g id="shape1542-4" v:mID="1542" v:groupContext="shape" transform="translate(114.511,-114.511)">
+			<title>Ligger, 2 pt.1542</title>
+			<path d="M0 115.64 L141.73 115.64" class="st2"/>
+		</g>
+		<g id="shape1543-7" v:mID="1543" v:groupContext="shape" transform="translate(1.125,-114.511)">
+			<title>Ligger, 2 pt.1543</title>
+			<path d="M0 115.64 L113.39 115.64" class="st2"/>
+		</g>
+		<g id="shape1549-10" v:mID="1549" v:groupContext="shape" transform="translate(1.125,116.761) scale(1,-1)">
+			<title>Blad.1549</title>
+			<path d="M0 115.64 L255.12 58.94 L255.12 115.64" class="st1"/>
+		</g>
+		<g id="shape1551-13" v:mID="1551" v:groupContext="shape" transform="translate(199.55,130.934) rotate(180)">
+			<title>Momentvervormingsteken.1551</title>
+			<path d="M0 115.64 A14.1732 14.1732 0 0 1 14.17 101.46 A14.1732 14.1732 0 0 1 28.35 115.64" class="st3"/>
+		</g>
+	</g>
+</svg>

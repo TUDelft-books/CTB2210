@@ -102,6 +102,7 @@ De constructie is {gap}ste/de graads uitwendig statisch onbepaald
 :class: exercise
 :nocaption:
 :showanswer:
+:columns: 1 2 3 3
 
 Welke van de volgende is geen optie om de constructie statisch bepaald te maken als je de constructie op wilt lossen? Sluit ook de gevallen uit waarvoor geen vergeet-me-nietjes zijn of de verplaatsingen relatief complex zijn.
 ---
@@ -212,7 +213,7 @@ M[0]
 
 ::::
 
-:::::::{admonition} Oplossing
+:::::::{admonition} Uitwerking
 :class: solution, dropdown
 
 Het moment in $\rm{B}$ kan worden gevonden met behulp van evenwicht:
@@ -284,7 +285,7 @@ $N_{\rm{BC}}= $ {gap} $\rm{kN}$
 
 ::::
 
-:::::::{admonition} Oplossing
+:::::::{admonition} Uitwerking
 :class: solution, dropdown
 
 $$

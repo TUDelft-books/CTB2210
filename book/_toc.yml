@@ -94,7 +94,6 @@ parts:
   - file: wintercursus_1/lesson.md
     sections:
     - file: wintercursus_1/oefening1.md
-    - file: wintercursus_1/oefening2.md
     - file: wintercursus_1/oefening3.md
     - file: wintercursus_1/oefening4.md
     - file: wintercursus_1/oefening5.md
