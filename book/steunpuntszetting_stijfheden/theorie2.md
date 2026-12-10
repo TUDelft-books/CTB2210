@@ -211,3 +211,7 @@ In hoofdstuk 7 van het boek Mechanica, Statisch onbepaalde constructies en bezwi
 ## Zelfde instructies in collegevorm
 
 Dit onderwerp is in [les 11](https://collegerama.tudelft.nl/Mediasite/Channel/public-ceg-ctb2210/watch/6ec64d00cb1b4f48af6a3583bd0d32051d?sortBy=most-recent) gepresenteerd van 0:42:30 tot 1:03:10.
+
+## Extra opgaves
+
+- Vraag 4 van statisch onbepaalde constructies van [Structural Mechanics in 2026](https://oit.tudelft.nl/CTB2210/2025/exam/exam.html). De uitwerkingen zijn op dezelfde pagina beschikbaar {cite:p}`CTB2210_2025`.
