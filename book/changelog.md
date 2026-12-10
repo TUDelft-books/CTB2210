@@ -1,5 +1,13 @@
 # Changelog 🔖
 
+## 2026-12-10: v2026.22.0
+- Toevoegen extra oude tentamenopgaves aan
+  - [2 september: statisch onbepaaldheid - instructie](./statisch_onbepaald/instructie.md)
+  - [23 september: temperatuursinvloeden - instructie](./temperatuur/theorie.md)
+  - [25 september: matrixmethode - instructie](./matrix/theorie.md)
+  - [23 september: temperatuursinvloeden - instructie](./temperatuur/theorie.md)
+  - [28 september: verplaatsingenmethode met vrijheidsgraden - instructie](./verplaats2/theorie.md)
+
 ## 2026-11-17: v2026.21.0
 - Toevoegen veelgemaakte fouten in de tentamenopgave
 
