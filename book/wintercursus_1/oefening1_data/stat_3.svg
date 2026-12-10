@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Gegenereerd door Microsoft Visio, SVG Export stat_3.svg Pagina-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="1.87787in" height="1.12984in"
+		viewBox="0 0 135.206 81.3482" xml:space="preserve" color-interpolation-filters="sRGB" class="st11">
+	<v:documentProperties v:langID="1043" v:metric="true" v:viewMarkup="false"/>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2}
+		.st2 {marker-start:url(#mrkr5-9);stroke:#800000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2}
+		.st3 {fill:#800000;fill-opacity:1;stroke:#800000;stroke-opacity:1;stroke-width:0.44247787610619}
+		.st4 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st5 {fill:#000000;font-family:Times New Roman;font-size:1.00001em}
+		.st6 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2}
+		.st7 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st8 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.25}
+		.st9 {marker-end:url(#mrkr4-72);marker-start:url(#mrkr4-70);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.25}
+		.st10 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.1219512195122}
+		.st11 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend5">
+			<path d="M 2 1 L 0 0 L 1.98117 -0.993387 C 1.67173 -0.364515 1.67301 0.372641 1.98465 1.00043 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr5-9" class="st3" v:arrowType="5" v:arrowSize="2" v:setback="3.775" refX="3.775" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend5" transform="scale(2.26) "/>
+		</marker>
+		<g id="lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr4-70" class="st10" v:arrowType="4" v:arrowSize="1" v:setback="14.96" refX="14.96" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(8.2) "/>
+		</marker>
+		<marker id="mrkr4-72" class="st10" v:arrowType="4" v:arrowSize="1" v:setback="16.4" refX="-16.4" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-8.2,-8.2) "/>
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Pagina-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<g id="shape1083-1" v:mID="1083" v:groupContext="shape" transform="translate(10.107,-42.8947)">
+			<title>Ligger, 2 pt.1083</title>
+			<path d="M0 81.35 L113.39 81.35" class="st1"/>
+		</g>
+		<g id="shape1084-4" v:mID="1084" v:groupContext="shape" transform="translate(-71.2411,38.4535) rotate(-90)">
+			<title>Kracht.1084</title>
+			<path d="M7.55 81.35 L7.91 81.35 L28.35 81.35" class="st2"/>
+		</g>
+		<g id="shape1085-10" v:mID="1085" v:groupContext="shape" transform="translate(10.107,-57.0679)">
+			<title>Blad.1085</title>
+			<desc>111.6 kN</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="74.2615" width="56.7" height="14.1732"/>
+			<rect x="0" y="67.1749" width="56.6929" height="14.1732" class="st4"/>
+			<text x="6.01" y="77.86" class="st5" v:langID="1043"><v:paragraph v:horizAlign="1"/><v:tabList/>111.6 kN</text>		</g>
+		<g id="group1086-13" transform="translate(134.831,105.628) rotate(180)" v:mID="1086" v:groupContext="group">
+			<title>Inklemming.1086</title>
+			<g id="shape1087-14" v:mID="1087" v:groupContext="shape" transform="translate(92.6868,53.0017) rotate(90)">
+				<title>Blad.1087</title>
+				<path d="M0 81.35 L28.35 81.35" class="st6"/>
+			</g>
+			<g id="shape1088-17" v:mID="1088" v:groupContext="shape" transform="translate(66.0258,-4.52013) rotate(45)">
+				<title>Blad.1088</title>
+				<path d="M0 81.35 L4.01 81.35" class="st7"/>
+			</g>
+			<g id="shape1089-20" v:mID="1089" v:groupContext="shape" transform="translate(63.1911,-4.52013) rotate(45)">
+				<title>Blad.1089</title>
+				<path d="M0 81.35 L8.02 81.35" class="st7"/>
+			</g>
+			<g id="shape1090-23" v:mID="1090" v:groupContext="shape" transform="translate(60.3565,-4.52013) rotate(45)">
+				<title>Blad.1090</title>
+				<path d="M0 81.35 L12.03 81.35" class="st7"/>
+			</g>
+			<g id="shape1091-26" v:mID="1091" v:groupContext="shape" transform="translate(57.5218,-4.52013) rotate(45)">
+				<title>Blad.1091</title>
+				<path d="M0 81.35 L16.04 81.35" class="st7"/>
+			</g>
+			<g id="shape1092-29" v:mID="1092" v:groupContext="shape" transform="translate(57.5218,-1.68548) rotate(45)">
+				<title>Blad.1092</title>
+				<path d="M0 81.35 L16.04 81.35" class="st7"/>
+			</g>
+			<g id="shape1093-32" v:mID="1093" v:groupContext="shape" transform="translate(57.5218,1.14916) rotate(45)">
+				<title>Blad.1093</title>
+				<path d="M0 81.35 L16.04 81.35" class="st7"/>
+			</g>
+			<g id="shape1094-35" v:mID="1094" v:groupContext="shape" transform="translate(57.5218,3.98381) rotate(45)">
+				<title>Blad.1094</title>
+				<path d="M0 81.35 L16.04 81.35" class="st7"/>
+			</g>
+			<g id="shape1095-38" v:mID="1095" v:groupContext="shape" transform="translate(57.5218,6.81845) rotate(45)">
+				<title>Blad.1095</title>
+				<path d="M0 81.35 L16.04 81.35" class="st7"/>
+			</g>
+			<g id="shape1096-41" v:mID="1096" v:groupContext="shape" transform="translate(57.5218,9.6531) rotate(45)">
+				<title>Blad.1096</title>
+				<path d="M0 81.35 L16.04 81.35" class="st7"/>
+			</g>
+			<g id="shape1097-44" v:mID="1097" v:groupContext="shape" transform="translate(57.5218,12.4877) rotate(45)">
+				<title>Blad.1097</title>
+				<path d="M0 81.35 L16.04 81.35" class="st7"/>
+			</g>
+			<g id="shape1098-47" v:mID="1098" v:groupContext="shape" transform="translate(57.5218,15.3224) rotate(45)">
+				<title>Blad.1098</title>
+				<path d="M0 81.35 L12.03 81.35" class="st7"/>
+			</g>
+			<g id="shape1099-50" v:mID="1099" v:groupContext="shape" transform="translate(57.5218,18.157) rotate(45)">
+				<title>Blad.1099</title>
+				<path d="M0 81.35 L8.02 81.35" class="st7"/>
+			</g>
+			<g id="shape1100-53" v:mID="1100" v:groupContext="shape" transform="translate(57.5218,20.9917) rotate(45)">
+				<title>Blad.1100</title>
+				<path d="M0 81.35 L4.01 81.35" class="st7"/>
+			</g>
+		</g>
+		<g id="group1101-56" transform="translate(10.107,-0.375)" v:mID="1101" v:groupContext="group">
+			<title>Maatlijn.1101</title>
+			<g id="group1102-57" transform="translate(0,-9.92126)" v:mID="1102" v:groupContext="group">
+				<title>Maatlijn.31</title>
+				<g id="shape1103-58" v:mID="1103" v:groupContext="shape" transform="translate(81.3482,72.8442) rotate(90)">
+					<title>Blad.1103</title>
+					<path d="M0 81.35 L8.5 81.35" class="st8"/>
+				</g>
+				<g id="shape1104-61" v:mID="1104" v:groupContext="shape" transform="translate(194.734,72.8442) rotate(90)">
+					<title>Blad.1104</title>
+					<path d="M0 81.35 L8.5 81.35" class="st8"/>
+				</g>
+				<g id="shape1105-64" v:mID="1105" v:groupContext="shape" transform="translate(0,-4.25197)">
+					<title>Blad.1105</title>
+					<path d="M3.74 81.35 L4.1 81.35 L109.29 81.35" class="st9"/>
+				</g>
+			</g>
+			<g id="shape1106-73" v:mID="1106" v:groupContext="shape">
+				<title>Blad.1106</title>
+				<desc>4 m</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="56.6929" cy="74.2616" width="113.39" height="14.1732"/>
+				<rect x="0" y="67.1749" width="113.386" height="14.1732" class="st4"/>
+				<text x="47.53" y="77.86" class="st5" v:langID="1043"><v:paragraph v:horizAlign="1"/><v:tabList/>4 m</text>			</g>
+		</g>
+		<g id="shape1108-76" v:mID="1108" v:groupContext="shape" transform="translate(3.02041,-28.7215)">
+			<title>Blad.1108</title>
+			<desc>D</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="7.08662" cy="74.2616" width="14.18" height="14.1732"/>
+			<rect x="0" y="67.175" width="14.1732" height="14.1732" class="st4"/>
+			<text x="4" y="77.86" class="st5" v:langID="1043"><v:paragraph v:horizAlign="1"/><v:tabList/>D</text>		</g>
+		<g id="shape1109-79" v:mID="1109" v:groupContext="shape" transform="translate(109.32,-42.8947)">
+			<title>Blad.1109</title>
+			<desc>C</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="7.08662" cy="74.2616" width="14.18" height="14.1732"/>
+			<rect x="0" y="67.175" width="14.1732" height="14.1732" class="st4"/>
+			<text x="4" y="77.86" class="st5" v:langID="1043"><v:paragraph v:horizAlign="1"/><v:tabList/>C</text>		</g>
+	</g>
+</svg>
