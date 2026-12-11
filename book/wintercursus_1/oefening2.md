@@ -398,7 +398,7 @@ Gegeven zijn 6 varianten van de constructie. Welke van de varianten is een geldi
 ---
 M[7.44]
 MAPE[\cfrac{279}{160000};0.025;3]
-MAPE[14.415;0.025;1]
+MAP[14.415;0.025]
 ^^^
 ? Bepaal $w_{\rm{D}}$ voor de extreme gevallen.
 Bepaal $M_{\rm{C}}^{\rm{AC}}$ en $M_{\rm{C}}^{\rm{BC}}$ als functie $\varphi_{\rm{C}}$ en $n$ met $\varphi_{\rm{C}}$ in $\rm{rad}$ en de momenten in $\rm{kNm}$.
