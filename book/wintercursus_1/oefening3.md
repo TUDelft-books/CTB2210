@@ -62,10 +62,8 @@ Er zijn {gap} onbekende oplegreacties en {gap} onbekende verbindingskrachten. Da
 
 ::::
 
-::::{admonition} Oplossing
+::::{admonition} Uitwerking
 :class: solution, dropdown
-
-Er zijn 5 onbekende oplegreacties:
 
 ```{figure} oefening1_data/stat_onbepaaldheid.svg
 :align: center
