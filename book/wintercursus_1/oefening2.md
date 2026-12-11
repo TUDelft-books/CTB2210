@@ -355,47 +355,63 @@ $EI = 320 \, \rm{MNm}^2$
 
 ::::
 
-:::::{exercise}
-:nonumber: true
+::::{question} Opgave
+:variant: single-select
+:admonition:
+:class: exercise
+:nocaption:
+:showanswer:
+:columns: 1 2 2 2
 
-Gegeven zijn 6 varianten van de constructie.
-
-```{h5p} https://tudelft.h5p.com/content/1292772381952462747/embed
-```
-
-:::::
-
-::::{admonition} Oplossing
-:class: solution, dropdown
-
-Voor $n \to \infty$, is er geen rotatie toegestaan in $\rm{C}$, wat de constructie reduceert tot een statisch bepaalde structuur:
-
-```{figure} oefening1_data/CD.svg
-:align: center
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-```
-
-Voor $n \to 0$, is er geen rotatiestijfheid in $\rm{AC}$, wat de constructie reduceert tot:
-
-```{figure} oefening1_data/EI0.svg
-:align: center
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-```
+Gegeven zijn 6 varianten van de constructie. Welke van de varianten is een geldige optie voor $n \to \infty$?
+---
+[ ]
+:::{fetch} {ref}`stat-1`
+:::
+[ ]
+:::{fetch} {ref}`stat-2`
+:::
+[x]
+:::{fetch} {ref}`stat-3`
+:::
+[ ]
+:::{fetch} {ref}`stat-4`
+:::
+[ ]
+:::{fetch} {ref}`stat-5`
+:::
+[ ]
+:::{fetch} {ref}`stat-6`
+:::
+---
 
 ::::
 
+::::{question} Opgave
+:type: short-answer
+:variant: gaps
+:admonition:
+:class: exercise
+:nocaption:
+:showanswer:
 
-:::::{exercise}
-:nonumber: true
+---
+M[7.44]
+MAPE[\cfrac{279}{160000};0.025;3]
+MAPE[14.415;0.025;1]
+^^^
+? Bepaal $w_{\rm{D}}$ voor de extreme gevallen.
+Bepaal $M_{\rm{C}}^{\rm{AC}}$ en $M_{\rm{C}}^{\rm{BC}}$ als functie $\varphi_{\rm{C}}$ en $n$ met $\varphi_{\rm{C}}$ in $\rm{rad}$ en de momenten in $\rm{kNm}$.
 
-Bepaal $w_{\rm{D}}$ voor de extreme gevallen.
+- $w_{\rm{D}} \left( n \to \infty \right) = $ {gap} $ \, \rm{mm}$
+- $\varphi_{\rm{C}} \left( n \to 0 \right) = $ {gap} $ \, \rm{rad}$
+- $w_{\rm{D}} \left( n \to 0 \right) = $ {gap} $\, \rm{mm}$
 
-```{h5p} https://tudelft.h5p.com/content/1292772385599932867/embed
-```
+---
 
-:::::
+::::
 
-::::{admonition} Oplossing
+::::{admonition} Uitwerking
 :class: solution, dropdown
 
 Met een vergeet-me-nietje geeft $n \to \infty$ dit:

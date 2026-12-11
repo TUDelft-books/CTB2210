@@ -91,12 +91,12 @@ parts:
     - file: matrix/COZ_matrix_2.md
   - file: TOZ/opgave.md
   - file: exam/lesson.md
-# START REMOVE-FROM-RELEASE
   - file: wintercursus_1/lesson.md
     sections:
     - file: wintercursus_1/oefening1.md
     - file: wintercursus_1/oefening2.md
     - file: wintercursus_1/oefening3.md
+# START REMOVE-FROM-RELEASE
   - file: exam2/lesson.md
 # END REMOVE-FROM-RELEASE
 - caption: Diverse

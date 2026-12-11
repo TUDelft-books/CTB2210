@@ -1,5 +1,8 @@
 # Changelog 🔖
 
+## 2026-12-11: v2026.23.0
+- Toevoegen [wintercursus](./wintercursus_1/lesson.md)
+
 ## 2026-12-10: v2026.22.0
 - Toevoegen extra oude tentamenopgaves aan
   - [2 september: statisch onbepaaldheid - instructie](./statisch_onbepaald/instructie.md)
