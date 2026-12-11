@@ -111,16 +111,6 @@ De constructie is {gap}ste/de graads uitwendig statisch onbepaald
 
 ::::
 
-:::::{exercise}
-:nonumber: true
-
-Welke van de volgende statisch bepaalde systemen kan gebruikt worden voor toepassing van de krachtenmethode?
-
-```{h5p} https://tudelft.h5p.com/content/1292772408785381147/embed
-```
-
-:::::
-
 ::::{question} Opgave
 :variant: multiple-select
 :admonition:
