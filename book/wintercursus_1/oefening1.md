@@ -206,8 +206,8 @@ M[0]
 ^^^
 ? Bepaal de $w_{\rm{C}}^{\rm{BC}}$ en $w_{\rm{C}}^{\rm{CD}}$ als functie van $N_{\rm{CD}}$, met $N_{\rm{CD}}$ in $\rm{kN}$ en $w$ in $\rm{m}$.
 
-- $w_{\rm{C}}^{\rm{BC}} \left( N_{\rm{CD}} \right) = $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot N_{\rm{CD}} + $ {gap} $\left(\rm{in} \, \rm{rad}\right)$
-- $w_{\rm{C}}^{\rm{CD}} \left( N_{\rm{CD}} \right) = $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot N_{\rm{CD}} + $ {gap} $\left(\rm{in} \, \rm{rad}\right)$
+- $w_{\rm{C}}^{\rm{BC}} \left( N_{\rm{CD}} \right) = $ {gap} $ \left(\rm{in} \, \cfrac{\rm{m}}{\rm{kN}}\right) \cdot N_{\rm{CD}} + $ {gap} $\left(\rm{in} \, \rm{rad}\right)$
+- $w_{\rm{C}}^{\rm{CD}} \left( N_{\rm{CD}} \right) = $ {gap} $ \left(\rm{in} \, \cfrac{\rm{m}}{\rm{kN}}\right) \cdot N_{\rm{CD}} + $ {gap} $\left(\rm{in} \, \rm{rad}\right)$
 
 ---
 
