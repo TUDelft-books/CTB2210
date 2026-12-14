@@ -315,7 +315,7 @@ MRPE[1663/32000;0.025;5]
 ? Bepaal de $w_{\rm{A,h}}$ en $w_{\rm{A}}^{\rm{v}}$ als functie van $A_{\rm{v}}$ en $A_{\rm{h}}$, met $A_{\rm{v}}$ en $A_{\rm{h}}$ in $\rm{kN}$ en $w$ in $\rm{m}$.
 
 - $w_{\rm{A,h}} \left( A_{\rm{v}}, A_{\rm{h}} \right) = $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot A_{\rm{v}} + $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot A_{\rm{h}} + $ {gap} $\left(\rm{in} \, \rm{rad}\right)$
-- $w_{\rm{A,v}} \left( A_{\rm{v}}, A_{\rm{h}} \right) = $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot A_{\rm{h}} + $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot A_{\rm{v}} + $ {gap} $\left(\rm{in} \, \rm{rad}\right)$
+- $w_{\rm{A,v}} \left( A_{\rm{v}}, A_{\rm{h}} \right) = $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot A_{\rm{v}} + $ {gap} $ \left(\rm{in} \, \cfrac{\rm{rad}}{\rm{kN}}\right) \cdot A_{\rm{h}} + $ {gap} $\left(\rm{in} \, \rm{rad}\right)$
 
 ---
 
