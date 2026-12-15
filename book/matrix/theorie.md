@@ -12,15 +12,11 @@ In dit vak beperken we ons tot de toepassing van de matrixmethode op constructie
 Het eerste verschil van de matrixmethode met de verplaatsingenmethode is het aantal vrijheidsgraden. Waar bij de verplaatsingenmethode slechts enkele vrijheidsgraden worden gekozen, worden bij de matrixmethode de rotaties van alle knopen als vrijheidsgraden gekozen. Daarbij worden alle rotaties en momenten in dezelfde richting genomen.
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure-start} ./theorie_data/verplaats.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrix
-:number:
 ```
 
 Verplaatsingenmethode
@@ -31,12 +27,9 @@ Verplaatsingenmethode
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure-start} ./theorie_data/matrixmethode.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrix
-:number:
 ```
 
 Matrixmethode
@@ -84,9 +77,7 @@ Dit leidt tot een matrixformulering $\mathbf{K} \mathbf{u} = \mathbf{f}$. De ter
 In plaats van stap-voor-stap elk momentevenwicht op te schrijven voor elk gesplitst deel zoals bij de verplaastingenmethode, kunnen we in de matrixmethode de $\mathbf{K} \mathbf{u} = \mathbf{f}$ direct opstellen. Dat doen we door de rotatiestijfheden van de individuele elementen bij elkaar op te tellen bij de bijbehorende knopen. Elke staaf kan namelijk gezien worden als iets dat stijfheid toevoegt aan het roteren van knopen; als de stijfheid bekend is, is de vorm van de staaf niet meer van belang. Aangezien vanwege onze beperkingen alle elementen er hetzelfde uitzien (een buigende staaf van nog onbekende lengte $L$ en buigstijfheid $EI$ met koppels op het uiteinde), kunnen we voor elk element dezelfde formule afleiden met $EI$ en $L$ als enige variabelen. Daarbij houden we voor alle rotaties en momenten dezelfde richting (tegen de klok in) aan.
 
 ```{figure-start} ./theorie_data/staaf.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaats2
-:number:
 ```
 
 Met een variabele $EI$ en $L$.
@@ -109,17 +100,13 @@ Voor dit standaardelement zullen we éénmaal de stijfheidstermen moeten vinden.
 Als we de linkerzijde vasthouden, komt de vervorming overeen met vergeet-me-nietje (7) van het boek Mechanica, Statisch onbepaalde constructies en bezwijkanalyse {cite:p}`Hartsuijker2016`:
 
 ```{figure} ./theorie_data/fmn.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaats2
-:number:
 ```
 
 Waarbij het oplegmoment van het vergeet-me-nietje overeenkomt met het inwendig moment aan de linkerzijde:
 
 ```{figure} ./theorie_data/rechts.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaats2
-:number:
 ```
 
 Het vergeet-me-nietje geeft dan:
@@ -135,17 +122,13 @@ Het vergeet-me-nietje geeft dan:
 Als we de linkerzijde vasthouden, komt de vervorming overeen met gespiegelde vergeet-me-nietje (7) van het boek Mechanica, Statisch onbepaalde constructies en bezwijkanalyse {cite:p}`Hartsuijker2016`:
 
 ```{figure} ./theorie_data/fmn2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaats2
-:number:
 ```
 
 Waarbij het oplegmoment van het vergeet-me-nietje overeenkomt met het inwendig moment aan de rechterzijde:
 
 ```{figure} ./theorie_data/links.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaats2
-:number:
 ```
 
 Het vergeet-me-nietje geeft dan:
@@ -243,9 +226,8 @@ $$
 
 De stappen van de matrixmethode zijn als volgt:
 
-::::::{prf:algorithm} Matrixmethode
-:nonumber: true
-:label: matrixmethode_algoritme
+::::::{stappenplan}
+:name: matrixmethode_algoritme
 
 1. Bepaal de vrijheidsgraden (rotaties). Dit vormt de onbekende verplaatsingsvector $ \mathbf{u} =  \begin{bmatrix}  \varphi_1 \\  \varphi_2 \\ \vdots \\ \varphi_n  \end{bmatrix} $
 2. Initialiseer het stelsel van vergelijkingen $\mathbf{K} \mathbf{u} = \mathbf{f}$ met een nulmatrix voor $\mathbf{K}$ en -vector $\mathbf{f}$.
@@ -260,14 +242,11 @@ De stappen van de matrixmethode zijn als volgt:
 
 De toepassing van deze matrixmethode op een statisch onbepaalde constructie wordt in een voorbeeld getoond.
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 :label: matrix_0
 
 ```{figure-start} ./theorie_data/voorbeeld.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrix
-:number:
 :figclass: sticky-margin
 ```
 
@@ -281,8 +260,7 @@ De toepassing van deze matrixmethode op een statisch onbepaalde constructie word
 
 1. Bepaal de vrijheidsgraden (rotaties). Dit vormt de onbekende verplaatsingsvector $ \mathbf{u} =  \begin{bmatrix}  \varphi_1 \\  \varphi_2 \\ \vdots \\ \varphi_n  \end{bmatrix} $
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: matrix_1
 
     Voor deze construtie zijn er drie knopen, dit geeft als verplaatsingsvector: $ \mathbf{u} =  \begin{bmatrix}  \varphi_A \\  \varphi_B \\  \varphi_C  \end{bmatrix} $
@@ -294,8 +272,7 @@ De toepassing van deze matrixmethode op een statisch onbepaalde constructie word
 2. Initialiseer het stelsel van vergelijkingen $\mathbf{K} \mathbf{u} = \mathbf{f}$ met een nulmatrix voor $\mathbf{K}$ en -vector $\mathbf{f}$.
 
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: matrix_2
 
     Dit geeft voor onze constructie een 3×3 matrix voor $\mathbf{K}$ en een 3×1 vector voor $\mathbf{f}$:
@@ -323,8 +300,7 @@ De toepassing van deze matrixmethode op een statisch onbepaalde constructie word
 
 3. Bepaal voor elk element de elementstijfheidsmatrix $\left(\mathbf{K^{\rm{(e)}}} = \begin{bmatrix} \cfrac{4 EI}{L} & \cfrac{2EI}{L} \\ \cfrac{2EI}{L} & \cfrac{4EI}{L}  \end{bmatrix}\right)$ en voeg deze toe aan de globale stijfheidsmatrix $\mathbf{K}$ voor de bijbehorende knopen.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: matrix_3
 
     Voor element $\rm{AB}$ met lengte $5 \ \rm{m}$ wordt de elementstijfheidsmatrix:
@@ -382,8 +358,7 @@ De toepassing van deze matrixmethode op een statisch onbepaalde constructie word
 
 4. Construeer de globale krachtvector $\mathbf{f}$ door de externe krachten (koppels) toe te voegen voor de bijbehorende knopen.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: matrix_4
 
     Er is één extern koppel van $209.924 \ \rm{kNm}$ dat op knoop $\rm{B}$ werkt. Deze werkt rechtsom / met de klok mee en is dus een positief koppel in onze krachtvector. Dit geeft:
@@ -400,8 +375,7 @@ De toepassing van deze matrixmethode op een statisch onbepaalde constructie word
 
 5. Voeg de zowel de voorgeschreven vrijheidsgraden (rotaties) als de onbekende oplegreacties (oplegmomenten) toe aan het stelsel van vergelijkingen.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: matrix_5
 
     In knoop $\rm{C}$ is de rotatie voorgeschreven als $\varphi_{\rm{C}} = 0$. Dit voegen we toe aan het stelsel van vergelijkingen door de tweede rij inclusief het onbekende oplegmoment in $\rm{C}$ die we positief aannemen:
@@ -429,8 +403,7 @@ De toepassing van deze matrixmethode op een statisch onbepaalde constructie word
 
 6. Los het stelsel van vergelijkingen $\mathbf{K} \mathbf{u} = \mathbf{f}$ op voor de onbekende vrijheidsgraden (rotaties) in $\mathbf{u}$.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: matrix_6
 
     Alleen de eerste en tweede rij zijn relevant voor het oplossen van de onbekende rotaties. We kunnen dus de derde rij en kolom weglaten en de vergelijking herschrijven als:
@@ -464,13 +437,10 @@ Dit onderwerp is in [les 14](https://collegerama.tudelft.nl/Mediasite/Channel/pu
 
 ## Extra opgaves in boek
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 De opgaves zijn geen onderdeel van de CC BY licentie van dit boek. Op deze opgaves zijn alle rechten voorbehouden of geldt de licentie zoals genoemd op de betreffende websites.
 
-```
 ````
 
 Opgaves 5.1 - 5.5 in hoofdstuk 5.8 van het boek Mechanica, Statisch onbepaalde constructies en bezwijkanalyse {cite:p}`Hartsuijker2016`. De opgaves e - i zijn geen onderdeel van het vak. Vervang bij opgave 5.2 - 5.5 het uitkragende gedeelte door een koppel en neem de dwarskracht niet mee. Er zijn helaas geen antwoorden beschikbaar. Je kan de constructies doorrekenen met MatrixFrame om je antwoorden te controleren.

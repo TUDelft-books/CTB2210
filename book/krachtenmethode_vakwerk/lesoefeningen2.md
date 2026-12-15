@@ -1,10 +1,7 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [les van 20 september](https://oit.tudelft.nl/CT1000/2024/week_3/session_3/intro.html) van {cite:ts}`CT1000_2024`
 
-```
 ````
 
 
@@ -14,8 +11,6 @@ Deze oefening is aangepast de [les van 20 september](https://oit.tudelft.nl/CT10
 Gegeven is de volgende constructie:
 
 ```{figure-start} lesoefeningen_2_data/structure.svg
-:align: center
-:number:
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
@@ -27,12 +22,7 @@ $EA = 3750 \ \rm{kN}$
 
 Bepaal de verplaatsingen van de knopen.
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -54,11 +44,7 @@ We overwegen de volgende alternatieven als statisch onbepaalde constructie:
 - Splitsen constructie in pendelstaaf $\rm{DE}$
 - Toevoegen scharnier halverwege $\rm{CD}$
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het weghalen van de horizontale oplegging bij $\rm{B}$.
@@ -66,21 +52,15 @@ Schets de mogelijke vervormingen voor de optie van het weghalen van de horizonta
 =
 
 ```{figure} ./lesoefeningen_2_data/optie_1.svg
-:align: center
 :name: optie_1
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het weghalen van de verticale oplegging bij $\rm{B}$.
@@ -88,20 +68,14 @@ Schets de mogelijke vervormingen voor de optie van het weghalen van de verticale
 =
 
 ```{figure} ./lesoefeningen_2_data/optie_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het splitsen van de pendelstaaf $\rm{AC}$.
@@ -109,20 +83,14 @@ Schets de mogelijke vervormingen voor de optie van het splitsen van de pendelsta
 =
 
 ```{figure} ./lesoefeningen_2_data/optie_3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het splitsen van de pendelstaaf $\rm{AD}$.
@@ -130,20 +98,14 @@ Schets de mogelijke vervormingen voor de optie van het splitsen van de pendelsta
 =
 
 ```{figure} ./lesoefeningen_2_data/optie_4.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het splitsen van de pendelstaaf $\rm{CE}$.
@@ -151,20 +113,14 @@ Schets de mogelijke vervormingen voor de optie van het splitsen van de pendelsta
 =
 
 ```{figure} ./lesoefeningen_2_data/optie_5.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het splitsen van de pendelstaaf $\rm{DE}$.
@@ -172,20 +128,14 @@ Schets de mogelijke vervormingen voor de optie van het splitsen van de pendelsta
 =
 
 ```{figure} ./lesoefeningen_2_data/optie_7.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het toevoegen van een scharnier halverwege $\rm{CD}$.
@@ -193,21 +143,16 @@ Schets de mogelijke vervormingen voor de optie van het toevoegen van een scharni
 =
 
 ```{figure} ./lesoefeningen_2_data/optie_6.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
-:number:
 ```
 
 ---
 
 :::::
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: multiple-select
 :columns: 1
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Welke van de volgende is geen optie om de constructie statisch bepaald te maken?
@@ -231,9 +176,7 @@ Welke van de volgende is geen optie om de constructie statisch bepaald te maken?
 We kiezen voor een statisch onbepaalde kracht $B_{\rm{h}}$ (naar links positief) met de vormveranderingsvoorwaarde $w_{\rm{B,h}} = 0 $.
 
 ```{figure-start} lesoefeningen_2_data/SD.svg
-:align: center
 :figclass: sticky-margin
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 
 ```
@@ -248,11 +191,7 @@ Hierboven schetste je al de vervormingen ten gevolge van de kracht $B_{\rm{h}}$:
 :::{fetch} {numref}`optie_1`
 :::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolge van de kracht van $\rm{20} \, \rm{kN}$, dus zonder de invloed van $B_{\rm{h}}$.
@@ -260,21 +199,14 @@ Schets de mogelijke vervormingen ten gevolge van de kracht van $\rm{20} \, \rm{k
 =
 
 ```{figure} ./lesoefeningen_2_data/displaced_20_cor_without.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
-:number:
 ```
 
 ---
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -308,14 +240,11 @@ M[-6.25]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Allereerst worden de oplegreacties berekend:
 
 ```{figure} lesoefeningen_2_data/FBD_sol.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 
 ```
@@ -323,8 +252,6 @@ Allereerst worden de oplegreacties berekend:
 De staafkrachten kunnen nu worden opgelost, beginnende bij de krachten in de staven $\rm{BE}$ en $\rm{BD}$:
 
 ```{figure} lesoefeningen_2_data/FBD_B.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
@@ -338,16 +265,12 @@ $$
 Dit geeft:
 
 ```{figure} lesoefeningen_2_data/FBD_B_sol.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
 Vervolgens wordt een snede gemaakt door de staven $\rm{AD}$, $\rm{CD}$ en $\rm{CE}$:
 
 ```{figure} lesoefeningen_2_data/FBD_AC.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
@@ -362,16 +285,12 @@ $$
 Dit geeft:
 
 ```{figure} lesoefeningen_2_data/FBD_AC_sol.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
 Daarna wordt knoopevenwicht van $\rm{D}$ beschouwd:
 
 ```{figure} lesoefeningen_2_data/FBD_D.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
@@ -380,16 +299,12 @@ $$\sum {{F_{\rm{v}}} = 0}  \to {N_{{\rm{DE}}}} =  6.25{\rm{ kN}}$$
 Dit geeft:
 
 ```{figure} lesoefeningen_2_data/FBD_D_sol.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
 En ten slotte knoop $\rm{C}$:
 
 ```{figure} lesoefeningen_2_data/FBD_C.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
@@ -398,19 +313,12 @@ $$\sum {{F_{\rm{v}}} = 0}  \to {N_{{\rm{AC}}}} =  - 18.75{\rm{ kN}}$$
 Dit geeft:
 
 ```{figure} lesoefeningen_2_data/FBD_C_sol.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -444,8 +352,7 @@ MAPE[-25/3;0.1;3]
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 De verlenging / verkorting kan worden berekend met $\Delta L = \cfrac{{NL}}{{EA}}$
 ::::
@@ -477,8 +384,6 @@ De verlengingen/verkortingen ten gevolge van de $20 \ \rm{kN}$ geven:
 Dit geeft de volgende vervormde constructie.
 
 ```{figure} lesoefeningen_2_data/displaced_20.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
@@ -505,17 +410,10 @@ Dit geeft in totaal:
 Dit geeft de volgende vervormde constructie.
 
 ```{figure} lesoefeningen_2_data/displaced_20_cor.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 Bepaal nu de verplaatsingen ten gevolge van $B_{\rm{h}}$. Daarvoor reken we dus enkel met de volgende verkortingen/verlengingen:
@@ -555,19 +453,13 @@ M[0.8]
 
 ::::
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Teken de vervormde statisch bepaalde constructie (met $\rm{AD}$ nog niet teruggeroteerd) ten gevolge van enkel $B_{\rm{h}}$ op schaal.
 ---
 =
 ```{figure} lesoefeningen_2_data/displaced_Bh.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
@@ -575,12 +467,7 @@ Teken de vervormde statisch bepaalde constructie (met $\rm{AD}$ nog niet terugge
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -593,12 +480,7 @@ De constructie moet $\varphi = $ {gap} $ \left( \rm{in} \, \cfrac{\rm{rad}}{\rm{
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 
@@ -618,12 +500,7 @@ $ B_{\rm{h}} = $ {gap} $\rm{kN}$
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -648,11 +525,7 @@ M[-6.25]
 
 ::::
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Teken de vervormde statisch **onbepaalde** constructie op schaal.
@@ -660,8 +533,6 @@ Teken de vervormde statisch **onbepaalde** constructie op schaal.
 =
 
 ```{figure} lesoefeningen_2_data/displaced_3.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```
 
@@ -669,8 +540,7 @@ Teken de vervormde statisch **onbepaalde** constructie op schaal.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De verplaatsingen ten gevolge van enkel $B_{\rm{h}}$ na rotatie zijn:
 
@@ -685,7 +555,5 @@ De verplaatsingen ten gevolge van enkel $B_{\rm{h}}$ na rotatie zijn:
 Invullen van $B_{\rm{h}} = 7.5 \ \rm{kN}$ en optellen bij de verplaatsingen ten gevolge van de $20 \ \rm{kN}$ belasting geeft:
 
 ```{figure} lesoefeningen_2_data/displaced_3.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk_2
 ```

@@ -1,11 +1,8 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze pagina is aangepast van [deze instructie](https://oit.tudelft.nl/CEG-mechanics-BSc/NL/statically_inderminate/force_method/bending.html) van {cite:ts}`CEG_mechanics_BSc`.
 
-```
-```` 
+````
 
 # Begeleide oefening 1
 
@@ -13,9 +10,7 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} ./bending_data/Example.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
 ---
 
@@ -33,9 +28,7 @@ Ga uit van het volgende statisch bepaalde systeem:
 
 ```{figure-start} ./bending_data/SB-systeem2.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
 ---
 
@@ -52,11 +45,7 @@ In de instructie werden al de vervormingen ten gevolge van de kracht $A_{\rm{v}}
 :::{fetch} {numref}`optie2_balk`
 :::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolge van verdeelde belasting op de statisch bepaalde constructie.
@@ -64,21 +53,14 @@ Schets de mogelijke vervormingen ten gevolge van verdeelde belasting op de stati
 =
 
 ```{figure} ./bending_data/disp_25.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
-:number:
 ```
 
 ---
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -99,13 +81,10 @@ M[-0.45]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} lesoefeningen_data/VrijlichaamsschemaBC.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
 ---
 ```
@@ -116,8 +95,6 @@ De hoekverdraaiing bij $\rm{B}$, $\varphi_{\rm{B}}$, kan worden bepaald uit $M_{
 
 ```{figure} lesoefeningen_data/BC.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
 ---
 ```
@@ -130,12 +107,7 @@ $$ w_{\rm{A}} \left( A_{\rm{v}} \right) = \varphi_{\rm{B}} \cdot 4 - \cfrac{25 \
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -149,8 +121,7 @@ $A_{\rm{v}}= $ {gap} $\rm{kN}$ (↑)
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De vormveranderingsvoorwaarde is: $w_{\rm{A}} = 0.01 \cdot A_{\rm{v}} -0.45 = 0$. 
 
@@ -158,12 +129,7 @@ Hieruit volgt $A_{\rm{v}} = 45 \rm{kN}$
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -190,8 +156,7 @@ M[-8.4375]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Nu $A_{\rm{v}}$ bekend is kunnen de andere oplegreacties worden opgelost. $B_{\rm{v}}$ en $C_{\rm{v}}$ worden omhoog positief aangenomen. De gebruikte vergelijkingen zijn:
 
@@ -211,11 +176,7 @@ $$ w_{\rm{halverwege \ BC}} =  - \cfrac{1}{16} \cdot \cfrac{20 \cdot 6^2}{\cfrac
 
 ::::
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Teken de vervormde statisch **onbepaalde** constructie op schaal.
@@ -223,8 +184,6 @@ Teken de vervormde statisch **onbepaalde** constructie op schaal.
 =
 
 ```{figure} ./bending_data/disp.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
 ```
 

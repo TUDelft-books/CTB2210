@@ -7,8 +7,6 @@ Statisch onbepaalde constructies zijn constructies waarbij de krachtsverdeling n
 
 ```{figure} figures/bridge.jpg
 ---
-align: center
-number:
 source: Privé collectie Tom
 class: dark-light
 ---

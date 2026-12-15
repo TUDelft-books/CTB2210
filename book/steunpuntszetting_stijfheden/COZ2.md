@@ -14,8 +14,6 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} ./coz_data/constructie_2.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_steunpunt_2
 ---
@@ -28,29 +26,25 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 ```{figure-end}
 ```
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de horizontale verplaatsing van $\rm{D}$.
 
 ::::
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 $ 38 \ \rm{mm} $ (→)
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de absolute waarde van het moment in $\rm{B}$.
 
 ::::
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 $ 1.5 \ \rm{kNm} $
 

@@ -14,8 +14,6 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} ./COZ_matrix_1_data/constructie.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main/COZ_raamwerk
 ---
@@ -32,43 +30,37 @@ source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main
 Los deze opgave op met de matrixmethode.
 
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de dwarskracht in $\rm{BC}$.
 
 ::::
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 Absolute waarde van $13.6 \, \rm{kN}$
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal het inklemmingsmoment in $\rm{B}$.
 
 ::::
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 $34 \, \rm{kNm}$ (↻)
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal het moment net links van $\rm{C}$.
 
 ::::
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 $85 \, \rm{kNm}$ (◠)
 

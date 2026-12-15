@@ -1,10 +1,7 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze instructie is aangepast van de [de tentamenopdracht van 8 november van het vak CT1000S Structural Mechanics 2024/2025](https://oit.tudelft.nl/CT1000/2024/week_10/session/intro.html) van {cite:ts}`CT1000_2024`
 
-```
 ````
 
 # Begeleide oefening 1
@@ -12,8 +9,6 @@ Deze instructie is aangepast van de [de tentamenopdracht van 8 november van het 
 Gegeven is de volgende constructie:
 
 ```{figure-start} ./lesoefeningen_data/structure2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpuntzetting
 :figclass: sticky-margin
 ```
@@ -24,7 +19,6 @@ $EA = 15 \ \rm{MN}$
 
 ::::::{exercise}
 :label: steun_1_1
-:nonumber: true
 
 Gegeven is de volgende uitwerking:
 
@@ -42,8 +36,7 @@ Met als resultaat:
 - Horizontale verplaatsing van $\rm{D}$ van $67.5 \ \rm{mm}$ naar rechts
 - Verticale verplaatsing van $\rm{D}$ van $109.125 \cdot \cfrac{4}{5} = 87.3 \ \rm{mm} $ naar beneden
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :variant: multiple-select
 :columns: 1
@@ -64,12 +57,7 @@ Wat is er verkeerd aan de bovenstaande uitwerking?
 
 ::::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -81,12 +69,9 @@ De constructie is {gap}ste/de graads inwendig statisch onbepaald.
 ---
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 ```{figure} ./lesoefeningen_data/Onbekenden_vergelijkingen.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpuntzetting
 ```
 
@@ -97,8 +82,6 @@ De constructie is 1ste graads inwendig statisch onbepaald.
 Gekozen is het volgende statisch bepaalde systeem met vormveranderingsvoorwaarde:
 
 ```{figure-start} ./lesoefeningen_data/statically_determinate2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpuntzetting
 :figclass: sticky-margin
 ```
@@ -109,12 +92,7 @@ $EA = 15 \ \rm{MN}$
 
 Er is gekozen voor dit systeem zodat we de steunpuntszetting in de vormveranderingsvoorwaarde mee kunnen nemen en niet mee hoeven te nemen in bepalen van krachtsverdeling.
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -153,8 +131,7 @@ M[0]
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 De normaalkrachten in de staven AD en CD kunnen met behulp van het knoopevenwicht van $\rm{D}$ worden uitgedrukt in $B_{\rm{v}}$. 
 
@@ -173,8 +150,6 @@ Nu de normaalkrachten in de staven bekend zijn kan de verlenging/verkorting per 
 Met behulp van de berekende verlenging/verkorting kan het williot diagram worden getekend, zie de figuur hieronder. 
 
 ```{figure} lesoefeningen_data/williot.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpuntzetting
 ```
 
@@ -187,12 +162,7 @@ Uit het williot diagram kan worden afgelezen:
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -205,8 +175,7 @@ $B_{\rm{v}}= $ {gap} $\rm{kN}$
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 De vormveranderingsvoorwaarde is: $w_{B,\rm{v}} = 1.4 \cdot B_{\rm{v}} = 90 \rm{mm}$.
 
@@ -214,12 +183,7 @@ Hieruit volgt: $B_{\rm{v}} = 64 \rm{kN}$
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -241,8 +205,7 @@ M[64]
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 De krachten en verplaatsingen kunnen worden opgelost uit de eerder opgestelde vergelijkingen door daar de berekende waarde voor $B_{\rm{v}}$ in in te vullen.
 
@@ -254,11 +217,7 @@ De krachten en verplaatsingen kunnen worden opgelost uit de eerder opgestelde ve
 
 ::::
 
-:::::{question} Opgave
-:type: no-input
-:nocaption:
-:class: exercise
-:admonition:
+:::::{question-no-input}
 :showanswer:
 
 Teken de vervormde constructie
@@ -267,8 +226,6 @@ Teken de vervormde constructie
 =
 
 ```{figure} ./lesoefeningen_data/vervormd.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpuntzetting
 ```
 

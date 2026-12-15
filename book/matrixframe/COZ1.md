@@ -12,8 +12,6 @@ Als je nog geen toegang hebt tot deze toets, registreer je dan via [deze link](h
 Gegeven is de volgende constructie:
 
 ```{figure-start} coz_data/constructie1.svg
-:align: center
-:number:
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch_coz
 ```
@@ -26,50 +24,43 @@ Gegeven is de volgende constructie:
 
 Los de krachtsverdeling en vervormingen op met MatrixFrame.
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is de horizontale oplegreactie bij $\rm{C}$?
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 $29.95 \, \rm{kN}$ naar links
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is het moment in de ligger $\rm{DEC}$ bij $\rm{E}$?
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 $2.56 \, \rm{kNm}$ ◠
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is de maximale zakking in $\rm{EC}$?
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 $14.3 \, \rm{mm}$ omlaag
 
 ::::
 
-::::{admonition} Uitwerking MatrixFramebestand
-:class: solution, dropdown
+::::{uitwerking} Uitwerking MatrixFramebestand
 
 Het bestand van dit voorbeeld is [hier](./coz_data/coz1.mxf) te downloaden.
 

@@ -1,11 +1,8 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze pagina is aangepast van [deze instructie](https://oit.tudelft.nl/CEG-mechanics-BSc/NL/statically_inderminate/force_method/bending.html) van {cite:ts}`CEG_mechanics_BSc`.
 
-```
-```` 
+````
 
 (krachtenmethode_balk)=
 # Instructie
@@ -18,15 +15,12 @@ Daarnaast is er een speciale krachtenmethode: 'hoekveranderingsvergelijkingen'. 
 
 We tonen de stappen van de krachtenmethode voor een balk.
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 :label: sd_ben_0
 
 ```{figure-start} ./bending_data/Example.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: bending_data/constructie.py
 ---
 
@@ -42,17 +36,14 @@ source: bending_data/constructie.py
 
 1. Bepaal de graad van statische bepaaldheid.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_ben_1
 
     Voor ons voorbeeld zijn we geïnteresseerd in de verdeling van inwendige krachten, dus moeten we de graad van inwendige statische onbepaaldheid evalueren. Omdat dit geen gesloten constructie is is de uitwendige graad van statische onbepaaldheid gelijk aan de inwendige graad van statische onbepaaldheid:
 
     ```{figure} ./bending_data/graad.svg
     ---
-    align: center
     source: bending_data/graad.py
-    number:
     ---
     
     ```
@@ -63,8 +54,7 @@ source: bending_data/constructie.py
 
 2. Transformeer de constructie in een statisch bepaald systeem door opleggingen weg te nemen, de constructie te splitsen bij een pendelstaaf, of scharnieren toe te voegen: voeg onbekende statisch onbepaalde krachten en vervormingsvoorwaardes toe voor elke opleggging die je hebt weggenomen en scharnieren die je hebt toegevoegd. Let op dat je de constructie niet transformeert tot een (gedeeltelijk) mechanisme! Kies een statisch bepaald systeem dat makkelijk is uit te rekenen: elementen verplaatsen bij voorkeur niet als ze ook al roteren en je kan vergeet-me-nietjes herkennen in het statisch bepaalde systeem.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_ben_2
 
     Er zijn veel opties, waarvan de meest voor de hand liggende hieronder worden getoond:
@@ -76,8 +66,6 @@ source: bending_data/constructie.py
     :sync: keybalk_1
     
     ```{figure} ./bending_data/optie2.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
     ```
     ````
@@ -85,8 +73,6 @@ source: bending_data/constructie.py
     ````{tab-item} Verticale oplegging bij $\rm{B}$ loslaten
     :sync: keybalk_2
     ```{figure} ./bending_data/optie3.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
     ```
     ````
@@ -95,8 +81,6 @@ source: bending_data/constructie.py
     :sync: keybalk_3
 
     ```{figure} ./bending_data/optie4.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
     ```
     ````
@@ -105,8 +89,6 @@ source: bending_data/constructie.py
     :sync: keybalk_4
     
     ```{figure} ./bending_data/optie1.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
     ```
     Als alleen scharnieren worden toegevoegd, noemen we deze aanpak 'hoekveranderingsvergelijkingen' of 'gaapvergelijkingen'
@@ -123,8 +105,6 @@ source: bending_data/constructie.py
     :sync: keybalk_1
     
     ```{figure} ./bending_data/optie2_verplaatsingen.svg
-    :align: center
-    :number:
     :name: optie2_balk
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
     ```
@@ -138,8 +118,6 @@ source: bending_data/constructie.py
     ````{tab-item} Verticale oplegging bij $\rm{B}$ loslaten
     :sync: keybalk_2
     ```{figure} ./bending_data/optie3_verplaatsingen.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
     ```
     Deze optie is niet erg handig omdat er geen vergeet-mij-nietjes zijn om de verplaatsing bij $\rm{B}$ te verkrijgen voor deze belastingen; er zijn geen vergeet-me-nietjes voor een ligger op twee steunpunten die deel is belast met een verdeelde belasting.
@@ -149,8 +127,6 @@ source: bending_data/constructie.py
     :sync: keybalk_3
 
     ```{figure} ./bending_data/optie4_verplaatsingen.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
     ```
 
@@ -161,8 +137,6 @@ source: bending_data/constructie.py
     :sync: keybalk_4
     
     ```{figure} ./bending_data/optie1_verplaatsingen.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
     ```
     Als alleen scharnieren worden toegevoegd, noemen we deze aanpak 'hoekveranderingsvergelijkingen' of 'gaapvergelijkingen'. Hiervoor hebben we enkel het vergeet-me-nietje nodig van een ligger op twee steunpunten belast met een koppel.
@@ -178,17 +152,14 @@ source: bending_data/constructie.py
 
 3. Los de verplaatsing op in termen van de onbekende onbepaalde krachten zoals je normaal zou doen voor een statisch bepaalde constructie.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_ben_4
 
     We hebben de volgende statisch bepaalde constructie gekozen met vormveranderingsvoorwaarde $\varphi_{\rm{B}}^{\rm{AB}} \left( M_{\rm{B}} \right) = \varphi_{\rm{B}}^{\rm{BC}} \left( M_{\rm{B}} \right) $:
 
     ```{figure-start} ./bending_data/SB-systeem.svg
     ---
-    align: center
     figclass: sticky-margin
-    number:
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
     ---
     
@@ -204,8 +175,6 @@ source: bending_data/constructie.py
     We kunnen de vervormingen ten gevolge van de verdeelde belasting schetsen voor deze statisch bepaalde constructie:
 
     ```{figure} ./bending_data/disp_q.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
     ```
 
@@ -218,8 +187,7 @@ source: bending_data/constructie.py
 
 4. Gebruik je vormveranderingsvoorwaarden om de statisch onbepaalde krachten op te lossen
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_ben_5
 
     $$
@@ -243,8 +211,6 @@ source: bending_data/constructie.py
     Dit kan getekend worden als:
 
     ```{figure} ./bending_data/disp.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
     ```
 
@@ -259,14 +225,11 @@ Dit onderwerp is [in les 8](https://collegerama.tudelft.nl/Mediasite/Channel/pub
 
 ## Extra opgaves
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 De tentamenopgaves zijn niet onderdeel van de CC BY licentie van dit boek. Op deze opgaves zijn alle rechten voorbehouden.
 
-```
-```` 
+````
 
 - Opgaves 2.1 - 2.14 en 2.23 in hoofdstuk 2.3 van het boek Mechanica, Statisch onbepaalde constructies en bezwijkanalyse {cite:p}`Hartsuijker2016`. Antwoorden zijn beschikbaar op [deze website](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/vol3/Chapter1-2/)
 - Opgaves 3.1 - 3.10, 3.16 - 3.21 in hoofdstuk 3.4 van het boek Mechanica, Statisch onbepaalde constructies en bezwijkanalyse {cite:p}`Hartsuijker2016`. Antwoorden zijn beschikbaar op [deze website](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/vol3/Chapter1-3/)

@@ -1,21 +1,16 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [les van 7 oktober](https://oit.tudelft.nl/CT1000/2024/week_6/session_1/intro.html) van {cite:ts}`CT1000_2024`
 
-```
-```` 
+````
 
 # Begeleide oefening 2
 
 Gegeven is de volgende constructie:
 
 ```{figure-start} ./lesoefeningen2_data/structure.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
 :figclass: sticky-margin
-:number:
 ```
 
 - $EI = \cfrac{1000}{3} \, \rm{kNm^2}$
@@ -31,12 +26,7 @@ Zie ook de COZ opgaves van 8 september waar je dit al berekend hebt: [COZ opgave
 :::
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -48,8 +38,7 @@ De constructie is {gap}ste/de graads inwendig statisch onbepaald.
 ---
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 :name: stat_onbepaald_raamwerk
 
 :::{fetch} {numref}`stat_onbepaald_raamwerk_1`
@@ -66,19 +55,15 @@ Dus de constructie is ($25 - 22=$) 3de graads statisch onbepaald.
 
 ::::
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Gegeven is de volgende mogelijke aangepaste constructie:
 
 ```{figure} ./lesoefeningen2_data/aanpassing1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
-:number:
 ```
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -94,9 +79,7 @@ Is deze constructie statisch bepaald, statisch onbepaald of een mechanisme?
 
 :::::
 
-:::::{question}
-:type: no-input
-:nocaption:
+:::::{question-no-input-inline}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolge van de verdeelde belasting:
@@ -105,17 +88,14 @@ Schets de mogelijke vervormingen ten gevolge van de verdeelde belasting:
 =
 
 ```{figure} ./lesoefeningen2_data/aanpassing1_verplaatsing.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -132,19 +112,15 @@ Is deze aangepaste constructie een goede keuze voor de krachtenmethode?
 
 ::::::
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Gegeven is de volgende mogelijke aangepaste constructie:
 
 ```{figure} ./lesoefeningen2_data/aanpassing2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
-:number:
 ```
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -160,8 +136,7 @@ Is deze constructie statisch bepaald, statisch onbepaald of een mechanisme?
 
 :::::
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -178,19 +153,15 @@ Is deze aangepaste constructie een goede keuze voor de krachtenmethode?
 
 ::::::
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Gegeven is de volgende mogelijke aangepaste constructie:
 
 ```{figure} ./lesoefeningen2_data/aanpassing3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
-:number:
 ```
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -206,9 +177,7 @@ Is deze constructie statisch bepaald, statisch onbepaald of een mechanisme?
 
 :::::
 
-:::::{question}
-:type: no-input
-:nocaption:
+:::::{question-no-input-inline}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolge van de verdeelde belasting:
@@ -217,17 +186,14 @@ Schets de mogelijke vervormingen ten gevolge van de verdeelde belasting:
 =
 
 ```{figure} ./lesoefeningen2_data/aanpassing3_verplaatsing.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -244,19 +210,15 @@ Is deze aangepaste constructie een goede keuze voor de krachtenmethode?
 
 ::::::
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Gegeven is de volgende mogelijke aangepaste constructie:
 
 ```{figure} ./lesoefeningen2_data/aanpassing4.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
-:number:
 ```
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -272,9 +234,7 @@ Is deze constructie statisch bepaald, statisch onbepaald of een mechanisme?
 
 :::::
 
-:::::{question}
-:type: no-input
-:nocaption:
+:::::{question-no-input-inline}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolge van de verdeelde belasting:
@@ -283,17 +243,14 @@ Schets de mogelijke vervormingen ten gevolge van de verdeelde belasting:
 =
 
 ```{figure} ./lesoefeningen2_data/aanpassing4_verplaatsing.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -310,19 +267,15 @@ Is deze aangepaste constructie een goede keuze voor de krachtenmethode?
 
 ::::::
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Gegeven is de volgende mogelijke aangepaste constructie:
 
 ```{figure} ./lesoefeningen2_data/aanpassing5.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
-:number:
 ```
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -338,8 +291,7 @@ Is deze constructie statisch bepaald, statisch onbepaald of een mechanisme?
 
 :::::
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -359,10 +311,8 @@ Is deze aangepaste constructie een goede keuze voor de krachtenmethode?
 Er wordt gekozen voor het volgende statisch bepaalde systeem inclusief vormveranderingsvoorwaarden:
 
 ```{figure-start} ./lesoefeningen2_data/structure2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
 :figclass: sticky-margin
-:number:
 ```
 
 - $EI = \cfrac{1000}{3} \, \rm{kNm^2}$
@@ -370,11 +320,7 @@ Er wordt gekozen voor het volgende statisch bepaalde systeem inclusief vormveran
 ```{figure-end}
 ```
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolgde van de momenten bij $\rm{D}$
@@ -382,20 +328,14 @@ Schets de mogelijke vervormingen ten gevolgde van de momenten bij $\rm{D}$
 =
 
 ```{figure} ./lesoefeningen2_data/vervorming_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolgde van $M_{\rm{B}}^{\rm{BD}}$.
@@ -403,9 +343,7 @@ Schets de mogelijke vervormingen ten gevolgde van $M_{\rm{B}}^{\rm{BD}}$.
 =
 
 ```{figure} ./lesoefeningen2_data/vervorming_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
-:number:
 ```
 
 :::{note}
@@ -416,11 +354,7 @@ Merk op dat de verplaatsingen zijn getekend alsof het scharnier net links van kn
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolgde van $M_{\rm{B}}^{\rm{AB}}$.
@@ -428,9 +362,7 @@ Schets de mogelijke vervormingen ten gevolgde van $M_{\rm{B}}^{\rm{AB}}$.
 =
 
 ```{figure} ./lesoefeningen2_data/vervorming_3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
-:number:
 ```
 
 :::{note}
@@ -441,12 +373,7 @@ Merk op dat de verplaatsingen zijn getekend alsof het scharnier net linksonder k
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -483,8 +410,7 @@ M[0.297]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De uitdrukkingen voor de hoekverdraaiingen worden gevonden met behulp van de vergeet-mij-nietjes voor een ligger op twee steunpunten belast door een koppel en door een verdeelde belasting, de positieve richtingen worden genomen zoals in de figuur aangegeven. 
 
@@ -496,12 +422,7 @@ $$ \varphi_{\rm{B}}^{\rm{BC}} \left( M_{\rm{B}}^{\rm{BD}}, M_{\rm{B}}^{\rm{AB}} 
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -519,12 +440,7 @@ M[12]
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---

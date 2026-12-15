@@ -1,24 +1,18 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze instructie is aangepast van de [pagina over de krachtenmethode voor vakwerkconstructies](https://oit.tudelft.nl/CEG-mechanics-BSc/NL/statically_inderminate/force_method/extension.html) van {cite:ts}`CEG_mechanics_BSc`
 
-```
 ````
 
 # Instructie
 
 De krachtenmethode hebben we eerder al behandeld voor [simpele constructies](krachtenmethode_simpel). We behandelen de toepassing op complexere vakwerkconstructies met het volgende voorbeeld. Dit voorbeeld bevat een Williot diagram om de verplaatsingen te berekenen. Voor het williot diagram is het nuttig als je een statisch bepaald systeem kiest dat makkelijk is uit te rekenen: elementen verplaatsen bij voorkeur niet als ze ook al roteren. In onderstaande voorbeeld zal die situatie ook langskomen.
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 :label: sd_ext_0
 
 ```{figure-start} ./extension_data/Example.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
 ---
@@ -34,16 +28,13 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 1. Bepaal de graad van statische bepaaldheid.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_ext_1
 
     Voor ons voorbeeld zijn we geïnteresseerd in de interne krachtenverdeling, dus moeten we de graad van interne statische onbepaaldheid evalueren. Omdat dit een open constructie is, is er geen verschil tussen interne en externe statische onbepaaldheid:
 
     ```{figure} ./extension_data/uitwerking4.svg
     ---
-    align: center
-    number:
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
     ---
 
@@ -54,8 +45,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 2. Transformeer de constructie in een statisch bepaald systeem door opleggingen weg te nemen, de constructie te splitsen bij pendelstaven of scharnieren toe te voegen: voeg onbekende statisch onbepaalde krachten en vervormingsvoorwaarden toe voor elke oplegging die je hebt weggenomen, aansluiting van de pendelstaven die je hebt weggenomen en scharnieren die je hebt toegevoegd. Let op dat je de constructie niet transformeert tot een (gedeeltelijk) mechanisme! Kies een statisch bepaald systeem dat makkelijk is uit te rekenen: elementen roteren bij voorkeur om een vast punt.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_ext_2
 
     Er zijn hier veel opties, waarvan er enkele hieronder worden getoond:
@@ -67,9 +57,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     :sync: key1
 
     ```{figure} ./extension_data/option1.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
-    :number:
     ```
 
     ````
@@ -78,9 +66,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     :sync: key2
 
     ```{figure} ./extension_data/option2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
-    :number:
     ```
 
     ````
@@ -88,9 +74,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     ````{tab-item} De horizontale bewegingsrichting van een oplegging vrijmaken
     :sync: key4
     ```{figure} ./extension_data/option3.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
-    :number:
     ```
 
     ````
@@ -99,9 +83,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     :sync: key4
 
     ```{figure} ./extension_data/option4.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
-    :number:
     ```
     ````
     `````
@@ -115,9 +97,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     :sync: key1
 
     ```{figure} ./extension_data/verplaatsingen_1.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
-    :number:
     ```
 
     Deze vervormingen zijn vrij simpel op te lossen: alle staven hebben een duidelijk draaipunt en verplaatsen niet.
@@ -127,9 +107,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     :sync: key2
 
     ```{figure} ./extension_data/verplaatsingen_2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
-    :number:
     ```
 
     Deze vervormingen zijn niet zo simpel. Voor $\rm{DE}$ is het draaipunt niet direct duidelijk; deze staaf roteert én verplaatst.
@@ -139,9 +117,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     ````{tab-item} De horizontale bewegingsrichting van een oplegging vrijmaken
     :sync: key4
     ```{figure} ./extension_data/verplaatsingen_3.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
-    :number:
     ```
 
     Deze vervormingen zijn niet zo simpel: $\rm{ADE}$ verplaatst en roteert.
@@ -152,9 +128,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     :sync: key4
 
     ```{figure} ./extension_data/verplaatsingen_4.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
-    :number:
     ```
 
     Deze vervormingen zijn wel simpel: alle staven hebben een duidelijk draaipunt en verplaatsen niet.
@@ -167,8 +141,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 3. Los de verplaatsing op in termen van de onbekende onbepaalde krachten zoals je normaal zou doen voor een statisch bepaalde constructie.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_ext_4
 
     We hebben de volgende statisch bepaalde constructie gekozen met vervormingsvoorwaarde $w_{\rm{B}}\left( B_{\rm{v}} \right) = 0$:
@@ -177,8 +150,6 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     ```
     ```{figure-start} ./extension_data/SD-struc.svg
     ---
-    align: center
-    number:
     figclass: sticky-margin
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
     ---
@@ -195,9 +166,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
     ```{figure} ./extension_data/verplaatsingen_4_2.svg
     ---
-    align: center
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
-    number:
     ---
     
     ```
@@ -216,9 +185,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
     ```{figure} ./extension_data/williot.svg
     ---
-    align: center
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
-    number:
     ---
     
     ```
@@ -233,8 +200,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 4. Gebruik je vormveranderingsvoorwaarden om de statisch onbepaalde krachten op te lossen
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_ext_5
 
     $$
@@ -255,9 +221,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     En de vervormingen op schaal:
     
     ```{figure} ./extension_data/verplaatsingen.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
-    :number:
     ```
 
     ::::::

@@ -16,15 +16,13 @@ Gegeven is de volgende constructie:
 :::{fetch} {numref}`opgehangen_balk`
 :::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de zakking in $\rm{D}$ met behulp van de verplaatsingenmethode en teken de vervormde constructie.
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 :::{fetch} {numref}`vervormde_constructie_opgehangen_balk`
 :::

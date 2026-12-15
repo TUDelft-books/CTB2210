@@ -11,7 +11,6 @@ Als je vastloopt met een bepaald onderwerp, kun je terecht bij de studentassiste
 
 ```{figure} figures/Tom.jpg
 :width: 300px
-:align: center
 :class: dark-light
 :source: private collection Tom
 ```
@@ -24,7 +23,6 @@ Als je vastloopt met een bepaald onderwerp, kun je terecht bij de studentassiste
 
 ```{figure} figures/overzichtfoto's.jpg
 :width: 300px
-:align: center
 :class: dark-light
 :source: private collection Tom
 ```

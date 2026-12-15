@@ -14,8 +14,6 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} ./COZ1_data/constructie.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_temp_1
 ---
@@ -30,15 +28,13 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 ```{figure-end}
 ```
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal het inklemmingsmoment in $\rm{A}$.
 
 ::::
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 $ \left| M_{\rm{A}} \right| = 350 \ \rm{kNm} $
 

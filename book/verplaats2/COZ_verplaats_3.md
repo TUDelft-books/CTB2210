@@ -16,29 +16,23 @@ Gegeven is de volgende constructie:
 :::{fetch} {numref}`constructie_matrix_verplaats`
 :::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de rotatie van $\rm{D}$ met behulp van de verplaatsingenmethode en teken de momentenlijn.
 
 ::::
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 De verplaatsingen kunnen beschreven worden met de rotatie van $\rm{D}$.
 
 ```{figure} intro_data/phi_D.svg
-:align: center
-:number:
 :source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main/verplaatsingenmethode_1
 ```
 
 Voor $\rm{AB}$, kan een vergeet-me-nietje gebruikt worden:
 
 ```{figure} intro_data/AD.svg
-:align: center
-:number:
 :source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main/verplaatsingenmethode_1
 ```
 
@@ -55,8 +49,6 @@ $$
 Ook voor $\rm{CD}$ kan een vergeet-me-nietje gebruikt worden:
 
 ```{figure} intro_data/CD2.svg
-:align: center
-:number:
 :source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main/verplaatsingenmethode_1
 ```
 
@@ -73,8 +65,6 @@ $$
 Tot slot geldt hetzelfde vergeet-me-nietje voor $\rm{BD}$
 
 ```{figure} intro_data/BD2.svg
-:align: center
-:number:
 :source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main/verplaatsingenmethode_1
 ```
 
@@ -91,8 +81,6 @@ $$
 Nu kan het evenwicht van knoop $\rm{D}$ bekeken worden.
 
 ```{figure} intro_data/D.svg
-:align: center
-:number:
 :source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main/verplaatsingenmethode_1
 ```
 
@@ -106,8 +94,6 @@ $$
 De momentenlijn volgt uit bovenstaande:
 
 ```{figure} intro_data/Mline.svg
-:align: center
-:number:
 :source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main/verplaatsingenmethode_1
 ```
 

@@ -14,8 +14,6 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} ./COZ2_data/constructie.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_temp_2
 ---
@@ -31,8 +29,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 ```{figure-end}
 ```
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de verplaatsing van $\rm{D}$ enkel ten gevolge van de puntlast.
 
@@ -40,8 +37,7 @@ Bepaal de verplaatsing van $\rm{D}$ enkel ten gevolge van de puntlast.
 
 % solution_start
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 - $ \cfrac{\sqrt{5} \cdot 100}{12} \approx 18.6 \ \rm{mm} $ (→)
 - Geen verticale verplaatsing
@@ -50,8 +46,7 @@ Bepaal de verplaatsing van $\rm{D}$ enkel ten gevolge van de puntlast.
 
 % solution_end
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de verplaatsing van $\rm{D}$ enkel ten gevolge van de temperatuurverandering.
 
@@ -59,8 +54,7 @@ Bepaal de verplaatsing van $\rm{D}$ enkel ten gevolge van de temperatuurverander
 
 % solution_start
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 - Geen horizontale verplaatsing
 - $2 \cdot \sqrt{5} +  5.25\approx 9.72 \ \rm{mm} $ ↑

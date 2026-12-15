@@ -3,9 +3,7 @@
 Gegeven is de volgende constructie:
 
 ```{figure-start} ./lesoefening_data/structure.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur3
-:number:
 ```
 
 - $EI = \cfrac{800}{3} \ \rm{kNm^2}$
@@ -18,11 +16,7 @@ Gegeven is de volgende constructie:
 
 We gaan deze constructie doorrekenen met behulp van differentiaalvergelijkingen
 
-::::::{question} Opgave
-:type: no-input
-:nocaption:
-:class: exercise
-:admonition:
+::::::{question-no-input}
 :showanswer:
 
 Teken de vorm van de kromming ten gevolge van de temperatuurverandering.
@@ -31,21 +25,14 @@ Teken de vorm van de kromming ten gevolge van de temperatuurverandering.
 =
 
 ```{figure} ./lesoefening_data/kromming.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur3
-:number:
 ```
 
 ---
 
 ::::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -59,19 +46,13 @@ $\kappa_{\rm{T}} = $ {gap} $\rm{m}^{-1}$
 ---
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$\kappa^T = -\cfrac{\alpha \cdot T}{h} = - \cfrac{0.0001 \cdot 30}{0.2} = -0.015 \ m^{-1}$$
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -97,8 +78,7 @@ Bepaal met behulp van de differentiaalvergelijkingen de uitdrukkingen voor de sn
 ---
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Voor deze constructie gelden den onderstaande randvoorwaarden:
 
@@ -117,12 +97,7 @@ $$ w \left( x \right) = -0.000625 \cdot C_1 \cdot x^3 -0.00375 \cdot x^2 - C_3 \
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -138,12 +113,9 @@ Wat is de kromming ten gevolge van de temperatuurverandering?
 ---
 ::::
 
-:::::{question} Opgave
-:nocaption:
+:::::{question-multiple-choice}
 :showanswer:
 :columns: 1
-:admonition:
-:class: exercise
 
 
 Als de temperatuur verder toeneemt, wordt de absolute waarde van maximale verplaatsing dan:
@@ -156,12 +128,7 @@ Als de temperatuur verder toeneemt, wordt de absolute waarde van maximale verpla
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---

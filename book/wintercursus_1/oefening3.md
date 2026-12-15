@@ -1,10 +1,7 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [les van 20 oktober](https://oit.tudelft.nl/CT1000/2025/week_8/session_1/intro.html) van {cite:ts}`CT1000`
 
-```
 ````
 
 # Begeleide oefening 3: Krachtenmethode en temperatuursinvloeden
@@ -12,9 +9,7 @@ Deze oefening is aangepast de [les van 20 oktober](https://oit.tudelft.nl/CT1000
 Gegeven is de volgende constructie:
 
 ```{figure-start} ./oefening1_data/temp.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :figclass: sticky-margin
 ```
 
@@ -26,12 +21,8 @@ Gegeven is de volgende constructie:
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: multiple-choice
+::::{question-multiple-choice}
 :variant: single-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Is de graad van uitwendige statisch onbepaaldheid gelijk aan de graad inwendige statisch onbepaaldheid?
@@ -42,12 +33,7 @@ Is de graad van uitwendige statisch onbepaaldheid gelijk aan de graad inwendige 
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -62,23 +48,15 @@ Er zijn {gap} onbekende oplegreacties en {gap} onbekende verbindingskrachten. Da
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} oefening1_data/stat_onbepaaldheid.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 ```
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -91,12 +69,7 @@ Er zijn {gap} evenwichtsvergelijkingen
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -109,11 +82,8 @@ De constructie is {gap}ste/de graads uitwendig statisch onbepaald
 
 ::::
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: multiple-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 :columns: 1 2 3 3
 
@@ -121,55 +91,41 @@ Welke van de volgende is wel een optie om de constructie statisch bepaald te mak
 ---
 [ ]
 ```{figure} ./oefening1_data/variant1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 ```
 > Deze constructie is geen geldig statisch bepaald systeem want het is een mechanisme geworden.
 [ ]
 ```{figure} ./oefening1_data/variant2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 ```
 > Deze constructie is geen geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode, want hoewel de constructie tweedegraads statisch onbepaald is zijn er zelfs drie statisch onbepaalde krachten toegevoegd. Daarmee is deze constructie sowieso een mechanisme geworden.
 [x]
 ```{figure} ./oefening1_data/variant3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 ```
 [ ]
 ```{figure} ./oefening1_data/variant4.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 ```
 > Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode. Het is alleen geen hele handige constructie omdat we geen vergeet-me-nietjes hebben die de vervormingen van deze constructie beschrijven.
 [ ]
 ```{figure} ./oefening1_data/variant5.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 ```
 > Deze constructie is een geldig statisch bepaald systeem om de constructie op te lossen met de krachtenmethode. Het is alleen geen hele handige constructie omdat we geen vergeet-me-nietjes hebben die de vervormingen van deze constructie beschrijven.
 [x]
 ```{figure} ./oefening1_data/variant6.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 ```
 [x]
 ```{figure} ./oefening1_data/variant7.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 ```
 ---
@@ -179,10 +135,8 @@ Welke van de volgende is wel een optie om de constructie statisch bepaald te mak
 Er wordt gekozen voor de volgende statisch bepaalde constructie:
 
 ```{figure-start} oefening1_data/stat_bepaald_temp.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
 :figclass: sticky-margin
-:number:
 ```
 
 - $ EI = 320 \, \rm{MNm}^2$
@@ -193,11 +147,8 @@ Er wordt gekozen voor de volgende statisch bepaalde constructie:
 ```{figure-end}
 ```
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: single-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 :columns: 1 2 2 2
 
@@ -207,33 +158,25 @@ Wat is de correcte kromming ten gevolge van de temperatuursinvloed in de statisc
 ---
 [x]
 ```{figure} ./oefening1_data/optie1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 ```
 > Correct, hoewel de invloed van de extensie nog wel ontbreekt (die is niet zichtbaar in het krommingsdiagram)
 [ ] 
 ```{figure} ./oefening1_data/optie2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 ```
 > Welke kant wordt warmer? Zet het materiaal dan uit of krimpt het? Welke krommingsrichting heeft dat tot gevolg?
 [ ] 
 ```{figure} ./oefening1_data/optie3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 ```
 > De temperatuursinvloed is constant.
 [ ] 
 ```{figure} ./oefening1_data/optie4.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 ```
 > De temperatuursinvloed is constant.
@@ -241,12 +184,7 @@ Wat is de correcte kromming ten gevolge van de temperatuursinvloed in de statisc
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -260,8 +198,7 @@ Wat is de kromming ten gevolge van de temperatuurverandering?
 ---
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$\kappa^{\rm{T}} = \alpha \cfrac{\Delta T}{h} = 10^{-5} \cdot \cfrac{32}{0.2} = 0.0016 \, \rm{(1/m)}$$
 
@@ -273,9 +210,7 @@ $$\kappa^{\rm{T}} = \alpha \cfrac{\Delta T}{h} = 10^{-5} \cdot \cfrac{32}{0.2} =
 Gekozen wordt voor de volgende statisch bepaalde constructie met een kinematisch equivalente belasting om de temperatuursinvloeden van buiging te modelleren:
 
 ```{figure-start} oefening1_data/kinem.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :figclass: sticky-margin
 ```
 
@@ -296,12 +231,7 @@ w_{\rm{C}} &=-\cfrac{A_{\rm{h}}}{6400} - \cfrac{A_{\rm{v}}}{7680} + \cfrac{1663}
 \end{align*}
 $$
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -321,12 +251,7 @@ MRPE[1663/32000;0.025;5]
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---

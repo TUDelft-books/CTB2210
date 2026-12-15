@@ -1,10 +1,7 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is gebaseerd op de eerste opgave uit [het tentamen van constructiemechanica 3 in 2023](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM3/opgavententamen_CM3_februari_2023.pdf) van {cite:ts}`Exam_2023`
 
-```
 ````
 
 # Begeleide oefening 2
@@ -12,9 +9,7 @@ Deze oefening is gebaseerd op de eerste opgave uit [het tentamen van constructie
 Gegeven is de volgende constructie:
 
 ```{figure-start} intro_data/struct.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur2
-:number:
 :figclass: sticky-margin
 ```
 
@@ -29,12 +24,7 @@ Gegeven is de volgende constructie:
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -59,9 +49,7 @@ Gekozen is het volgende statisch bepaalde systeem met vormveranderingsvoorwaarde
 ```{hide-sticky-margin}
 ```
 ```{figure-start} intro_data/SD.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur2
-:number:
 :figclass: sticky-margin
 ```
 
@@ -76,11 +64,7 @@ Gekozen is het volgende statisch bepaalde systeem met vormveranderingsvoorwaarde
 ```{figure-end}
 ```
 
-::::::{question} Opgave
-:type: no-input
-:nocaption:
-:class: exercise
-:admonition:
+::::::{question-no-input}
 :showanswer:
 
 Teken de vervormde constructie ten gevolge van afzonderlijk de verdeelde belasting en $N_{\rm{CD}}$.
@@ -89,25 +73,18 @@ Teken de vervormde constructie ten gevolge van afzonderlijk de verdeelde belasti
 =
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure} intro_data//verplaats_1.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur2
 ```
 
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure} intro_data/verplaats_2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur2
 ```
 
@@ -119,12 +96,7 @@ Teken de vervormde constructie ten gevolge van afzonderlijk de verdeelde belasti
 
 ::::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -148,11 +120,7 @@ M[0]
 
 ::::
 
-::::::{question} Opgave
-:type: no-input
-:nocaption:
-:class: exercise
-:admonition:
+::::::{question-no-input}
 :showanswer:
 
 Teken de vorm van de kromming ten gevolge van de temperatuurverandering.
@@ -161,20 +129,14 @@ Teken de vorm van de kromming ten gevolge van de temperatuurverandering.
 =
 
 ```{figure} ./intro_data/kromming.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur2
-:number:
 ```
 
 ---
 
 ::::::
 
-::::::{question} Opgave
-:type: no-input
-:nocaption:
-:class: exercise
-:admonition:
+::::::{question-no-input}
 :showanswer:
 
 Teken de constructie inclusief kinematisch equivalente krachten als gevolg van de temperatuurinvloed.
@@ -183,9 +145,7 @@ Teken de constructie inclusief kinematisch equivalente krachten als gevolg van d
 =
 
 ```{figure-start} intro_data/statisch_onbepaald.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur2
-:number:
 ```
 
 - $EI = 20 \ \rm{MNm^2}$
@@ -198,11 +158,7 @@ Teken de constructie inclusief kinematisch equivalente krachten als gevolg van d
 
 ::::::
 
-::::::{question} Opgave
-:type: no-input
-:nocaption:
-:class: exercise
-:admonition:
+::::::{question-no-input}
 :showanswer:
 
 Teken de vervormingen ten gevolge van de kinematisch equivalente krachten als gevolg van de temperatuurinvloed.
@@ -211,21 +167,14 @@ Teken de vervormingen ten gevolge van de kinematisch equivalente krachten als ge
 =
 
 ```{figure} intro_data/verplaats_3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur2
-:number:
 ```
 
 ---
 
 ::::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -249,12 +198,7 @@ M[2]
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -268,12 +212,7 @@ $N_{\rm{CD}}= $ {gap} $\rm{kN}$
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---

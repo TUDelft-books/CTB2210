@@ -10,8 +10,6 @@ De inwendige statisch bepaaldheid is meer werk om te berekenen. Als de construct
 ```{figure} ./determinancy_data/gesloten_vs_open.svg
 ---
 name: gesloten_vs_open
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
 ---
 
@@ -27,9 +25,8 @@ Deze twee categorieën worden samen behandeld in hoofdstuk 4.5.2 en 4.5.3 van he
 
 Voor de berekening van uitwendig statisch onbepaaldheid gelden de volgende stappen:
 
-::::::{prf:algorithm} Graad van uitwendig statisch onbepaaldheid
-:nonumber: true
-:label: graad_uitwendig_stat_onbepaaldheid
+::::::{stappenplan}
+:name: graad_uitwendig_stat_onbepaaldheid
 
 1. Splits de constructie in alle vormvaste delen die ten opzichte van elkaar kunnen roteren als je de opleggingen zou weghalen. Teken het vrijlichaamsschema van deze scharnierende delen.
 2. Tel het aantal onbekende krachten: de oplegreacties en verbindingskrachten in de scharnieren (de even grote maar tegengestelde reactiekrachten tellen niet apart mee)
@@ -40,14 +37,11 @@ Voor de berekening van uitwendig statisch onbepaaldheid gelden de volgende stapp
 
 Als voorbeeld bepalen we de uitwendige statisch onbepaaldheid van onderstaande constructie.
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 
 ```{figure} ./determinancy_data/Example.svg
 ---
 name: example_sd
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
 figclass: sticky-margin
 ---
@@ -58,14 +52,11 @@ figclass: sticky-margin
 
 1. Splits de constructie in alle vormvaste delen die ten opzichte van elkaar kunnen roteren als je de opleggingen zou weghalen. Teken het vrijlichaamsschema van deze scharnierende delen.
 
-   ::::::{prf:example}
-   :nonumber: true
+   ::::::{example}
 
    ```{figure} ./determinancy_data/Example_1.svg
    ---
    name: example_sd_1
-   align: center
-   number:
    source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
    ---
 
@@ -77,14 +68,11 @@ figclass: sticky-margin
 
 2. Tel het aantal onbekende krachten: de oplegreacties en verbindingskrachten in de scharnieren (de even grote maar tegengestelde reactiekrachten tellen niet apart mee)
 
-   ::::::{prf:example}
-   :nonumber: true
+   ::::::{example}
 
    ```{figure} ./determinancy_data/Example_2.svg
    ---
    name: example_sd_2
-   align: center
-   number:
    source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
    ---
    
@@ -95,14 +83,11 @@ figclass: sticky-margin
 
 3. Tel het evenwichtsvergelijkingen: 3 evenwichtsvergelijkingen per vormvaste deel van de constructie
 
-   ::::::{prf:example}
-   :nonumber: true
+   ::::::{example}
 
    ```{figure} ./determinancy_data/Example_3.svg
    ---
    name: example_sd_3
-   align: center
-   number:
    source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
    ---
    
@@ -114,8 +99,7 @@ figclass: sticky-margin
 
 4. De graad van statisch onbepaaldheid is het aantal oplegreacties + verbindingskrachten - aantal evenwichtsvergelijkingen
 
-   ::::::{prf:example}
-   :nonumber: true
+   ::::::{example}
 
    De graad van uitwendig statisch onbepaalheid voor dit voorbeeld $6 + 2 - 6 = 2 $.
 
@@ -129,9 +113,8 @@ figclass: sticky-margin
 ## Bepalen graad van inwendig statisch onbepaaldheid
 Voor de berekening van inwendig statisch onbepaaldheid gelden de volgende stappen:
 
-::::::{prf:algorithm} Graad van inwendig statisch onbepaaldheid
-:nonumber: true
-:label: graad_inwendig_stat_onbepaaldheid
+::::::{stappenplan}
+:name: graad_inwendig_stat_onbepaaldheid
 
 1. Controleer of de constructie open is. Als de constructie open is, dan is de inwendige statisch bepaaldheid gelijk aan de uitwendige statisch bepaaldheid en voldoet de simpelere berekening voor uitwendige statisch onbepaaldheid. Zo niet, ga verder met stap 2.
 2. Splits de constructie in alle losse knopen en staven, en teken het vrijlichaamsschema voor mogelijke krachten op de knopen. Houd daarbij rekening houdend met scharnieren, opleggingen en vrije uiteindes.
@@ -144,14 +127,11 @@ Eventueel kan je ook nog onderscheid maken tussen pendelstaven en reguliere stav
 
 ::::::
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 
 ```{figure} ./determinancy_data/Example_abc.svg
 ---
 name: example_sd_abc
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
 figclass: sticky-margin
 ---
@@ -164,8 +144,7 @@ Als voorbeeld bepalen we de inwendige statisch onbepaaldheid van deze constructi
 
 1. Controleer of de constructie open is. Als de constructie open is, dan is de inwendige statisch bepaaldheid gelijk aan de uitwendige statisch bepaaldheid en voldoet de simpelere berekening voor uitwendige statisch onbepaaldheid. Zo niet, ga verder met stap 2.
 
-   ::::::{prf:example}
-   :nonumber: true
+   ::::::{example}
 
    De constructie is gesloten vanwege de lus $\rm{BDC}$. De inwendige statisch bepaaldheid is dus niet gelijk aan de uitwendige statisch bepaaldheid en de simpelere berekening voor uitwendige statisch onbepaaldheid kan niet worden gebruikt. Er moet verder worden gegaan met stap 2.
 
@@ -173,8 +152,7 @@ Als voorbeeld bepalen we de inwendige statisch onbepaaldheid van deze constructi
 
 2. Splits constructie in alle losse knopen en staven, en teken het vrijlichaamsschema voor mogelijke krachten op de knopen. Houd daarbij rekening houdend met welke staven en opleggingen er aan de knopen verbonden zijn.
 
-   ::::::{prf:example}
-   :nonumber: true
+   ::::::{example}
 
    De constructie bestaat uit 4 knopen:
    - Op knoop $\rm{A}$ en $\rm{B}$ werken onbekende oplegreacties.
@@ -188,8 +166,6 @@ Als voorbeeld bepalen we de inwendige statisch onbepaaldheid van deze constructi
    ```{figure} ./determinancy_data/Example_4.svg
    ---
    name: example_sd_4
-   align: center
-   number:
    source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
    ---
    
@@ -199,17 +175,14 @@ Als voorbeeld bepalen we de inwendige statisch onbepaaldheid van deze constructi
 
 3. Teken het vrijlichaamsschema voor de staven: teken de even grote maar tegengestelde reactiekrachten op de staven ten gevolge van de krachten op de knopen.
 
-   ::::::{prf:example}
-   :nonumber: true
+   ::::::{example}
 
    De krachten en momenten zoals getekend op de knopen kunnen in tegengestelde richting op de staven worden getekend.
 
    ```{figure} ./determinancy_data/Example_5.svg
    ---
    name: example_sd_5
-   align: center
    source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
-   number:
    ---
    
    ```
@@ -218,15 +191,12 @@ Als voorbeeld bepalen we de inwendige statisch onbepaaldheid van deze constructi
 
 4. Tel het aantal onbekende krachten: oplegreacties en staafkrachten (de even grote maar tegengestelde reactiekrachten tellen niet apart mee)
 
-   ::::::{prf:example}
-   :nonumber: true
+   ::::::{example}
 
    ```{figure} ./determinancy_data/Example_6.svg
    ---
    name: example_sd_6
-   align: center
    source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
-   number:
    ---
 
    ```
@@ -237,15 +207,12 @@ Als voorbeeld bepalen we de inwendige statisch onbepaaldheid van deze constructi
 
 5. Tel het aantal onafhankelijke evenwichtsvergelijkingen dat je op elk vrijlichaamsschema kan toepassen om de onbekende krachten te bepalen.
 
-   ::::::{prf:example}
-   :nonumber: true
+   ::::::{example}
 
    ```{figure} ./determinancy_data/Example_9.svg
    ---
    name: example_sd_9
-   align: center
    source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
-   number:
    ---
    
    ```
@@ -260,8 +227,7 @@ Als voorbeeld bepalen we de inwendige statisch onbepaaldheid van deze constructi
 
 6. De graad van statisch onbepaaldheid is het aantal onbekende oplegreacties + onbekende staafkrachten - aantal evenwichtsvergelijkingen
 
-   ::::::{prf:example}
-   :nonumber: true
+   ::::::{example}
 
    De graad van inwendig statisch onbepaalheid voor dit voorbeeld $ 4 + 20 - 22 = 2 $.
 
@@ -276,13 +242,10 @@ Dit onderwerp is [in les 4](https://collegerama.tudelft.nl/Mediasite/Channel/pub
 
 ## Extra opgaves
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 De opgaves uit de boeken van Hartsuijker en Welleman zijn geen onderdeel van de CC BY licentie van dit boek. Op deze opgaves zijn alle rechten voorbehouden.
 
-```
 ````
 
 - Opgaves 4.11 - 4.22, van hoofdstuk 4 van het boek *Mechanica: Evenwicht* {cite:p}`Hartsuijker1999`. Negeer de vragen over kinematisch bepaaldheid. Antwoorden zijn beschikbaar op [deze website](https://icozct.tudelft.nl/TUD_CT/bookanswers/vol1/Chapter4/).

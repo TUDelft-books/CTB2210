@@ -4,9 +4,7 @@ Gegeven is de volgende constructie:
 
 ```{figure} ./graad_bepalen_data/Oefening_1.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
 ---
 
@@ -16,12 +14,7 @@ Bepaal de graad van inwendig statisch onbepaaldheid. Hoewel je onderscheid kan m
 
 ## Geen onderscheid tussen pendelstaven en reguliere staven
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -38,22 +31,17 @@ Er zijn {gap} onbekende oplegreacties en {gap} onbekende staafkrachten. Dat zijn
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} ./graad_bepalen_data/Oefening_2.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
-number:
 ---
 
 ```
 
 ```{figure} ./graad_bepalen_data/Oefening_3.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
 ---
 
@@ -63,12 +51,7 @@ Er zijn *6* onbekende oplegreacties en *34* onbekende staafkrachten. Dat zijn *4
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -85,37 +68,27 @@ Er zijn {gap} evenwichtsvergelijkingen vanuit knopen en {gap} vanuit staven. Dat
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Voor knoop $\rm{A}$, $\rm{E}$ en $\rm{G}$ zijn er enkel krachten in verticale en horizontale richting, dus zijn er $2$ evenwichtsvergelijkingen. Voor de anderen knopen zijn er ook momenten dus $3$ evenwichtsvergelijkingen per knoop. Dat geeft $\left( 2 +2 +2 +3+3+3 \right) = 15$ evenwichtsvergelijkingen vanuit knopen. Alle staven hebben drie evenwichtsvergelijkingen, dus dat geeft $\left( 7 \cdot 3 \right) = 21$ evenwichtsvergelijkingen vanuit staven. Dat zijn $36$ evenwichtsvergelijkingen in totaal.
 
 ```{figure} ./graad_bepalen_data/Oefening_4.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
-number:
 ---
 
 ```
 
 ```{figure} ./graad_bepalen_data/Oefening_5.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
-number:
 ---
 
 ```
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -128,8 +101,7 @@ De constructie is {gap}ste/de graads inwendig statisch onbepaald.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$40 - 36 = 4 $$
 
@@ -139,12 +111,9 @@ $$40 - 36 = 4 $$
 
 Herhaal nu de berekening maar nu wel onderscheid maakt tussen pendelstaven en reguliere staven.
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: multiple-select
 :columns: 4
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Welke staaf/staven zijn pendelstaven?
@@ -166,19 +135,13 @@ Welke staaf/staven zijn pendelstaven?
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Alleen staaf $\rm{EG}$ gaat van een scharnierende verbinding naar een scharnierende verbinding.
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -194,23 +157,18 @@ Er zijn {gap} onbekende oplegreacties en {gap} onbekende staafkrachten. Dat zijn
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} ./graad_bepalen_data/Oefening_2_2.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
-number:
 ---
 
 ```
 
 ```{figure} ./graad_bepalen_data/Oefening_3_2.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
-number:
 ---
 
 ```
@@ -221,12 +179,7 @@ Door de pendelstaaf zijn er 2 minder onbekende krachten.
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -243,16 +196,13 @@ Er zijn {gap} evenwichtsvergelijkingen vanuit knopen en {gap} vanuit staven. Dat
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Hoewel er minder krachten werken op knoop $\rm{E}$ en $\rm{G}$ dan voorheen, zijn er nog steeds $2$ evenwichtsvergelijkingen toepasbaar omdat er nog krachten in verschillende richtingen werken.
 
 ```{figure} ./graad_bepalen_data/Oefening_4_2.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
-number:
 ---
 
 ```
@@ -261,9 +211,7 @@ Voor de staaf $\rm{EG}$ is nu nog maar één evenwichtsvergelijking nodig (krach
 
 ```{figure} ./graad_bepalen_data/Oefening_5_2.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch
-number:
 ---
 
 ```
@@ -271,12 +219,7 @@ number:
 ::::
 
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -289,8 +232,7 @@ De constructie is {gap}ste/de graads inwendig statisch onbepaald.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$38 - 34 = 4 $$
 

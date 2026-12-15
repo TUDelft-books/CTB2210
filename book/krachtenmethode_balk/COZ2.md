@@ -14,8 +14,6 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} ./COZ2_data/constructie.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_balk_dubbel
 ---
@@ -27,22 +25,18 @@ $$ EI = 50 \, \rm{MNm}^2 $$
 ```{figure-end}
 ```
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal het moment in $\rm{B}$.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De constructie is 3-voudig statisch onbepaald. Er wordt gekozen voor de volgende statisch bepaalde constructie om de statisch onbepaalde oplegreacties te vinden:
 
 ```{figure} ./COZ2_data/FBD1.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_balk_dubbel
 ---
@@ -62,8 +56,6 @@ Voor het oplossen van $\rm{M_B}$ en $\rm{B_v}$ wordt de statisch bepaalde constr
 
 ```{figure} ./COZ2_data/Superpositie.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_balk_dubbel
 ---
 
@@ -103,15 +95,13 @@ M_{\rm{B}} = 196.56 \ \rm{kNm} \, (⌢) \qquad B_{\rm{v}} = 77.04 \ \rm{kN} \, (
 $$
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de verticale oplegreactie in $\rm{A}$.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Verticaal evenwicht geeft:
 

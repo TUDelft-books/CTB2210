@@ -1,12 +1,9 @@
 % source files on https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/stijfheid_steunpunt
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze instructie is aangepast van de [les van 23 oktober van het vak CT1000S Structural Mechanics 2024/2025](https://oit.tudelft.nl/CT1000/2024/week_8/session_2/intro.html) van {cite:ts}`CT1000_2024`
 
-```
 ````
 
 # Begeleide oefening 2
@@ -14,8 +11,6 @@ Deze instructie is aangepast van de [les van 23 oktober van het vak CT1000S Stru
 Gegeven is de volgende constructie:
 
 ```{figure-start} ./lesoefeningen_data/structure.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/stijfheid_steunpunt
 :figclass: sticky-margin
 ```
@@ -24,12 +19,7 @@ $EI = \cfrac{250}{3} \ \rm{MNm}^2$
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -43,12 +33,7 @@ De constructie is {gap}ste/de graads inwendig statisch onbepaald.
 
 ## Extremen
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -76,8 +61,7 @@ M[0]
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 Als deel $\rm{BC}$ geen buigstijfheid meer heeft ontstaan er feitelijk twee losse liggertjes waarvan de linker 25 $\rm{mm}$ zakt. Dit levert de onderstaande krachten en verplaatsingen:
 
@@ -92,12 +76,7 @@ Als deel $\rm{BC}$ geen buigstijfheid meer heeft ontstaan er feitelijk twee loss
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -125,14 +104,11 @@ M[-4.6875]
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 Er wordt gekozen voor het onderstaande statisch bepaalde systeem, waarbij scharnieren en onbekende momentenparen zijn toegevoegd in $\rm{B}$ en $\rm{C}$. 
 
 ```{figure-start} ./lesoefeningen_data/SB_systeem1.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/stijfheid_steunpunt
 ```
 
@@ -169,8 +145,6 @@ De zakkingen in het midden van de delen $\rm{AB}$ en $\rm{CD}$ kunnen worden bep
 Voor het geval van variabele $n$ is het volgende statisch bepaalde systeem:
 
 ```{figure-start} ./lesoefeningen_data/SB.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/stijfheid_steunpunt
 :figclass: sticky-margin
 ```
@@ -180,12 +154,7 @@ $EI = \cfrac{250}{3} \ \rm{MNm}^2$
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -201,20 +170,15 @@ M[0]
 
 ::::
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Voor alleen de zakking:
 
 ```{figure} ./lesoefeningen_data/belasting_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/stijfheid_steunpunt
-:number:
 ```
 
-:::::{question}
-:type: no-input
-:nocaption:
+:::::{question-no-input-inline}
 :showanswer:
 
 Schets de mogelijke vervormingen:
@@ -223,19 +187,15 @@ Schets de mogelijke vervormingen:
 =
 
 ```{figure} ./lesoefeningen_data/vervorming_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/stijfheid_steunpunt
-:number:
 ```
 
 ---
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
+::::{question-short-answer-inline} Opgave
 :variant: gaps
-:nocaption:
 :showanswer:
 
 ---
@@ -261,27 +221,21 @@ M[-12.5]
 
 ::::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 Als $A_{\rm{v}}$ en $D_{\rm{v}}$ gelijk zijn aan 0 dan kan de constructie vrij vervormen en onstaat er geen buiging.
 
 ::::
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Voor alleen de statisch onbepaalde krachten (dus geen zakking):
 
 ```{figure} ./lesoefeningen_data/belasting_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/stijfheid_steunpunt
-:number:
 ```
 
-:::::{question}
-:type: no-input
-:nocaption:
+:::::{question-no-input-inline}
 :showanswer:
 
 Schets de mogelijke vervormingen:
@@ -290,19 +244,15 @@ Schets de mogelijke vervormingen:
 =
 
 ```{figure} ./lesoefeningen_data/vervorming_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/stijfheid_steunpunt
-:number:
 ```
 
 ---
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
+::::{question-short-answer-inline} Opgave
 :variant: gaps
-:nocaption:
 :showanswer:
 
 ---
@@ -340,8 +290,7 @@ M[0]
 
 ::::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 De momenten $M_{\rm{B}}$ en $M_{\rm{C}}$ kunnen worden bepaald door respectievelijk $A_{\rm{v}}$ en $D_{\rm{v}}$ te verplaatsen naar $\rm{B}$ en $\rm{C}$. 
 
@@ -360,12 +309,7 @@ $$ w_{\rm{D}} \left( A_{\rm{v}}, D_{\rm{v}} \right) = -0.025 - 10 \cdot \left( 0
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -387,8 +331,7 @@ M[2]
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 Oplossen van de vergelijkingen levert:
 
@@ -398,9 +341,7 @@ Oplossen van de vergelijkingen levert:
 Deze functies kunnen ook geplot worden:
 
 ```{figure} lesoefeningen_data/steunpuntszetting.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/stijfheid_steunpunt
-:number:
 ```
 
 ::::

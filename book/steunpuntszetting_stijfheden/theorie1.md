@@ -5,24 +5,19 @@
 Steunpuntszettingen zorgen bij statisch bepaalde constructies niet voor krachten of vervormingen door rek, er zullen hoogstens verplaatsingen en rotaties van elementen als geheel plaatsvinden.
 
 ```{figure} ./theorie_data/SB.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
 :figclass: sticky-margin
-:number:
 ```
 
 Bij uitwendig statisch onbepaalde constructies zijn rekloze verplaatsingen en rotaties niet mogelijk. Echter, omdat voor het berekeningen van statisch onbepaalde constructies de verplaatsingen sowieso geëvalueerd moeten worden kunnen deze extra verplaatsingen daarin worden meegenomen zonder dat het oplossingsproces verandert. De steunpuntsverplaatsingen zullen bij de bepaling van verplaatsingen vanzelf terecht komen in de vormveranderingsvoorwaardes.
 
 De toepassing van steunpuntszettingen op een statisch onbepaalde constructie wordt in een voorbeeld getoond met de krachtenmethode, specifiek de hoekveranderingsvergelijkingen. Andere methodes zijn ook mogelijk.
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 :label: steunpunt_0
 
 ```{figure-start} ./theorie_data/constructie.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
 ---
 ```
@@ -37,13 +32,10 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 1. Bepaal de graad van statische bepaaldheid.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: steunpunt_1
 
     ```{figure} ./theorie_data/statisch_onbepaaldheid.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
     ```
 
@@ -53,16 +45,13 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 2. Transformeer de constructie in een statisch bepaald systeem door opleggingen weg te nemen, de constructie te splitsen bij een pendelstaaf, of scharnieren toe te voegen: voeg onbekende statisch onbepaalde krachten en vervormingsvoorwaardes toe voor elke opleggging die je hebt weggenomen en scharnieren die je hebt toegevoegd. Let op dat je de constructie niet transformeert tot een (gedeeltelijk) mechanisme! Kies een statisch bepaald systeem dat makkelijk is uit te rekenen: elementen verplaatsen bij voorkeur niet als ze ook al roteren en je kan vergeet-me-nietjes herkennen in het statisch bepaalde systeem.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: steunpunt_2
 
     Er wordt hier gekozen voor hoekveranderingsvergelijkingen. Dat geeft dit statisch bepaalde systeem.
 
     ```{figure-start} ./theorie_data/SB-systeem.svg
     ---
-    align: center
-    number:
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
     ---
     ```
@@ -76,52 +65,38 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 3. Los de verplaatsing op in termen van de onbekende onbepaalde krachten zoals je normaal zou doen voor een statisch bepaalde constructie.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: steunpunt_3
 
     Met behulp van vergeet-me-nietjes kunnen de rotaties worden gevonden ten gevolge van de momenten en verdeelde belasting. De staaf roteert ook nog als geheel, deze rotatie moet ook worden meegenomen. 
 
     :::::{grid}
-    :class-container: center-grid
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/verplaatsing_1.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
     ```
 
     ::::
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/verplaatsing_2.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
     ```
     ::::
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/verplaatsing_3.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
     ```
     ::::
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/verplaatsing_4.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
     ```
     ::::
@@ -136,8 +111,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 4. Gebruik je vormveranderingsvoorwaarden om de statisch onbepaalde krachten op te lossen
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: steunpunt_4
 
     $\varphi _{\rm{B}}^{{\rm{AB}}} = \varphi _{\rm{B}}^{{\rm{BC}}}$ en $ \varphi_{\rm{C}} = 0$ geeft:
@@ -157,13 +131,10 @@ Dit onderwerp is in [les 11](https://collegerama.tudelft.nl/Mediasite/Channel/pu
 
 ## Extra opgaves
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 De opgaves zijn geen onderdeel van de CC BY licentie van dit boek. Op deze opgaves zijn alle rechten voorbehouden.
 
-```
 ````
 
 - Opgaves 6.1 - 6.18, 6.20, 6.22 - 6.24 in hoofdstuk 6.3 van het boek Mechanica, Statisch onbepaalde constructies en bezwijkanalyse {cite:p}`Hartsuijker2016`. Er zijn helaas geen antwoorden beschikbaar.

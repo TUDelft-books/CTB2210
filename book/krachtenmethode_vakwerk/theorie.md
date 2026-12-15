@@ -3,9 +3,8 @@
 
 De krachtenmethode is een aanpak om statisch onbepaalde constructies door te rekenen. In deze methode wordt de constructie aangepast naar een statisch bepaalde constructie met vormveranderingsvoorwaarden. Vervolgens kan je de constructie oplossen zoals je gewend bent van statisch bepaalde constructies. De krachtenmethode bestaat altijd uit de volgende stappen:
 
-::::::{prf:algorithm} Krachtenmethode
-:nonumber: true
-:label: krachtenmethode_algoritme
+::::::{stappenplan}
+:name: krachtenmethode_algoritme
 
 1. Bepaal de graad van statische bepaaldheid.
 2. Transformeer de constructie in een statisch bepaald systeem door opleggingen weg te nemen, de constructie te splitsen bij pendelstaven of scharnieren toe te voegen: voeg onbekende statisch onbepaalde krachten en vervormingsvoorwaarden toe voor elke oplegging die je hebt weggenomen, aansluiting van de pendelstaven die je hebt weggenomen en scharnieren die je hebt toegevoegd. Let op dat je de constructie niet transformeert tot een (gedeeltelijk) mechanisme!
@@ -14,24 +13,18 @@ De krachtenmethode is een aanpak om statisch onbepaalde constructies door te rek
     ``````{tab-item} Weghalen oplegging
 
     `````{grid} 2
-    :class-container: center-grid
 
     ````{grid-item}
-    :columns: auto
 
     ```{figure} theorie_data/aanpas_1.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     ```` 
     ````{grid-item}
 
     ```{figure-start} theorie_data/aanpas_1_2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     $w_1 \left( N \right) = w_2 \left( N \right) \to N$
@@ -49,24 +42,18 @@ De krachtenmethode is een aanpak om statisch onbepaalde constructies door te rek
     ``````{tab-item} Splitsen constructie bij pendelstaven
 
     `````{grid} 2
-    :class-container: center-grid
 
     ````{grid-item}
-    :columns: auto
 
     ```{figure} theorie_data/aanpas_2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     ````
     ````{grid-item}
 
     ```{figure-start} theorie_data/aanpas_2_2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     $$ w \left( B_{\rm{v}} \right) = 0 \to B_{\rm{v}}$$
@@ -79,24 +66,18 @@ De krachtenmethode is een aanpak om statisch onbepaalde constructies door te rek
     ``````
     ``````{tab-item} Toevoegen scharnieren
     `````{grid} 2
-    :class-container: center-grid
 
     ````{grid-item}
-    :columns: auto
 
     ```{figure} theorie_data/aanpas_3.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     ````
     ````{grid-item}
 
     ```{figure-start} theorie_data/aanpas_3_2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     $\varphi_1 \left( M \right) = \varphi_2 \left( M \right) \to M$
@@ -123,16 +104,13 @@ De krachtenmethode is een aanpak om statisch onbepaalde constructies door te rek
 
 We behandelen de toepassing op constructies die enkel op rek worden beoordeeld met het volgende voorbeeld.
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 :label: sd_extsimpel_0
 
 ```{figure-start} ./theorie_data/constructie.svg
 ---
-align: center
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-number:
 ---
 
 ```
@@ -147,17 +125,14 @@ number:
 
 1. Bepaal de graad van statische bepaaldheid.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_extsimpel_1
 
     Voor ons voorbeeld zijn we geïnteresseerd in de interne krachtenverdeling, dus moeten we de graad van interne statische onbepaaldheid evalueren. Echter is deze constructie open, dus is er geen verschil tussen interne en externe statische onbepaaldheid:
 
     ```{figure} ./theorie_data/statisch_onbepaaldheid.svg
     ---
-    align: center
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    number:
     ---
     
     ```
@@ -170,44 +145,33 @@ number:
 
 2. Transformeer de constructie in een statisch bepaald systeem door opleggingen weg te nemen, de constructie te splitsen bij een pendelstaaf, of scharnieren toe te voegen: voeg onbekende statisch onbepaalde krachten en vervormingsvoorwaardes toe voor elke opleggging die je hebt weggenomen en scharnieren die je hebt toegevoegd. Let op dat je de constructie niet transformeert tot een (gedeeltelijk) mechanisme!
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_extsimpel_2
 
     Er zijn hier enkele opties, waarvan er enkele hieronder worden getoond:
 
     ::::{grid} 3
-    :class-container: center-grid
 
     :::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie1.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     :::
 
     :::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     :::
 
     :::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie3.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     :::
@@ -217,37 +181,27 @@ number:
     De mogelijke vervormingen van elke constructie kunnen geschetst worden.
     
     ::::{grid} 3
-    :class-container: center-grid
 
     :::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/verpl_2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     :::
 
     :::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie2_verpl.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     :::
 
     :::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie3_verpl.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     :::
@@ -260,17 +214,14 @@ number:
 
 3. Los de verplaatsing op in termen van de onbekende onbepaalde krachten zoals je normaal zou doen voor een statisch bepaalde constructie.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_extsimpel_4
 
     We hebben de volgende statisch bepaalde constructie gekozen met vervormingsvoorwaarde $w_{\rm{B}}\left( B_{\rm{v}} \right) = 0$:
 
     ```{figure-start} ./theorie_data/SB-systeem.svg
     ---
-    align: center
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    number:
     ---
 
     ```
@@ -284,16 +235,13 @@ number:
     Zonder een berekening te maken kunnen we voor de afzonderlijke krachten de verplaatsingen schetsen:
 
     ::::{grid} 2
-    :class-container: center-grid
 
     :::{grid-item}
 
     De verdeelde belasting zorgt voor verlenging van de statisch bepaalde constructie:
 
     ```{figure} ./theorie_data/verpl_1.svg
-    :align: center
     :source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     :::
@@ -303,9 +251,7 @@ number:
     De statisch onbepaalde kracht zorgt voor verkorting van de statisch bepaalde constructie, zoals eerder ook al getekend:
 
     ```{figure} ./theorie_data/verpl_2.svg
-    :align: center
     :source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     :::
@@ -330,8 +276,7 @@ number:
 
 4. Gebruik je vormveranderingsvoorwaarden om de statisch onbepaalde krachten op te lossen
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_extsimpel_5
 
     $$
@@ -345,9 +290,7 @@ number:
     Dit leidt tot de volgende andere resultaten:
 
     ```{figure} ./theorie_data/Nlijn.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
 
     $w_{\rm{C}} = 1.2 \ \rm{mm} \left( \downarrow \right) $
@@ -355,9 +298,7 @@ number:
     Dit geeft de volgende vervormde constructie (op schaal):
     
     ```{figure} ./theorie_data/vervormde_constructie.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
-    :number:
     ```
     
     ::::::

@@ -1,10 +1,7 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [pagina over de krachtenmethode voor vakwerkconstructies](https://oit.tudelft.nl/CEG-mechanics-BSc/NL/statically_inderminate/force_method/extension.html) van {cite:ts}`CEG_mechanics_BSc`
 
-```
 ````
 
 # COZ opgave 2.4
@@ -22,27 +19,21 @@ Gegeven is de volgende constructie:
 
 ```{figure} ./coz_data/constructie_4.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
 ---
 
 ```
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is de graad van uitwendig statisch bepaaldheid van deze constructie?
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} coz_data/uitwerking4.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
 ```
 
@@ -50,15 +41,13 @@ $ 10 - 9 = 1 $
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is de graad van inwendig statisch bepaaldheid van deze constructie?
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De inwendige graad van statisch onbepaaldheid is gelijk aan de graad van uitwendig statisch onbepaaldheid omdat de constructie open is.
 

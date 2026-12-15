@@ -14,8 +14,6 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} ./COZ4_data/constructie.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_raamwerk
 name: COZ_kracht_verpl_matrix
@@ -29,57 +27,49 @@ name: COZ_kracht_verpl_matrix
 ```{figure-end}
 ```
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de verplaatsing van $\rm{D}$.
 
 ::::
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 $5.1 \, \rm{mm}$ naar beneden.
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de dwarskracht in $\rm{BC}$.
 
 ::::
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 Absolute waarde van $13.6 \, \rm{kN}$
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal het inklemmingsmoment in $\rm{B}$.
 
 ::::
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 $34 \, \rm{kNm}$ (↻)
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal het moment net links van $\rm{C}$.
 
 ::::
 
-::::{admonition} Antwoord
-:class: solution, dropdown
+::::{antwoord}
 
 $85 \, \rm{kNm}$ (◠)
 

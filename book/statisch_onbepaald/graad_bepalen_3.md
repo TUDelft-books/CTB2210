@@ -4,10 +4,8 @@ Gegeven is de volgende constructie:
 
 ```{figure} graad_bepalen_data/Oefening_10.svg
 ---
-align: center
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch_3
-number:
 ---
 
 ```
@@ -16,12 +14,7 @@ Bepaal de graad van uitwendig en inwendig statisch onbepaaldheid.
 
 ## Uitwendig statisch onbepaaldheid
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -37,26 +30,18 @@ Er zijn {gap} onbekende oplegreacties en {gap} onbekende verbindingskrachten. Da
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} graad_bepalen_data/Oefening_11.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch_3
-number:
 ---
 
 ```
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -69,26 +54,18 @@ Er zijn {gap} evenwichtsvergelijkingen
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} graad_bepalen_data/Oefening_12.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch_3
-number:
 ---
 
 ```
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -101,8 +78,7 @@ De constructie is {gap}ste/de graads uitwendig statisch onbepaald
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $3 - 3 = 0$
 
@@ -110,12 +86,7 @@ $3 - 3 = 0$
 
 ## Inwendig statisch onbepaaldheid
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -131,37 +102,27 @@ Er zijn {gap} onbekende oplegreacties en {gap} onbekende staafkrachten. Dat zijn
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Er zijn *3* onbekende oplegreacties en *19* onbekende staafkrachten. Dat zijn *22* onbekende krachten in totaal.
 
 ```{figure} graad_bepalen_data/Oefening_13.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch_3
-number:
 ---
 
 ```
 
 ```{figure} graad_bepalen_data/Oefening_15.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch_3
-number:
 ---
 
 ```
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -178,35 +139,25 @@ Er zijn {gap} evenwichtsvergelijkingen vanuit knopen en {gap} vanuit staven. Dat
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} graad_bepalen_data/Oefening_14.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch_3
-number:
 ---
 
 ```
 
 ```{figure} graad_bepalen_data/Oefening_16.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch_3
-number:
 ---
 
 ```
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -219,8 +170,7 @@ De constructie is {gap}ste/de graads uitwendig statisch onbepaald.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $23 - 22 = 1 $
 

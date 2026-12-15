@@ -1,10 +1,7 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast van deze [opgave](https://oit.tudelft.nl/CT1000/2024/week_4/session_3/intro.html) van {cite:ts}`CT1000_2024`.
 
-```
 ````
 
 # COZ opgave 2.10
@@ -21,8 +18,6 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} ./COZ_data/constructie3.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main/krachtenmethode_williot_2
 name: opgehangen_balk_scheef
@@ -37,8 +32,7 @@ name: opgehangen_balk_scheef
 ```{figure-end}
 ```
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de verplaatsing van knoop $\rm{E}$ met de krachtenmethode.
 
@@ -46,8 +40,7 @@ Tip: als je de opleggingen verandert in rolopleggingen krijg je een complexe ver
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 De verplaatsing van $\rm{E}$ is $6.147 \, \rm{mm}$ naar beneden.
 ::::

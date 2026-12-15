@@ -4,22 +4,15 @@ Gegeven is de volgende constructie:
 
 ```{figure} graad_bepalen_data/Oefening_6_2.svg
 ---
-align: center
 figclass: sticky-margin
 source: graad_bepalen_data/Oefening_6_2.py
-number:
 ---
 
 ```
 
 Bepaal de graad van uitwendig statisch onbepaaldheid.
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -36,26 +29,18 @@ Er zijn {gap} onbekende oplegreacties en {gap} onbekende verbindingskrachten. Da
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} graad_bepalen_data/Oefening_8.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch_2
-number:
 ---
 
 ```
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -68,25 +53,17 @@ Er zijn {gap} evenwichtsvergelijkingen
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} graad_bepalen_data/Oefening_9.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/graad_statisch_2
-number:
 ---
 ```
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -99,8 +76,7 @@ De constructie is {gap}ste/de graads uitwendig statisch onbepaald
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$13 - 12 = 1 $$
 

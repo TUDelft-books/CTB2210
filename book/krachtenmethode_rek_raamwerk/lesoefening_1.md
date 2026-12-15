@@ -1,19 +1,14 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [tentamenopdracht van 9 december 2025](https://oit.tudelft.nl/CT1000/2025/week_15/session/intro.html) van {cite:ts}`CT1000`
 
-```
 ````
 
 # Begeleide oefening
 
 ```{figure-start} ./lesoefening_data/constructie.svg
-:align: center
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/exam_SOB
-:number:
 ```
 
 - $EI = 768 \ \rm{MNm^2}$
@@ -22,12 +17,7 @@ Deze oefening is aangepast de [tentamenopdracht van 9 december 2025](https://oit
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -42,19 +32,15 @@ De constructie is {gap}ste/de graads inwendig statisch onbepaald.
 
 % https://oit.tudelft.nl/CT1000/2025/week_15/session/intro.html
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Gegeven is de volgende mogelijke aangepaste constructie:
 
 ```{figure} ./lesoefening_data/optie_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB
-:number:
 ```
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -68,9 +54,7 @@ Is deze constructie statisch bepaald, statisch onbepaald of een mechanisme?
 
 :::::
 
-:::::{question}
-:type: no-input
-:nocaption:
+:::::{question-no-input-inline}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolge van het moment $M_{\rm{A}}$::
@@ -79,17 +63,14 @@ Schets de mogelijke vervormingen ten gevolge van het moment $M_{\rm{A}}$::
 =
 
 ```{figure} ./lesoefening_data/optie_1_verplaatsing.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -106,19 +87,15 @@ Is deze aangepaste constructie een goede keuze voor de krachtenmethode?
 
 ::::::
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Gegeven is de volgende mogelijke aangepaste constructie:
 
 ```{figure} ./lesoefening_data/optie_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB
-:number:
 ```
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -132,8 +109,7 @@ Is deze constructie statisch bepaald, statisch onbepaald of een mechanisme?
 
 :::::
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -148,19 +124,15 @@ Is deze aangepaste constructie een goede keuze voor de krachtenmethode?
 
 ::::::
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Gegeven is de volgende mogelijke aangepaste constructie:
 
 ```{figure} ./lesoefening_data/optie_3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB
-:number:
 ```
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -174,9 +146,7 @@ Is deze constructie statisch bepaald, statisch onbepaald of een mechanisme?
 
 :::::
 
-:::::{question}
-:type: no-input
-:nocaption:
+:::::{question-no-input-inline}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolge van de statisch onbepaalde kracht $B_{\rm{v}}$::
@@ -185,17 +155,14 @@ Schets de mogelijke vervormingen ten gevolge van de statisch onbepaalde kracht $
 =
 
 ```{figure} ./lesoefening_data/optie_3_verplaatsingen.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question}
-:nocaption:
+:::::{question-multiple-choice-inline}
 :showanswer:
 :columns: 1
 
@@ -214,10 +181,8 @@ Is deze aangepaste constructie een goede keuze voor de krachtenmethode?
 Er wordt gekozen voor het volgende statisch bepaalde systeem inclusief vormveranderingsvoorwaarden:
 
 ```{figure-start} ./lesoefening_data/stat_bepaald.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB
 :figclass: sticky-margin
-:number:
 ```
 
 - $EI = 768 \ \rm{MNm^2}$
@@ -226,11 +191,7 @@ Er wordt gekozen voor het volgende statisch bepaalde systeem inclusief vormveran
 ```{figure-end}
 ```
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolgde van de $90 \ \rm{kN}$.
@@ -238,20 +199,14 @@ Schets de mogelijke vervormingen ten gevolgde van de $90 \ \rm{kN}$.
 =
 
 ```{figure} ./lesoefening_data/verplaatsingen_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolgde van de statisch onbepaalde kracht $N_{\rm{C}}$.
@@ -259,21 +214,14 @@ Schets de mogelijke vervormingen ten gevolgde van de statisch onbepaalde kracht 
 =
 
 ```{figure} ./lesoefening_data/verplaatsingen_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_SOB
-:number:
 ```
 
 ---
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -309,12 +257,7 @@ ME[\cfrac{3}{2};2]
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -330,12 +273,7 @@ M[-30]
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---

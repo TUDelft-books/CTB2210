@@ -1,11 +1,8 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze pagina is aangepast van [deze pagina over de krachtenmethode](https://oit.tudelft.nl/CEG-mechanics-BSc/NL/statically_inderminate/force_method/bending2.html) van {cite:ts}`CEG_mechanics_BSc`
 
-```
-```` 
+````
 
 (krachtenmethode_raamwerk)=
 # Instructie
@@ -18,9 +15,7 @@ Stel ergens in de constructie komen meerdere staven en/of uitwendige koppels sam
 
 ```{figure} ./theorie_data/knooppunt.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
-number:
 ---
 
 ```
@@ -29,9 +24,7 @@ Als je daar een scharnier wilt toevoegen met een momentenpaar geldt de gebruikel
 
 ```{figure} ./theorie_data/knooppunt_vraagteken.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
-number:
 ---
 
 ```
@@ -50,9 +43,7 @@ Het is verstandiger om deze scharnieren nét naast de knoop te plaatsen. Dat zor
 
 ```{figure} ./theorie_data/knooppunt_nieuw.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
-number:
 ---
 
 ```
@@ -64,9 +55,7 @@ Pas bij het aanbrengen van scharnieren op dat je niet aan alle zijdes van het kn
 
 ```{figure} ./theorie_data/knooppunt_mechanisme.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
-number:
 ---
 
 ```
@@ -77,16 +66,13 @@ number:
 
 We behandelen de toepassing op raamwerkconstructies met het volgende voorbeeld.
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 :label: sd_raam_0
 
 ```{figure-start} ./theorie_data/example.svg
 ---
-align: center
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
-number:
 ---
 
 ```
@@ -100,17 +86,14 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
 
 1. Bepaal de graad van statische bepaaldheid.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_raam_1
 
     Voor ons voorbeeld zijn we geïnteresseerd in de verdeling van inwendige krachten, dus moeten we de graad van inwendige statische onbepaaldheid evalueren. Aangezien dit een open constructie is, is de inwendige graad van statische onbepaaldheid gelijk aan de uitwerking graad van statische onbepaaldheid:
 
     ```{figure} ./theorie_data/graad.svg
     ---
-    align: center
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
-    number:
     ---
     
     ```
@@ -121,8 +104,7 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
 
 2. Transformeer de constructie in een statisch bepaald systeem door opleggingen weg te nemen, de constructie te splitsen bij een pendelstaaf, of scharnieren toe te voegen: voeg onbekende statisch onbepaalde krachten en vervormingsvoorwaardes toe voor elke opleggging die je hebt weggenomen en scharnieren die je hebt toegevoegd. Let op dat je de constructie niet transformeert tot een (gedeeltelijk) mechanisme! Kies een statisch bepaald systeem dat makkelijk is uit te rekenen: elementen verplaatsen bij voorkeur niet als ze ook al roteren en je kan vergeet-me-nietjes herkennen in het statisch bepaalde systeem.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_raam_2
 
     Er zijn veel opties, waarvan een aantal mogelijke opties:
@@ -133,16 +115,12 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     ````{tab-item} Horizontale oplegging bij $\rm{B}$ loslaten en scharnier toevoegen in $\rm{B}$
     :sync: keyraam_1
     ```{figure} ./theorie_data/optie1.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
     ````
     ````{tab-item} Horizontale oplegging bij $\rm{B}$ en $\rm{C}$ loslaten
     :sync: keyraam_2
     ```{figure} ./theorie_data/optie2.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
 
@@ -150,16 +128,12 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     ````{tab-item} Horizontale en verticale oplegging bij $\rm{A}$ loslaten
     :sync: keyraam_3
     ```{figure} ./theorie_data/optie3.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
     ````
     ````{tab-item} Horizontale oplegging bij $\rm{A}$ loslaten en scharnier toevoegen in $\rm{B}$
     :sync: keyraam_4
     ```{figure} ./theorie_data/optie4.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
     ````
@@ -174,24 +148,17 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     :sync: keyraam_1
     
     :::::{grid}
-    :class-container: center-grid
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie_1_verplaatsingen_1.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
     ::::
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie_1_verplaatsingen_2.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
     ::::
@@ -206,24 +173,17 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     :sync: keyraam_2
 
     :::::{grid}
-    :class-container: center-grid
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie_2_verplaatsingen_1.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
     ::::
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie_2_verplaatsingen_2.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
     ::::
@@ -239,24 +199,17 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     :sync: keyraam_3
 
     :::::{grid}
-    :class-container: center-grid
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie_3_verplaatsingen_1.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
     ::::
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie_3_verplaatsingen_2.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
     ::::
@@ -270,24 +223,17 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     :sync: keyraam_4
 
     :::::{grid}
-    :class-container: center-grid
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie_4_verplaatsingen_1.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
     ::::
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure} ./theorie_data/optie_4_verplaatsingen_2.svg
-    :align: center
-    :number:
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ```
     ::::
@@ -305,16 +251,13 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
 
 3. Los de verplaatsing op in termen van de onbekende onbepaalde krachten zoals je normaal zou doen voor een statisch bepaalde constructie.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_raam_4
 
     We hebben de volgende statisch bepaalde constructie gekozen met vormveranderingsvoorwaardes $w_{\rm{A,v}}\left( A_{\rm{v}}, A_{\rm{h}} \right) = 0 $ en $w_{\rm{A,h}}\left( A_{\rm{v}}, A_{\rm{h}} \right) = 0 $:
 
     ```{figure-start} ./theorie_data/SB-systeem.svg
     ---
-    align: center
-    number:
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     figclass: sticky-margin
     ---
@@ -340,8 +283,7 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
 
 4. Gebruik je vormveranderingsvoorwaarden om de statisch onbepaalde krachten op te lossen
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: sd_raam_5
 
     $$
@@ -362,8 +304,6 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
 
     ```{figure} ./theorie_data/vervormd.svg
     ---
-    align: center
-    number:
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
     ---
     
@@ -382,13 +322,10 @@ Dit onderwerp is [in les 9](https://collegerama.tudelft.nl/Mediasite/Channel/pub
 
 ## Extra opgaves
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 De tentamenopgaves zijn niet onderdeel van de CC BY licentie van dit boek. Op deze opgaves zijn alle rechten voorbehouden.
 
-```
 ````
 
 - Opgaves 2.15 - 2.21, 2.42, 2.45, 2.46 in hoofdstuk 2.3 van het boek Mechanica, Statisch onbepaalde constructies en bezwijkanalyse {cite:p}`Hartsuijker2016`. Antwoorden zijn [hier](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/vol3/Chapter1-2/) beschikbaar.

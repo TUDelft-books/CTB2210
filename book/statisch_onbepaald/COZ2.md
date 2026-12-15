@@ -12,57 +12,45 @@ Gegeven is de volgende constructie:
 
 ```{figure} coz_data/constructie2.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrixframe
 ---
 
 ```
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is de graad van uitwendig statisch bepaaldheid van deze constructie?
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} coz_data/uitwerking2deel1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrixframe
-:number:
 ```
 
 $ 3 - 3 = 0 $
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is de graad van inwendig statisch bepaaldheid van deze constructie?
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} coz_data/uitwerking2deel2onbekenden.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrixframe
-:number:
 
 ```
 
 Er zijn 33 onbekende krachten
 
 ```{figure} coz_data/uitwerking2deel2vergelijkingen.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrixframe
-:number:
 
 ```
 

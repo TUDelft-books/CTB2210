@@ -3,20 +3,13 @@
 Gegeven is de volgende constructie
 
 ```{figure} ./lesoefeningen_data/structure.svg
-:align: center
 :figclass: sticky-margin
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk_2
 ```
 
 Bepaal de krachtsverdeling en verplaatsingen.
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -36,11 +29,7 @@ We overwegen de volgende alternatieven als statisch onbepaalde constructie:
 - Toevoegen scharnier bij $\rm{C}$
 - Weghalen verticale oplegging bij $\rm{B}$
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het aanpassen van de inklemming naar een scharnierende oplegging bij $\rm{A}$ en het toevoegen van een scharnier bij $\rm{C}$.
@@ -48,20 +37,14 @@ Schets de mogelijke vervormingen voor de optie van het aanpassen van de inklemmi
 =
 
 ```{figure} ./lesoefeningen_data/optie_5.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk_2
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het weghalen van de verticale oplegging bij $\rm{A}$.
@@ -69,20 +52,14 @@ Schets de mogelijke vervormingen voor de optie van het weghalen van de verticale
 =
 
 ```{figure} ./lesoefeningen_data/optie_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk_2
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het aanpassen van de inklemming naar een scharnierende oplegging bij $\rm{A}$.
@@ -90,20 +67,14 @@ Schets de mogelijke vervormingen voor de optie van het aanpassen van de inklemmi
 =
 
 ```{figure} ./lesoefeningen_data/optie_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk_2
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het toevoegen van een scharnier bij $\rm{C}$.
@@ -111,21 +82,15 @@ Schets de mogelijke vervormingen voor de optie van het toevoegen van een scharni
 =
 
 ```{figure} ./lesoefeningen_data/optie_3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk_2
 :name: optie3_balk
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het weghalen van de verticale oplegging bij $\rm{B}$.
@@ -133,20 +98,15 @@ Schets de mogelijke vervormingen voor de optie van het weghalen van de verticale
 =
 
 ```{figure} ./lesoefeningen_data/optie_4.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk_2
-:number:
 ```
 
 ---
 
 :::::
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: multiple-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Welke van de volgende is geen optie om de constructie statisch bepaald te maken als je de constructie op wilt lossen? Sluit ook de gevallen uit waarvoor geen vergeet-me-nietjes zijn of de verplaatsingen relatief complex zijn.
@@ -170,19 +130,12 @@ Welke van de volgende is geen optie om de constructie statisch bepaald te maken 
 Ga uit van het volgende statisch bepaalde systeem:
 
 ```{figure} ./lesoefeningen_data/SB-1.svg
-:align: center
 :figclass: sticky-margin
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk_2
 
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -212,8 +165,7 @@ M[0.675]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Met behulp van het gegeven vrijlichaamsschema kunnen de dwarskracht net links van C, het moment in C en de dwarskracht net links van B worden bepaald als functie van $B_{\rm{v}}$:
 
@@ -224,8 +176,6 @@ $$ V_{\rm{B}}^{\rm{BC}} \left( B_{\rm{v}} \right) = -1 \cdot B_{\rm{v}} $$
 De zakking, $w_{\rm{C}}$, en rotatie, $\varphi_{\rm{C}}$, in C kunnen worden gevonden door de kracht $B_{\rm{v}}$ te verplaatsen van B naar C met toevoeging van een moment, zie het onderstaande vrijlichaamsschema:
 
 ```{figure} ./lesoefeningen_data/VrijlichaamsschemaAC_1.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk_2
 ```
 
@@ -240,12 +190,7 @@ $$ w_{\rm{B}} \left( B_{\rm{v}} \right) = w_{\rm{C}} - \varphi_{\rm{C}} \cdot 3 
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -259,8 +204,7 @@ $B_{\rm{v}}= $ {gap} $\rm{kN}$ (↑)
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De vormveranderingsvoorwaarde is: $w_{\rm{B}} = -0.045 \cdot B_{\rm{v}} + 0.675 = 0$. 
 
@@ -273,19 +217,12 @@ Hieruit volgt dat $B_{\rm{v}} = 15 \rm{kN}$
 Ga nu uit van het volgende statisch bepaalde systeem:
 
 ```{figure} ./lesoefeningen_data/SB-2.svg
-:align: center
 :figclass: sticky-margin
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk_2
 
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -314,8 +251,7 @@ M[0.09]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De uitdrukkingen voor $B_{\rm{v}}$ en $V_{\rm{C}}^{\rm{AC}}$ kunnen worden afgeleid uit evenwicht van het deel BC.
 
@@ -325,8 +261,6 @@ $$ V_{\rm{C}}^{\rm{AC}} = B_{\rm{v}} + 54 = - \cfrac{1}{3} \cdot M_{\rm{C}} + 54
 De rotatie net links van C, $\varphi_{\rm{C}}^{\rm{AC}}$, en de zakking in C $w_{\rm{C}}$ kunnen worden bepaald met de vergeet-mij-nietjes voor een uitkragende ligger belast door een koppel en door een puntlast, zie het onderstaande vrijlichaamsschema:
 
 ```{figure} ./lesoefeningen_data/VrijlichaamsschemaAC_2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk_2
 ```
 
@@ -345,12 +279,7 @@ $$ \varphi_{\rm{C}}^{\rm{BC}} \left( M_{\rm{C}} \right) = \cfrac{w_{\rm{C}}}{3} 
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -364,8 +293,7 @@ $M_{\rm{C}}= $ {gap} $\rm{kNm}$
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De vormveranderingsvoorwaarde is: $\varphi_{\rm{C}}^{\rm{AC}} = \varphi_{\rm{C}}^{\rm{BC}} \rightarrow 0.0025 \cdot M_{\rm{C}} - 0.135 = -0.0025 \cdot M_{\rm{C}} + 0.09$. 
 
@@ -375,12 +303,7 @@ Hieruit volgt $M_{\rm{C}} = 45 \rm{kNm}$.
 
 ## Krachtsverdeling en verplaatsingen statisch onbepaald systeem
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -411,12 +334,7 @@ M[-0.0225]
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -431,18 +349,13 @@ $x_{\rm{buigpunt}}= $ {gap} $\rm{m}$
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De helling van de momentenlijn tussen $\rm{A}$ en $\rm{C}$ is gelijk aan de dwarskracht $V_{\rm{AC}} = 39 \, \rm{kN}$. De momentenlijn is dus $0$ bij $x_{\rm{buigpunt}} = \cfrac{M_{\rm{A}}}{V_{\rm{AC}}} = \cfrac{72}{39} = \cfrac{24}{13} \approx 1.85 \, \rm{m}$
 
 ::::
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Teken de vervormde statisch **onbepaalde** constructie op schaal.
@@ -450,8 +363,6 @@ Teken de vervormde statisch **onbepaalde** constructie op schaal.
 =
 
 ```{figure} ./lesoefeningen_data/disp.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_balk
 ```
 

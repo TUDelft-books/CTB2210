@@ -14,8 +14,6 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} ./COZ_matrix_2_data/constructie2.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Tom-van-Woudenberg/mechanics-figures-source/tree/main/verplaatsingenmethode_1
 name: constructie_matrix_verplaats
@@ -31,15 +29,13 @@ name: constructie_matrix_verplaats
 ```
 
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de rotaties van $\rm{B}$, $\rm{C}$ en $\rm{D}$ met de matrixmethode.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Allereerst wordt de relatie $\mathbf{K} \mathbf{u} = \mathbf{f}$ opgesteld:
 

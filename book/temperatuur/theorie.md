@@ -7,24 +7,19 @@ De vervorming kan worden gevonden door de spanningsloze rekken te integreren met
 Alternatief kan een equivalente belasting worden gebruikt die tot dezelfde kromming leidt, zodat de vergeet-me-nietjes toegepast kunnen worden. Dit vereist een kinematisch equivalente belasting die geen invloed heeft op reactiekrachten en interne krachten:
 
 ```{figure} ./theorie_data/kin_eq_load_SB.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur
-:number:
 ```
 
 In statisch onbepaalde constructies zijn de vervorming en krachtverdeling gekoppeld, wat leidt tot reactiekrachten en interne spanningen door de (tegengehouden) vervormingen als gevolg van de temperatuurverandering. Deze krachten kunnen opnieuw worden gevonden door de rekken (zowel de spanningsveroorzakende rekken als spanningsloze temperatuurrekken) te integreren met behulp van de differentiaalvergelijkingen. Alternatief kan een kinematisch equivalente belasting, zoals bij statisch bepaalde constructies, worden toegepast in combinatie met de krachtmethode: de verplaatsingen door temperatuur worden meegenomen in de vormveranderingsvoorwaarden.
 
 ```{figure} ./theorie_data/kin_eq_load_SO.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur
-:number:
 ```
 
 De temperatuursinvloeden kunnen worden meegenomen in de krachtenmethode met de volgende stappen, waarbij stappen 1 en 4 zijn toegevoegd aan de standaard krachtenmethode:
 
-::::::{prf:algorithm} Temperatuursinvloeden en krachtenmethode
-:nonumber: true
-:label: krachtenmethode_temperatuur
+::::::{stappenplan}
+:name: krachtenmethode_temperatuur
 
 1. **Bepaal de kromming en rek als gevolg van de temperatuursinvloed los van alle opleggingen.**
 2. Bepaal de graad van statische bepaaldheid.
@@ -38,26 +33,20 @@ De temperatuursinvloeden kunnen worden meegenomen in de krachtenmethode met de v
 De toepassing van temperatuursinvloeden op een statisch onbepaalde constructie wordt in een voorbeeld getoond met de krachtenmethode.
 
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast van de [les van 18 oktober van het vak CTS1000](https://oit.tudelft.nl/CT1000/2024/week_7/session_3/intro.html) van {cite:ts}`CT1000_2024`
 
-```
 ````
 
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 :label: temp_0
 
 ```{figure-start} ./theorie_data/structure2.svg
 ---
-align: center
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
-number:
 ---
 
 ```
@@ -74,17 +63,13 @@ number:
 Het temperatuurverschil over de hoogte van de balk geeft de kromming $\kappa^{\rm{T}} = 10^{-3} \ \rm{m}^{-1}$ over de gehele lengte van de balk:
 
 ```{figure} ./theorie_data/curv_sun.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
-:number:
 ```
 
 Om de kinematisch equivalente kracht te vinden moeten we de constructie eerst statisch bepaald maken. Dit is een eerstegraads statisch onbepaalde constructie, dus we moeten de constructie op één plek aanpassen. Dat kan bijvoorbeeld met het volgende statisch bepaalde systeem:
 
 ```{figure-start} ./theorie_data/structure_deter2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
-:number:
 ```
 
 - $EI = 6 \ \rm{MNm^2}$
@@ -99,9 +84,7 @@ Om de kinematisch equivalente kracht te vinden moeten we de constructie eerst st
 Voor dit systeem krijgen we met een koppel (↻) op het uiteinde van de balk dezelfde vorm van de krommingslijn. De waarde van dat koppel moet $M = \kappa \cdot EI = 6 \ \rm{kNm}$ zijn voor dezelfde kromming. Dat geeft het volgende statisch bepaalde systeem:
 
 ```{figure-start} ./theorie_data/structure_deter3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
-:number:
 :figclass: sticky-margin
 ```
 
@@ -114,25 +97,18 @@ Voor dit systeem krijgen we met een koppel (↻) op het uiteinde van de balk dez
 Nu kunnen we verder met de krachtenmethode zoals we die gewend zijn. De verplaatsingen van de krachten kunnen we eerst schetsen:
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure} ./theorie_data/verplaats_1.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
 ```
 
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure} ./theorie_data/verplaats_2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
 ```
 ::::
@@ -153,25 +129,18 @@ B_{\rm{v}} &= 1.5 \ \rm{kN}
 De momentenlijn en verplaatsingen kunnen nu gevonden worden. Voor de momentenlijn dient de kinematisch equivalente belasting van $6 \ \rm{kNm}$ niet te worden meegenomen, maar voor de verplaatsingen wel. Dit geeft:
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure} theorie_data/M-line.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
 ```
 
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure} theorie_data/disp_total.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
 ```
 ::::
@@ -189,13 +158,10 @@ Dit onderwerp is [in les 12](https://collegerama.tudelft.nl/Mediasite/Channel/pu
 
 ## Extra opgaves
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 De opgaves zijn geen onderdeel van de CC BY licentie van dit boek. Op deze opgaves zijn alle rechten voorbehouden of geldt de licentie zoals genoemd op de betreffende websites.
 
-```
 ````
 
 - Opgaves 6.25 - 6.30, 3.32 - 6.39, 6.41 - 6.43 in hoofdstuk 6.3 van het boek Mechanica, Statisch onbepaalde constructies en bezwijkanalyse {cite:p}`Hartsuijker2016`. Er zijn helaas geen antwoorden beschikbaar.

@@ -8,16 +8,13 @@ Gegeven is de volgende constructie:
 
 ```{figure} ./TOZ_data/constructie.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 ---
 
 ```
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Welke van de volgende constructies is GEEN geldig model om met behulp van de krachtenmethode de constructie door te rekenen?
 
@@ -25,14 +22,10 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant1.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant1
 ```
@@ -40,11 +33,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2
 ```
@@ -52,11 +42,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant3.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant3
 ```
@@ -64,11 +51,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant4.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant4
 ```
@@ -76,11 +60,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant5.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant5
 ```
@@ -91,13 +72,11 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 
 ::::::
 
-::::::::{admonition} Uitwerking
-:class: solution, dropdown
+::::::::{uitwerking}
 
 De volgende varianten zijn mechanismes:
 
 :::::::{grid}
-:class-container: center-grid
 
 ::::::{grid-item-card}
 :columns: auto
@@ -108,8 +87,6 @@ De volgende varianten zijn mechanismes:
 Die als volgt kan vervormen:
 
 ```{figure}  ./TOZ_data/variant1_mech.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant1_mech
 ```
@@ -125,8 +102,6 @@ Die als volgt kan vervormen:
 Die als volgt kan vervormen:
 
 ```{figure}  ./TOZ_data/variant2_mech.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2_mech
 ```
@@ -152,8 +127,6 @@ Op basis van de statistieken sprong de volgende variant eruit:
 Met $57 \%$ van de studenten die deze optie hadden geselecteerd. Het is echter wél een geldig model. De constructie vervormt als volgt:
 
 ```{figure}  ./TOZ_data/variant5_vervormingen.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 ```
 
@@ -170,30 +143,23 @@ Gegeven is de volgende constructie:
 
 ```{figure} ./TOZ_data/constructie2.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_temp_1
 ---
 
 ```
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Welke van de volgende constructies is een geldig model om met behulp van de krachtenmethode de constructie door te rekenen?
 
 Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in deze figuren maar de afwezigheden zijn geen reden om de modellen af te wijzen.
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_1.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2_1
 ```
@@ -201,11 +167,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2_2
 ```
@@ -213,11 +176,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_3.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2_3
 ```
@@ -225,11 +185,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_4.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2_4
 ```
@@ -237,11 +194,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_5.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2_5
 ```
@@ -249,11 +203,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_6.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2_6
 ```
@@ -261,11 +212,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_7.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2_7
 ```
@@ -273,11 +221,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_8.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2_8
 ```
@@ -285,11 +230,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_9.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2_9
 ```
@@ -300,13 +242,11 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 
 ::::::
 
-::::::{admonition} Uitwerking
-:class: solution, dropdown
+::::::{uitwerking}
 
 De volgende varianten zijn mechanismes:
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item-card}
 :columns: auto
@@ -317,8 +257,6 @@ De volgende varianten zijn mechanismes:
 Die als volgt kan vervormen:
 
 ```{figure}  ./TOZ_data/variant2_5_mech.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 ```
 
@@ -333,8 +271,6 @@ Die als volgt kan vervormen:
 Die als volgt kan vervormen:
 
 ```{figure}  ./TOZ_data/variant2_9_mech.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 ```
 
@@ -355,8 +291,6 @@ Op basis van de statistieken sprong de volgende variant eruit:
 Met $63 \%$ van de studenten die deze optie hadden geselecteerd. Het is echter wél een geldig model. De constructie vervormt als volgt:
 
 ```{figure}  ./TOZ_data/variant2_6_vervormingen.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant2_6_vervormingen
 ```
@@ -371,16 +305,12 @@ Daarnaast viel ook deze variant op:
 Met $60 \%$ van de studenten die deze optie hadden geselecteerd. Ook dit is wél een geldig model. Hoewel de pendelstaaf los is getekend is deze in werkelijkheid verbonden met een telescoopscharnier aan de rest van de constructie (welke we normaal niet tekenen). Met het telescoopscharnier zou de constructie er als volgt uitzien:
 
 ```{figure}  ./TOZ_data/variant2_8_telescoop.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 ```
 
 Deze constructie vervormt dan als volgt:
 
 ```{figure}  ./TOZ_data/variant2_8_vervormingen.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 ```
 
@@ -397,30 +327,23 @@ Gegeven is de volgende constructie:
 
 ```{figure} ./TOZ_data/constructie3.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_temp_1
 ---
 
 ```
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Welke van de volgende constructies is een geldig model om met behulp van de krachtenmethode de constructie door te rekenen?
 
 Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in deze figuren maar de afwezigheden zijn geen reden om de modellen af te wijzen.
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant3_1.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant3_1
 ```
@@ -428,11 +351,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant3_2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant3_2
 ```
@@ -440,11 +360,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant3_3.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant3_3
 ```
@@ -452,11 +369,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant3_4.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant3_4
 ```
@@ -464,11 +378,8 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/variant3_5.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 :name: variant3_5
 ```
@@ -479,13 +390,11 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 
 ::::::
 
-::::::{admonition} Uitwerking
-:class: solution, dropdown
+::::::{uitwerking}
 
 De volgende varianten zijn mechanismes:
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item-card}
 :columns: auto
@@ -496,8 +405,6 @@ De volgende varianten zijn mechanismes:
 Die als volgt kan vervormen:
 
 ```{figure}  ./TOZ_data/variant3_2_mech.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 ```
 
@@ -512,8 +419,6 @@ Die als volgt kan vervormen:
 Die als volgt kan vervormen:
 
 ```{figure}  ./TOZ_data/variant3_3_mech.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 ```
 
@@ -530,8 +435,6 @@ Nu worden ook nog wat afmetingen gegeven:
 
 ```{figure-start} ./TOZ_data/constructie3_getallen.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_temp_1
 ---
@@ -544,22 +447,18 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 ```{figure-end}
 ```
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Bepaal de dwarskracht net onder $\rm{A}$.
 
 ::::::
 
-::::::{admonition} Uitwerking
-:class: solution, dropdown
+::::::{uitwerking}
 
 Er zou gekozen kunnen worden voor onderstaande statisch bepaalde systeem:
 
 ```{figure-start} ./TOZ_data/stat_bepaald.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_temp_1
 ---
@@ -575,25 +474,18 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 Waarvan de vervormingen getekend kunnen worden:
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/vervormingen_1.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 ```
 
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure}  ./TOZ_data/vervormingen_2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
 ```
 
@@ -614,15 +506,13 @@ $$ \left| V_{\rm{A}} \right| = 729 - 137.5 = 591.5 \rm{kN}$$
 
 ::::::
 
-::::::{admonition} Opgave
-:class: exercise
+::::::{exercise}
 
 Bepaal de dwarskracht net onder $\rm{A}$ als $\rm{EA} \to \infty$.
 
 ::::::
 
-::::::{admonition} Uitwerking
-:class: solution, dropdown
+::::::{uitwerking}
 
 Dezelfde berekening als hierboven maar met $\rm{EA} \to \infty$ geeft $B_{\rm{h}} = 275 \, \rm{kN}$ en daarmee de dwarskracht net onder $\rm{A}$:
 
@@ -632,8 +522,6 @@ De oneindig stijve pendelstaaf kan ook worden gemodelleerd als een roloplegging:
 
 ```{figure-start} ./TOZ_data/aanpassing.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_temp_1
 ---

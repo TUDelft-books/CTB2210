@@ -1,9 +1,7 @@
 # Begeleide oefening
 
 ```{figure-start} ./lesoefening1_data/constructie.svg
-:align: center
 :source: source files on https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrix_2
-:number:
 :figclass: sticky-margin
 ```
 
@@ -13,12 +11,7 @@
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -34,8 +27,7 @@ $\mathbf{K}^{(e)} = $ {gap}
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$\mathbf{K}^{(e)} = \begin{bmatrix} \cfrac{4EI}{l} & \cfrac{2EI}{l} \\ \cfrac{2EI}{l} & \cfrac{4EI}{l} \end{bmatrix} = \begin{bmatrix} 4000 & 2000 \\ 2000 & 4000 \end{bmatrix}$$
 
@@ -45,12 +37,7 @@ $$\mathbf{K}^{(e)} = \begin{bmatrix} \cfrac{4EI}{l} & \cfrac{2EI}{l} \\ \cfrac{2
 
 Ga uit van de verplaatsingsvector $ \mathbf{u} =  \begin{bmatrix}  \varphi_{\rm{A}} \\  \varphi_{\rm{B}} \\ \varphi_{\rm{C}} \\ \varphi_{\rm{D}} \\ \varphi_{\rm{E}} \end{bmatrix} $
 
-::::{question} Opgave
-:type: short-answer
-:variant: blocks
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-long-answer}
 :showanswer:
 
 ---
@@ -63,8 +50,7 @@ M[\begin{pmatrix} 4000 & 2000 & 0 & 0 & 0 \\\ 2000 & 12000 & 2000 & 2000 & 0 \\\
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De globale stijfheidsmatrix kan uit de elementstijfheidsmatrices worden bepaald door de elementen te plaatsen in de rijen en kolommen behorend bij de knopen en op te tellen.
 
@@ -89,12 +75,7 @@ $$\mathbf{K} =
 
 % solution_end
 
-::::{question} Opgave
-:type: short-answer
-:variant: blocks
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-long-answer}
 :showanswer:
 
 ---
@@ -106,8 +87,7 @@ M[\begin{pmatrix} M_A \\\ 0 \\\ 73 \\\ 0 \\\ 0 \end{pmatrix}] Bepaal de krachtve
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Alleen knoop $\rm{C}$ is belast met een extern koppel van $73 \rm{kNm}$ rechtsom (dus positief). 
 
@@ -118,12 +98,7 @@ $$\mathbf{F} = \begin{bmatrix} M_{\rm{A}} \\ 0 \\ 73 \\ 0 \\ 0 \end{bmatrix}$$
 % solution_end
 
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -145,8 +120,7 @@ M[-5.5]
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Knoop $\rm{A}$ is ingeklemd, dus daar is de rotatie $\varphi_{\rm{A}}$ gelijk aan 0. 
 

@@ -16,15 +16,13 @@ Gegeven is de volgende constructie:
 :::{fetch} {numref}`opgehangen_balk_scheef`
 :::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de verplaatsing van $\rm{E}$ met behulp van de verplaatsingenmethode.
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 De verplaatsing van $\rm{E}$ is $6.147 \, \rm{mm}$ naar beneden.
 

@@ -1,10 +1,7 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [les van 20 oktober](https://oit.tudelft.nl/CT1000/2025/week_8/session_1/intro.html) van {cite:ts}`CT1000`
 
-```
 ````
 
 # Begeleide oefening 2: Verplaatsingenmethode en stijfheidsinvloeden
@@ -12,9 +9,7 @@ Deze oefening is aangepast de [les van 20 oktober](https://oit.tudelft.nl/CT1000
 Gegeven is de volgende constructie:
 
 ```{figure-start} ./oefening1_data/temp_infl.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 ```
 
 - $EI = 320 \, \rm{MNm}^2$
@@ -28,17 +23,12 @@ Gegeven is de volgende constructie:
 Voor de toepassing van de vermenigvuldigingsfactor gebruiken we de verplaatsingenmethode met vrijheidsgraden, andere opties zijn ook mogelijk:
 
 ```{figure} ./oefening1_data/phi_C.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :figclass: sticky-margin
 ```
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: multiple-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 :columns: 1 2 3 3
 
@@ -46,47 +36,35 @@ Welke van de volgende vergeet-me-nietjes zijn er nodig om de construtie op te lo
 ---
 [ ]
 ```{figure} ./lesoefening1_data/vmn-1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-:number:
 :class: no-zoomies
 ```
 > Punt $\rm{C}$ blijft op z'n plek, dus kan gezien worden als oplegging
 [ ]
 ```{figure} ./lesoefening1_data/vmn-2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-:number:
 :class: no-zoomies
 ```
 > Punt $\rm{C}$ blijft op z'n plek, dus kan gezien worden als oplegging
 [x]
 ```{figure} ./lesoefening1_data/vmn-3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-:number:
 :class: no-zoomies
 ```
 [x]
 ```{figure} ./lesoefening1_data/vmn-4.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-:number:
 :class: no-zoomies
 ```
 [ ]
 ```{figure} ./lesoefening1_data/vmn-5.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-:number:
 :class: no-zoomies
 ```
 > Punt $\rm{C}$ blijft op z'n plek, dus zal ook niet dwars op de assen verplaatsen
 [ ]
 ```{figure} ./lesoefening1_data/vmn-6.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-:number:
 :class: no-zoomies
 ```
 > Punt $\rm{C}$ blijft op z'n plek, dus zal ook niet dwars op de assen verplaatsen
@@ -95,12 +73,7 @@ Welke van de volgende vergeet-me-nietjes zijn er nodig om de construtie op te lo
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -118,15 +91,12 @@ M[0]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Voor $\rm{AC}$ kan een statisch bepaald vergeet-me-nietje worden toegepast
 
 ```{figure-start} oefening1_data/AC.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 ```
 :::{div}
 $EI_{\rm{AC}} =n \cdot 320 \, \rm{MNm}^2$
@@ -139,9 +109,7 @@ $$\varphi_{\rm{C}} = \cfrac{M_{\rm{AC}} \cdot 4}{3 \cdot n \cdot 320000} \to M_{
 Voor $\rm{BC}$ kan een statisch onbepaald vergeet-me-nietje worden toegepast:
 
 ```{figure-start} oefening1_data/BC.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 ```
 :::{div}
 $EI_{\rm{AC}} = 320 \, \rm{MNm}^2$
@@ -154,7 +122,6 @@ $$\varphi_{\rm{C}} = \cfrac{M_{\rm{AC}} \cdot 5}{4 \cdot 320000} \to M_{\rm{AC}}
 ::::
 
 :::::{exercise}
-:nonumber: true
 
 Los $\varphi_{\rm{C}}$ op als functie van $n$.
 
@@ -163,12 +130,7 @@ Los $\varphi_{\rm{C}}$ op als functie van $n$.
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -183,15 +145,12 @@ $\varphi_{\rm{C}} \left( n \right) \approx 1 / ( $ {gap} $ \cdot n + $ {gap} $)$
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $\varphi_{\rm{C}}$ kan bepaald worden aan de hand van het vrijlichaamsschema van $\rm{DC}$:
 
 ```{figure} oefening1_data/Meven.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 ```
 
 $$
@@ -200,12 +159,7 @@ $$
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -221,15 +175,12 @@ $w_{\rm{D}} \left( n \right) = \varphi_{\rm{C}} \left( n \right) \cdot $ {gap} $
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De verplaatsing van $\rm{D}$ kan worden bepaald door de rotatie van $\varphi_{\rm{C}}$ over ligger $\rm{CD}$ te verlengen en de verticale verplaatsing door de belasting erbij op te tellen:
 
 ```{figure-start} oefening1_data/CD.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 ```
 :::{div}
 $EI = 320 \, \rm{MNm}^2$
@@ -247,11 +198,7 @@ $$
 
 ::::
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Teken $w_{\rm{D}}$ als functie van $n$ voor $n$ variërend van 0 tot $\infty$.
@@ -259,9 +206,7 @@ Teken $w_{\rm{D}}$ als functie van $n$ voor $n$ variërend van 0 tot $\infty$.
 =
 
 ```{figure} oefening1_data/plot.svg
-:align: center
 :source: https://github.com/TUDelft-books/CT1000/blob/2025/book/week_8/session_1/intro_data/berekeningen.py
-:number:
 ```
 
 ---
@@ -272,11 +217,8 @@ Teken $w_{\rm{D}}$ als functie van $n$ voor $n$ variërend van 0 tot $\infty$.
 
 Voor het analyseren van de extreme gevallen analyseren we eerst de constructie zonder de methode voor de statisch onbepaaldheid direct toe te passen.
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: single-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 :columns: 1 2 2 2
 
@@ -284,9 +226,7 @@ Gegeven zijn 6 varianten van de constructie. Welke van de varianten is een geldi
 ---
 [ ]
 ```{figure-start} ./oefening1_data/stat_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 :name: stat-1
 ```
@@ -296,9 +236,7 @@ Gegeven zijn 6 varianten van de constructie. Welke van de varianten is een geldi
 ```
 [ ]
 ```{figure-start} ./oefening1_data/stat_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 :name: stat-2
 ```
@@ -309,9 +247,7 @@ Gegeven zijn 6 varianten van de constructie. Welke van de varianten is een geldi
 > $\rm{AC}$ levert nog steeds weerstand tegen rotatie
 [ ]
 ```{figure-start} ./oefening1_data/stat_3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 :name: stat-3
 ```
@@ -320,9 +256,7 @@ $EI = 320 \, \rm{MNm}^2$
 ```
 [ ]
 ```{figure-start} ./oefening1_data/stat_4.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 :name: stat-4
 ```
@@ -331,9 +265,7 @@ $EI = 320 \, \rm{MNm}^2$
 ```
 [x]
 ```{figure-start} ./oefening1_data/stat_5.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 :name: stat-5
 ```
@@ -342,9 +274,7 @@ $EI = 320 \, \rm{MNm}^2$
 ```
 [ ]
 ```{figure-start} ./oefening1_data/stat_6.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid2
-:number:
 :class: no-zoomies
 :name: stat-6
 ```
@@ -355,11 +285,8 @@ $EI = 320 \, \rm{MNm}^2$
 
 ::::
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: single-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 :columns: 1 2 2 2
 
@@ -387,12 +314,7 @@ Gegeven zijn 6 varianten van de constructie. Welke van de varianten is een geldi
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -411,8 +333,7 @@ Bepaal $M_{\rm{C}}^{\rm{AC}}$ en $M_{\rm{C}}^{\rm{BC}}$ als functie $\varphi_{\r
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Met een vergeet-me-nietje geeft $n \to \infty$ dit:
 

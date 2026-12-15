@@ -28,7 +28,6 @@ Dit boek is [CC BY 4.0 gelicenseerd](https://creativecommons.org/licenses/by/4.0
 
 ```{figure} figures/Tom.jpg
 :width: 300px
-:align: center
 :class: dark-light
 :source: private collection Tom
 ```

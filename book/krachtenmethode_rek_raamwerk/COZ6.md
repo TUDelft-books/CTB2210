@@ -1,13 +1,10 @@
 % https://oit.tudelft.nl/CT1000/2025/extra_exam/session/intro.html
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [tentamenopdracht van 28 augustus](https://oit.tudelft.nl/CT1000/2025/extra_exam/session/intro.html) van {cite:ts}`CT1000`
 
-```
-```` 
+````
 
 # COZ opgave 3.6
 
@@ -24,9 +21,7 @@ Als je nog geen toegang hebt tot deze toets, registreer je dan via [deze link](h
 Gegeven is de volgende constructie:
 
 ```{figure-start} ./COZ6_data/constructie.svg
-:align: center
 :figclass: sticky-margin
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_combi
 ```
 
@@ -37,8 +32,7 @@ Gegeven is de volgende constructie:
 ```{figure-end}
 ```
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de verplaatsing van $\rm{C}$.
 

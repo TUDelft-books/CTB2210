@@ -1,20 +1,15 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze pagina is aangepast van [de les van 14 oktober van het vak CT1000](https://oit.tudelft.nl/CEG-mechanics-BSc/NL/statically_inderminate/force_method/bending.html) van {cite:ts}`CT1000_2024`.
 
-```
-```` 
+````
 
 # Begeleide oefening 1
 
 Gegeven is de volgende constructie:
 
 ```{figure-start} lesoefening_data/constructie.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_1
-:number:
 :figclass: sticky-margin
 ```
 
@@ -26,9 +21,7 @@ $ EA = \cfrac{25}{14} \ \rm{MN}$
 Waarvoor de horizontale en verticale verplaatsingen van scharnier $\rm{S}$ als vrijheidsgraden worden genomen, met positief naar rechts en naar beneden.
 
 ```{figure-start} lesoefening_data/displaced.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_1
-:number:
 :figclass: sticky-margin
 ```
 
@@ -37,33 +30,23 @@ $ EA = \cfrac{25}{14} \ \rm{MN}$
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Schets de vervormde constructie ten gevolge van de nog onbekende verplaatsingen van knoop $\rm{S}$.
 ---
 =
 ```{figure} lesoefening_data/vervormd.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_1
-:number:
 ```
 
 ---
 
 ::::
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :label: verplaats2_1
-:type: multiple-choice
 :variant: single-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Waarom is het niet nodig de rotatie van $\rm{S}$ als vrijheidsgraad mee te nemen?
@@ -78,13 +61,9 @@ Waarom is het niet nodig de rotatie van $\rm{S}$ als vrijheidsgraad mee te nemen
 ::::
 
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :label: verplaats2_2
-:type: multiple-choice
 :variant: single-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Heb je hier Williot nodig om de verlenging/verkorting van de staven te bepalen?
@@ -99,33 +78,22 @@ Heb je hier Williot nodig om de verlenging/verkorting van de staven te bepalen?
 
 ::::
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Splits de constructie en teken de vervormingen van elk van de drie staven inclusief de bijbehorende verplaatsingen en krachten.
 ---
 =
 ```{figure} lesoefening_data/gesplitst.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_1
-:number:
 ```
 
 ---
 
 ::::
 
-::::{question} Opgave
+::::{question-short-answer}
 :label: verplaats2_3
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 ---
@@ -148,8 +116,7 @@ M[0]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Aan de hand van de verplaatsing van het scharnier kan worden bepaald dat:
 
@@ -160,9 +127,7 @@ Voor staaf $\rm{SC}$ moet ook de hoek van de staaf worden meegenomen.
 
 ```{figure} lesoefening_data/verplaatst_SC.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_1
-number:
 ---
 ```
 
@@ -177,33 +142,22 @@ De verlengingen en verkortingen van de staven kunnen worden omgezet in normaalkr
 
 ::::
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Teken het vrijlichaamsschema van knoop $\rm{S}$ met de knopen in de richting zoals hierboven berekend.
 ---
 =
 ```{figure} lesoefening_data/vrijlichaamsschema_S.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_1
-:number:
 ```
 
 ---
 
 ::::
 
-::::{question} Opgave
+::::{question-short-answer}
 :label: verplaats2_4
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 ---
@@ -219,8 +173,7 @@ MAP[270.2;1]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Dit wordt opgelost met het evenwicht van knoop $\rm{S}$. 
 
@@ -247,13 +200,8 @@ Het bovenstaande stelsel van twee vergelijkingen kan worden opgelost voor $u_{\r
 
 ::::
 
-::::{question} Opgave
+::::{question-short-answer}
 :label: verplaats2_5
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 ---
@@ -270,20 +218,14 @@ M[-70]
 
 ::::
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Teken de vervormde constructie op schaal.
 ---
 =
 ```{figure} lesoefening_data/vervormd_schaal.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_1
-:number:
 ```
 
 ---

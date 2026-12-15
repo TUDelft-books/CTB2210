@@ -4,9 +4,7 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} lesoefeningen_data/structure_3.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrixframe
 ---
 
@@ -17,12 +15,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -39,8 +32,7 @@ MAP[0.66;0.01]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Elke combinatie van stijfheden die leidt tot $EA = 800 \, \rm{kN}$ en $EI = 3 \rm{MNm^2}$ zal hetzelfde resultaat opleveren. De stijfheden van de staven kunnen dus vrij gekozen worden, zolang het product van $E$ en $A$ en het product van $E$ en $I$ maar gelijk is aan de genoemde waarden. Bijvoorbeeld:
 
@@ -52,8 +44,6 @@ Het maximale moment in $\rm{D}$ kan worden gevonden met de spion functie als er 
 
 ```{figure} lesoefeningen_data/image4.png
 ---
-align: center
-number:
 source: screenshot MatrixFrame
 ---
 
@@ -63,8 +53,6 @@ De zakking kan afgelezen wroden uit de algehele verplaatsingen.
 
 ```{figure} lesoefeningen_data/image5.png
 ---
-align: center
-number:
 source: screenshot MatrixFrame
 ---
 
@@ -74,8 +62,6 @@ De rotatie kan in de tabel onderaan het scherm met knoopverplaatsingen worden af
 
 ```{figure} lesoefeningen_data/image_3.png
 ---
-align: center
-number:
 source: screenshot MatrixFrame
 ---
 
@@ -83,8 +69,7 @@ source: screenshot MatrixFrame
 
 ::::
 
-::::::{admonition} Uitwerking MatrixFramebestand
-:class: solution, dropdown
+::::::{uitwerking} Uitwerking MatrixFramebestand
 
 Het bestand van dit voorbeeld is [hier](./lesoefeningen_data/lesoefening_2.mxf) te downloaden.
 

@@ -4,9 +4,7 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} lesoefeningen_data/structure.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 name: rekoefening
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
 ---
@@ -21,12 +19,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 Bepaal de oplegreacties en het snedekrachtenlijnen. Je gaat dit doen voor drie verschillende statisch onbepaalde krachten.
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -38,13 +31,10 @@ De constructie is {gap}ste/de graads inwendig statisch onbepaald
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} lesoefeningen_data/graad.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
 ---
 
@@ -64,11 +54,7 @@ We overwegen de volgende alternatieven als statisch onbepaalde constructie:
 - Splitsen constructie in pendelstaaf $\rm{AD}$
 - Splitsen constructie in pendelstaaf $\rm{CE}$
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het weghalen van de verticale oplegging bij $\rm{A}$
@@ -76,20 +62,14 @@ Schets de mogelijke vervormingen voor de optie van het weghalen van de verticale
 =
 
 ```{figure} ./lesoefeningen_data/optie_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het weghalen van deoplegging bij $\rm{B}$
@@ -97,20 +77,14 @@ Schets de mogelijke vervormingen voor de optie van het weghalen van deoplegging 
 =
 
 ```{figure} ./lesoefeningen_data/optie_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het weghalen van de verticale oplegging bij $\rm{C}$
@@ -118,20 +92,14 @@ Schets de mogelijke vervormingen voor de optie van het weghalen van de verticale
 =
 
 ```{figure} ./lesoefeningen_data/optie_3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het toevoegen van een scharnier bij $\rm{B}$ (in doorgaande liggen $\rm{DBEG}$)
@@ -139,21 +107,15 @@ Schets de mogelijke vervormingen voor de optie van het toevoegen van een scharni
 =
 
 ```{figure} ./lesoefeningen_data/optie_4.svg
-:align: center
 :name: optie_4
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het toevoegen van een scharnier bij $\rm{E}$ (in doorgaande liggen $\rm{DBEG}$)
@@ -161,20 +123,14 @@ Schets de mogelijke vervormingen voor de optie van het toevoegen van een scharni
 =
 
 ```{figure} ./lesoefeningen_data/optie_5.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het splitsen van de constructie in pendelstaaf $\rm{AD}$
@@ -182,21 +138,15 @@ Schets de mogelijke vervormingen voor de optie van het splitsen van de construct
 =
 
 ```{figure} ./lesoefeningen_data/optie_6.svg
-:align: center
 :name: optie_6
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-:number:
 ```
 
 ---
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen voor de optie van het splitsen van de constructie in pendelstaaf $\rm{CE}$
@@ -204,21 +154,16 @@ Schets de mogelijke vervormingen voor de optie van het splitsen van de construct
 =
 
 ```{figure} ./lesoefeningen_data/optie_7.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-:number:
 ```
 
 ---
 
 :::::
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: multiple-select
 :columns: 1
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Welke van de volgende is geen optie om de constructie statisch bepaald te maken?
@@ -242,9 +187,7 @@ Gekozen wordt voor het volgende statisch onbepaalde systeem:
 
 ```{figure-start} lesoefeningen_data/stat_bepaald_Bv.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
 ---
 
@@ -256,12 +199,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: blocks
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-long-answer}
 :showanswer:
 
 Wat is de vormveranderingsvoorwaarde? Gebruik de variabele $w_{\rm{...}}$ voor een verticale verplaatsing.
@@ -271,11 +209,7 @@ M[w_B = 0]
 
 ::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de vervormde statisch onbepaalde constructie onder invloed van de $26 \, \rm{kN}$ en, afzonderlijk, van de statisch onbepaalde kracht.
@@ -283,24 +217,18 @@ Schets de vervormde statisch onbepaalde constructie onder invloed van de $26 \, 
 =
 
 ::::{grid} 2
-:class-container: center-grid
 
 :::{grid-item}
-:columns: auto
 
 ```{figure} ./lesoefeningen_data/optie_8.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-:number:
 ```
 
 :::
 :::{grid-item}
 
 ```{figure} ./lesoefeningen_data/optie_8_26.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-:number:
 ```
 
 :::
@@ -310,12 +238,7 @@ Schets de vervormde statisch onbepaalde constructie onder invloed van de $26 \, 
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -341,13 +264,10 @@ M[-0.01872]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} lesoefeningen_data/Vrijlichaamsschema1.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
 ---
 
@@ -378,12 +298,7 @@ $$ w_{\rm{B}} = w_{\rm{D}} + \cfrac{3}{5} \cdot \left( w_{\rm{E}} - w_{\rm{D}} \
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -396,12 +311,7 @@ $ B_{v} = $ {gap} $\rm{kN}$ (positief omhoog)
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -430,9 +340,7 @@ Nu wordt gekozen voor het volgende statisch onbepaalde systeem:
 ```
 ```{figure-start} lesoefeningen_data/stat_bepaald_Mb.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
 ---
 
@@ -444,12 +352,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -470,11 +373,7 @@ De vervormde constructie onder invloed van de statisch onbepaalde kracht $M_{\rm
 :::{fetch} {numref}`optie_4`
 :::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de vervormde statisch onbepaalde constructie onder invloed van de $26 \, \rm{kN}$. 
@@ -482,21 +381,14 @@ Schets de vervormde statisch onbepaalde constructie onder invloed van de $26 \, 
 =
 
 ```{figure} ./lesoefeningen_data/optie4_26.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-:number:
 ```
 
 ---
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -519,13 +411,10 @@ M[-0.0325]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} lesoefeningen_data/Vrijlichaamsschema2.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
 ---
 ```
@@ -550,12 +439,7 @@ $$ \varphi _ {\rm{B}} ^{\rm{BE}} = \cfrac{w_{\rm{E}}}{2} = - \cfrac{\Delta L_{\r
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -568,12 +452,7 @@ $ M_{v} = $ {gap} $\rm{kNm}$ (positief geeft trek aan de onderkant, rond af op g
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -598,9 +477,7 @@ Nu wordt gekozen voor het volgende statisch onbepaalde systeem:
 ```
 ```{figure-start} lesoefeningen_data/stat_bepaald_N_AD.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
 ---
 
@@ -612,12 +489,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -639,11 +511,7 @@ De vervormde constructie onder invloed van de statisch onbepaalde kracht $N_{\rm
 :::{fetch} {numref}`optie_6`
 :::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de vervormde statisch onbepaalde constructie onder invloed van de $26 \, \rm{kN}$.
@@ -651,21 +519,14 @@ Schets de vervormde statisch onbepaalde constructie onder invloed van de $26 \, 
 =
 
 ```{figure} ./lesoefeningen_data/optie6_26.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-:number:
 ```
 
 ---
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -688,14 +549,11 @@ M[0.09750]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ```{figure} lesoefeningen_data/Vrijlichaamsschema3.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
-number:
 ---
 
 ```
@@ -716,12 +574,7 @@ $$ w_{\rm{D}} ^{\rm{BD}} = -\varphi_{\rm{B}} \cdot 3 = - \cfrac{w_{\rm{E}}}{2} \
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -734,12 +587,7 @@ $ N_{\rm{AD}} = $ {gap} $\rm{kN}$
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -765,19 +613,13 @@ Nu we de constructie op meerdere manieren statisch bepaald hebben gemaakt, kunne
 :::{fetch} {numref}`rekoefening`
 :::
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Teken de vervormde **statisch onbepaalde** constructie op schaal.
 ---
 =
 ```{figure} lesoefeningen_data/verplaatsingen.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk
 ```
 

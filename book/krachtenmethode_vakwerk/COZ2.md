@@ -1,10 +1,7 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [tweede opgave van dit tentamen](https://icozct.tudelft.nl/TUD_CT/CT2031/tentamens/files/2031-3001-2017.pdf) van {cite:ts}`Exam_30_01_2017`.
 
-```
 ````
 
 # COZ opgave 2.9
@@ -22,8 +19,6 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} ./COZ_data/constructie2.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden_2
 ---
@@ -39,8 +34,6 @@ Deze constructie kan ook gezien worden als
 
 ```{figure} ./COZ_data/constructie_veren.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden_2
 ---
@@ -49,8 +42,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 Waarbij de stijfheid van de veren bekend is.
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de krachten in de pendelstaven.
 
@@ -58,8 +50,7 @@ Tip: de constructie is meervoudig statisch onbepaald, je hebt dus ook meerdere s
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 De constructie is drievoudig statisch onbepaald en kan statisch bepaald worden gemaakt door drie van de verende opleggingen te verwijderen. In deze uitwerking worden de krachten in de staven bij $\rm{C}$, $\rm{D}$ en $\rm{E}$ gekozen als statisch onbepaalde krachten, maar elke combinatie van drie krachten is mogelijk. Voor de krachten in de veren wordt trek aangehouden als positief. 
 
@@ -92,8 +83,6 @@ Gegeven is dat de buigstijfheid $EI$ veel groter is dan de rekstijfheid $EA$. De
 
 ```{figure} ./COZ_data/Verplaatste_constructie.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden_2
 ---
 

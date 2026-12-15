@@ -3,10 +3,8 @@
 Gegeven is de volgende 1ste graads statisch onbepaalde constructie:
 
 ```{figure-start} ./lesoefeningen_data/oefening_1.svg
-:align: center
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_3
-:number:
 ```
 
 - $EI_{\rm{AC}} = 2000 \ \rm{kNm^2}$
@@ -16,35 +14,26 @@ Gegeven is de volgende 1ste graads statisch onbepaalde constructie:
 ```{figure-end}
 ```
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: multiple-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 :columns: 1
 
 Gegeven zijn de volgende statisch bepaalde systeem.
 
 `````{grid} 2
-:class-container: center-grid
 
 ````{grid-item}
-:columns: auto
 
 ```{figure} ./lesoefeningen_data/statisch_bepaald_systeem_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_3
-:number:
 ```
 
 ```` 
 ````{grid-item}
 
 ```{figure} ./lesoefeningen_data/statisch_bepaald_systeem_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_3
-:number:
 ```
  
 ````
@@ -66,10 +55,8 @@ Waarom zijn dit lastige constructies om op te lossen?
 Laten we de constructie oplossing met hoekveranderingsvergelijkingen, door een scharnier toe te voegen bij hoek $\rm{C}$. Daar werkt echter ook een uitwendig koppel. We voegen het scharnier daarom net links van het knooppunt toe:
 
 ```{figure-start} ./lesoefeningen_data/scharnier_links_C.svg
-:align: center
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_3
-:number:
 ```
 
 - $EI_{\rm{AC}} = 2000 \ \rm{kNm^2}$
@@ -79,11 +66,7 @@ Laten we de constructie oplossing met hoekveranderingsvergelijkingen, door een s
 ```{figure-end}
 ```
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolge van het momentenpaar $M_{\rm{C}}^{\rm{AC}}$ op de statisch bepaalde constructie.
@@ -91,9 +74,7 @@ Schets de mogelijke vervormingen ten gevolge van het momentenpaar $M_{\rm{C}}^{\
 =
 
 ```{figure} ./lesoefeningen_data/verpl_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_3
-:number:
 ```
 
 :::{note}
@@ -104,11 +85,7 @@ Merk op dat de verplaatsingen zijn getekend alsof het scharnier net naast knoop 
 
 :::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Schets de mogelijke vervormingen ten gevolge van het uitwendige koppel van $30 \, \rm{kNm}$ op de statisch bepaalde constructie.
@@ -116,9 +93,7 @@ Schets de mogelijke vervormingen ten gevolge van het uitwendige koppel van $30 \
 =
 
 ```{figure} ./lesoefeningen_data/verpl_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_3
-:number:
 ```
 
 :::{note}
@@ -129,12 +104,7 @@ Merk op dat de verplaatsingen zijn getekend alsof het scharnier net naast knoop 
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -152,8 +122,7 @@ M[-0.015]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De uitdrukkingen voor de hoekverdraaiingen kunnen worden gevonden met behulp van het vergeet-mij-nietje voor een ligger op twee steunpunten belast door een koppel. 
 
@@ -162,12 +131,7 @@ $$ \varphi_{\rm{C}}^{\rm{BC}} \left( M_{\rm{C}}^{\rm{AC}} \right) = - \cfrac{\le
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -181,19 +145,13 @@ $M_{\rm{C}}^{\rm{AC}}= $ {gap} $\rm{kNm}$
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De vormveranderingsvoorwaarde is: $\varphi_{\rm{C}}^{\rm{AC}} = \varphi_{\rm{C}}^{\rm{BC}} \rightarrow M_{\rm{C}}^{\rm{AC}} = -10 \ \rm{kNm}$.
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -207,18 +165,13 @@ $M_{\rm{C}}^{\rm{BC}}= $ {gap} $\rm{kNm}$
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Het moment is $-10 + 30 = 20 \ \rm{kNm}$ met druk aan de rechteronderzijde.
 
 ::::
 
-:::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+:::::{question-no-input}
 :showanswer:
 
 Bepaal de momentenlijn van de constructie.
@@ -226,9 +179,7 @@ Bepaal de momentenlijn van de constructie.
 =
 
 ```{figure} ./lesoefeningen_data/Momentenlijn.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_3
-:number:
 ```
 
 ---

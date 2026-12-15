@@ -13,9 +13,7 @@ Gegeven is de volgende constructie:
 
 ```{figure-start} ./COZ_data/constructie.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam
 name: opgehangen_balk
 ---
@@ -28,21 +26,17 @@ name: opgehangen_balk
 ```{figure-end}
 ```
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de zakking in $\rm{D}$ met behulp van de krachtenmethode en teken de vervormde constructie.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Voor deze constructie is de inwendige statisch onbepaaldheid gelijk aan de uitwendig statisch onbepaaldheid.
 
 ```{figure} ./COZ_data/statisch_onbepaaldheid.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam
 ```
 
@@ -51,31 +45,23 @@ Er zijn 6 onbekenden en 5 evenwichtsvergelijkingen, daarmee is de constructie en
 Als voorbeeld is de krachtenmethode toegepast met het volgende statisch bepaalde systeem bekeken, maar andere methodes zijn ook goed:
 
 ```{figure} ./COZ_data/SB_systeem.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam
 ```
 De vormveranderingsvoorwaarde behorende bij dit systeem is $w_{\rm{C}} = 0$. 
 
 ```{figure} ./COZ_data/FBD_C.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam
 ```
 
 $$\sum {F_{\rm{v}}} = 0 \to N_{\rm{CE}} = C_{\rm{v}}$$
 
 ```{figure} ./COZ_data/FBD_AE.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam
 ```
 
 $$\sum {T_{\rm{A}}} = 0 \to N_{\rm{BD}} = 66 - 3 \cdot C_{\rm{v}}$$
 
 ```{figure} ./COZ_data/AE.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam
 ```
 Verlenging van staaf $\rm{BD}$ geeft:
@@ -87,9 +73,7 @@ Rotatie van starre staaf geeft:
 $$w_{\rm{E}} = 3 \cdot w_{\rm{D}} = 1.485 - 0.0675 \cdot C_{\rm{v}}$$
 
 ```{figure} ./COZ_data/CE.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam
-:number:
 ```
 
 Verlenging van staaf geeft:
@@ -103,9 +87,7 @@ Invullen in $w_{\rm{D}} = 0.495 - 0.0225 \cdot C_{\rm{v}}$ geeft: $w_{\rm{D}} = 
 De vervormde constructie is weergegeven in de onderstaande figuur.
 
 ```{figure} ./COZ_data/vervormde_constructie.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam
-:number:
 :name: vervormde_constructie_opgehangen_balk
 ```
 

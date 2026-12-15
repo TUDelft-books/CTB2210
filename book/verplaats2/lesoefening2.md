@@ -1,10 +1,7 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [tweede opgave van dit tentamen](https://icozct.tudelft.nl/TUD_CT/CT2031/tentamens/files/2031-3001-2017.pdf) van {cite:ts}`Exam_30_01_2017`.
 
-```
 ````
 
 # Begeleide oefening 2
@@ -12,9 +9,7 @@ Deze oefening is aangepast de [tweede opgave van dit tentamen](https://icozct.tu
 Gegeven is de volgende constructie:
 
 ```{figure-start} lesoefening2_data/structure.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden_2
-:number:
 ```
 
 $ EI \gg EA$
@@ -22,13 +17,8 @@ $ EI \gg EA$
 ```{figure-end}
 ```
 
-::::{question} Opgave
+::::{question-short-answer}
 :label: verplaats3_1
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Wat is de graad van inwendig statisch onbepaaldheid?
@@ -40,8 +30,7 @@ M[3]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Het is een open constructie, dus de graad van inwendig statisch onbepaaldheid is gelijk aan de graad van uitwendig statisch onbepaaldheid. Er zijn 6 onbekende oplegreacties en 3 evenwichtsvergelijkingen, daarom is de constructie 3de graads statisch onbepaald.  
 
@@ -50,9 +39,7 @@ Het is een open constructie, dus de graad van inwendig statisch onbepaaldheid is
 De pendelstaven worden vervangen door veren, leidend tot de volgende constructie:
 
 ```{figure-start} lesoefening2_data/springs.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden_2
-:number:
 :figclass: sticky-margin
 ```
 
@@ -61,13 +48,10 @@ $ EI \gg EA$
 ```{figure-end}
 ```
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :label: verplaats3_2
 :variant: multiple-select
 :columns: 1 1 2 2
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Welke vrijheidsgraden kan je kiezen voor deze constructie?
@@ -84,13 +68,10 @@ Welke vrijheidsgraden kan je kiezen voor deze constructie?
 
 ::::
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :label: verplaats3_3
 :variant: multiple-select
 :columns: 1
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Wat zijn de voordelen van de verplaatsingenmethode ten opzichte van de krachtenmethode bij het doorrekenen van deze constructie?
@@ -109,9 +90,7 @@ Wat zijn de voordelen van de verplaatsingenmethode ten opzichte van de krachtenm
 Er wordt gekozen voor de volgende vrijheidsgraden: $w_{\rm{A}}$ en $\varphi$:
 
 ```{figure-start} lesoefening2_data/dof.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden_2
-:number:
 :figclass: sticky-margin
 ```
 
@@ -120,73 +99,50 @@ $ EI \gg EA$
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Splits de constructie tussen het deel dat vervormt volgens de vrijheidsgraden en de overige delen. Schets de constructie na het splitsen.
 ---
 =
 ```{figure} lesoefening2_data/gesplitst.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden_2
-:number:
 ```
 
 ---
 
 ::::
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Schets de vervormde, geplitste constructie ten gevolge van de nog onbekende $w_{\rm{A}}$
 ---
 =
 ```{figure} lesoefening2_data/vervorm_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden_2
-:number:
 ```
 
 ---
 
 ::::
 
-::::{question} Opgave
-:type: no-input
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-no-input}
 :showanswer:
 
 Schets de vervormde, geplitste constructie ten gevolge van de nog onbekende $\varphi$
 ---
 =
 ```{figure} lesoefening2_data/vervorm_3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden_2
-:number:
 ```
 
 ---
 
 ::::
 
-:::::{question} Opgave
+:::::{question-short-answer}
 :label: verplaats3_35
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 ---
@@ -217,13 +173,8 @@ M[0]
 ---
 :::::
 
-::::{question} Opgave
+::::{question-short-answer}
 :label: verplaats3_4
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 ---
@@ -237,8 +188,7 @@ $ ${gap}$ \cdot w_{\rm{A}} + ${gap}$ \cdot \varphi + ${gap}$ = 0 $
 ---
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Verticaal krachtenevenwicht:
 
@@ -254,12 +204,9 @@ $$
 
 ::::
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: single-select
 :columns: 1
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Stel ook de momentensom op. Je kan dit antwoord echter niet controleren. Waarom is er geen uniek antwoord voor de andere evenwichtsvergelijking?
@@ -272,8 +219,7 @@ Stel ook de momentensom op. Je kan dit antwoord echter niet controleren. Waarom 
 ---
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Een mogelijkheid, namelijk de momentensom om het punt $\rm{A}$ is hieronder gegeven:
 
@@ -289,13 +235,8 @@ $$
 
 ::::
 
-::::{question} Opgave
+::::{question-short-answer}
 :label: verplaats3_5
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 ---
@@ -310,8 +251,7 @@ M[-0.15]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De twee evenwichtsvergelijkingen kunnen worden opgelost voor de onbekenden $w_{\rm{A}}$ en $\varphi$. Een mogelijkheid, gebruik makende van het momentenevenwicht om punt $\rm{A}$ is hier gegeven. 
 
@@ -330,13 +270,8 @@ $$ -1500 \cdot w_{\rm{A}} -10500 \cdot -0.15 -2580 = 0 \rightarrow w_{\rm{A}} = 
 ::::
 
 
-::::{question} Opgave
+::::{question-short-answer}
 :label: verplaats3_6
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 ---
@@ -357,8 +292,7 @@ M[-1085]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 - $ N_{\rm{A}} = 100 \cdot w_{\rm{A}} = -67 \, \rm{kN}$
 - $ N_{\rm{B}} = 200 \cdot w_{\rm{B}} = 200 \cdot \left(w_{\rm{A}} + 2 \cdot \varphi\right) =-194 \, \rm{kN}$

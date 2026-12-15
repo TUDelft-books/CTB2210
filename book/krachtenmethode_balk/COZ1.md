@@ -14,29 +14,23 @@ Gegeven is de volgende constructie:
 
 ```{figure} ./COZ1_data/constructie.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_balk_q
 ---
 
 ```
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de het moment in $\rm{B}$.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Er is gekozen voor de volgende statisch bepaalde constructie.
 ```{figure} ./COZ1_data/FBD1.svg
 ---
-align: center
-number:
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_balk_q
 ---
@@ -55,22 +49,18 @@ $$
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal de verticale oplegreactie in $\rm{B}$.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Met de bekende interne kracht $M_{\rm{B}}$ kan met het volgende vrijlichaamsschema $A_{\rm{v}}$ worden bepaald:
 
 ```{figure} ./COZ1_data/FBD2.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_balk_q
 ---
 
@@ -96,22 +86,18 @@ $$
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal het moment halverwege $\rm{AB}$.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Het punt halverwege $\rm{AB}$ wordt $\rm{D}$ genoemd, waar de volgende snede wordt gemaakt:
 
 ```{figure} ./COZ1_data/FBD3.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_balk_q
 ---
 
@@ -127,22 +113,18 @@ $$
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Bepaal het moment halverwege $\rm{BC}$.
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Het punt halverwege $\rm{BC}$ wordt $\rm{E}$ genoemd, waar de volgende snede wordt gemaakt:
 
 ```{figure} ./COZ1_data/FBD4.svg
 ---
-align: center
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_balk_q
 ---
 

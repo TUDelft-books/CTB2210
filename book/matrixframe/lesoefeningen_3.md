@@ -4,7 +4,6 @@ Gegeven is de volgende constructie:
 
 ```{figure} lesoefeningen_data/Structure_2.svg
 ---
-align: center
 figclass: sticky-margin
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrixframe
 ---
@@ -13,10 +12,7 @@ Constructie
 
 Deze opgave hoef je niet volledig op te lossen met MatrixFrame vanwege de grootte van de constructie. Echter moet je wel weten hoe je een aantal bijzondere eigenschappen van deze constructie kan modelleren in MatrixFrame.
 
-::::{question} Opgave
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-multiple-choice}
 :showanswer:
 
 Voor de profielgegevens, wat vul je in voor de buigstijfheid van de kabels?
@@ -31,17 +27,13 @@ Voor de profielgegevens, wat vul je in voor de buigstijfheid van de kabels?
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De kabels zullen niet buigen omdat er geen krachten op staan en scharnierend verbonden zijn. Ze kunnen dus als pendelstaven worden gemodelleerd, waarbij de stijfheid in buiging geen invloed heeft op het gedrag van de constructie.
 
 ::::
 
-::::{question} Opgave
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-multiple-choice}
 :showanswer:
 
 Voor de profielgegevens, wat vul je in voor de buigstijfheid van $\rm{AC}$?
@@ -56,16 +48,12 @@ Voor de profielgegevens, wat vul je in voor de buigstijfheid van $\rm{AC}$?
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Een waarde van oneindig kan niet, dus een willekeurige maar grote waarde is de beste optie.
 ::::
 
-::::{question} Opgave
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-multiple-choice}
 :showanswer:
 
 Hoe kan je de geroteerde roloplegging modelleren?
@@ -80,15 +68,13 @@ Hoe kan je de geroteerde roloplegging modelleren?
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Hoewel er redelijk verstopt een optie is om een geroteerde roloplegging te modelleren, kan dit ook worden gedaan door een pendelstaaf dwars op de rolrichting van het rolscharnier toe te voegen. Deze pendelstaaf zal bij kleine verplaatsingen in één richting beweging toelaten, net als een roloplegging zou doen. De rekstijfheid van deze pendelstaaf moet groot genoeg zijn.
 
 ::::
 
-::::{admonition} Uitwerking MatrixFramebestand
-:class: solution, dropdown
+::::{uitwerking} Uitwerking MatrixFramebestand
 
 Het bestand van dit voorbeeld is [hier](./lesoefeningen_data/lesoefening_3.mxf) te downloaden.
 

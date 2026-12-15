@@ -1,11 +1,8 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [les van 7 oktober](https://oit.tudelft.nl/CT1000/2024/week_6/session_1/intro.html) van {cite:ts}`CT1000_2024`
 
-```
-```` 
+````
 
 
 # COZ opgave 2.6
@@ -22,8 +19,6 @@ Als je nog geen toegang hebt tot deze toets, registreer je dan via [deze link](h
 Gegeven is de volgende constructie:
 
 ```{figure-start} coz_data/constructie2.svg
-:align: center
-:number:
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_raamwerk
 ```
@@ -36,50 +31,43 @@ Gegeven is de volgende constructie:
 
 Los de krachtsverdeling en vervormingen op met MatrixFrame.
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is de verticale oplegreactie bij $\rm{B}$?
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 $41.60 \, \rm{kN}$ omhoog
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is het moment halverwege $\rm{BC}$?
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 $34.75 \, \rm{kNm}$ ◡
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is de normaalkracht in $\rm{BD}$?
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 $0.83 \, \rm{kN}$
 
 ::::
 
-::::{admonition} Uitwerking MatrixFramebestand
-:class: solution, dropdown
+::::{uitwerking} Uitwerking MatrixFramebestand
 
 Het bestand van dit voorbeeld is [hier](./coz_data/coz2.mxf) te downloaden.
 

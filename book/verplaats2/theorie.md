@@ -2,9 +2,8 @@
 
 Een groot nadeel van de krachtenmethode is dat je de statisch onbepaalde constructie moet aanpassen tot een statisch bepaalde constructie. Dat kan soms lastig zijn. Bij de verplaatsingenmethode is dat niet nodig. In plaats van de constructie op te lossen voor een statisch onbepaalde kracht, lossen we de constructie op voor één of meerdere onafhankelijke vrijheidsgraden die de vervorming van de constructie bepalen.
 
-::::::{prf:algorithm} Verplaatsingenmethode
-:nonumber: true
-:label: verplaatsingenmethode_algoritme_2
+::::::{stappenplan}
+:name: verplaatsingenmethode_algoritme_2
 
 1. Kies één of meerdere onafhankelijke vrijheidsgraden die de vervorming van de constructie bepalen en splits de constructie in het deel dat volgens die vrijheidsgraden vervormd en de overige delen. Kies de vrijheidsgraden zo dat:
     - De delen van de gesplitste constructie zo eenvoudig mogelijk zijn om te analyseren, het liefst op basis van vergeet-me-nietjes en verlengingen van staven. Voor de vergeet-me-nietjes kan een uitgebreide set gebruikt worden, inclusief statisch onbepaalde constructies en constructies met steunpuntszettingen.
@@ -17,15 +16,12 @@ Een groot nadeel van de krachtenmethode is dat je de statisch onbepaalde constru
 
 De toepassing van deze verplaatsingenmethode op een statisch onbepaalde constructie wordt in een voorbeeld getoond.
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 :label: verplaats_2_0
 
 ```{figure} ./theorie_data/structure.svg
 ---
-align: center
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-number:
 figclass: sticky-margin
 ---
 
@@ -38,17 +34,14 @@ figclass: sticky-margin
     - De gekozen vrijheidsgraden samen de vervorming van de hele constructie bepalen.
     - De vrijheidsgraden onafhankelijk zijn: de vervormingen die optreden door een vrijheidsgraad volgen niet ook uit een of meerdere andere vrijheidsgraden.
 
-    ::::::::{prf:example}
-    :nonumber: true
+    ::::::::{example}
     :label: verplaats_2_1
 
     Als we de vervormingen van de hele constructie schetsen:
 
     ```{figure} ./theorie_data/schets.svg
     ---
-    align: center
     source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    number:
     ---
     ```
 
@@ -64,23 +57,17 @@ figclass: sticky-margin
     De rotatie van $\rm{B}$ (waarbij we de verplaatsing van $\rm{B}$ niet meenemen) geeft de volgende verplaatsing:
 
     ```{figure} ./theorie_data/verplaats_1.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     ```
 
     Welke kan worden beschreven met:
 
     :::::{grid}
-    :class-container: center-grid
 
     ::::{grid-item}
-    :columns: auto
     
     ```{figure-start} ./theorie_data/verplaats_1_VMN1.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     :name: verplaats_1_VMN1
     ```
 
@@ -92,12 +79,9 @@ figclass: sticky-margin
     ::::
 
     ::::{grid-item}
-    :columns: auto
     
     ```{figure-start} ./theorie_data/verplaats_1_VMN2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     :name: verplaats_1_VMN2
     ```
 
@@ -118,23 +102,17 @@ figclass: sticky-margin
     De verplaatsing van $\rm{B}$ (waarbij we de rotatie van $\rm{B}$ niet meenemen) geeft de volgende verplaatsing:
 
     ```{figure} ./theorie_data/verplaats_2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     ```
 
     Welke kan worden beschreven met:
 
     :::::{grid}
-    :class-container: center-grid
 
     ::::{grid-item}
-    :columns: auto
     
     ```{figure-start} ./theorie_data/verplaats_2_VMN1.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     :name: verplaats_2_VMN1
     ```
 
@@ -146,12 +124,9 @@ figclass: sticky-margin
     ::::
 
     ::::{grid-item}
-    :columns: auto
     
     ```{figure-start} ./theorie_data/verplaats_2_VMN2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     :name: verplaats_2_VMN2
     ```
 
@@ -172,23 +147,17 @@ figclass: sticky-margin
     De verplaatsing ten gevolge van de puntlast van $44.8 \ \rm{kN}$ (waarbij beide vrijheidsgraden worden vastgehouden) geeft de volgende verplaatsing:
 
     ```{figure} ./theorie_data/verplaats_3.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     ```
 
     Waarvan de vervorming van $\rm{BC}$ kan worden beschreven met:
     
     :::::{grid}
-    :class-container: center-grid
 
     ::::{grid-item}
-    :columns: auto
 
     ```{figure-start} ./theorie_data/verplaats_3_VMN.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     :name: verplaats_3_VMN
     ```
 
@@ -207,9 +176,7 @@ figclass: sticky-margin
     We kiezen dus voor de verplaatsing $w_{\rm{B}}$ en de rotatie $\varphi_{\rm{B}}$ van knoop $\rm{B}$ als onafhankelijke vrijheidsgraden en splitsen de constructie in $\rm{B}$. De verplaatsingen van $\rm{B}$ staan vast met de vrijheidsgraden, en de andere delen worden daarvan gesplitst.
 
     ```{figure} ./theorie_data/splits.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     :figclass: sticky-margin
     ```
 
@@ -217,8 +184,7 @@ figclass: sticky-margin
 
 2. Bereken de krachten in de splitsing in termen van de onbekende vrijheidsgraden. Als je meerdere vrijheidsgraden hebt gedefinieerd, bereken dan de invloed van elke vrijheidsgraad los waarbij de andere vrijheidsgraden aan nul worden gesteld.
 
-    ::::::::{prf:example}
-    :nonumber: true
+    ::::::::{example}
     :label: verplaats_2_2
 
     Per vrijheidsgraad wordt de invloed op de snedekrachten in knoop $\rm{B}$ berekend.
@@ -236,9 +202,7 @@ figclass: sticky-margin
     Waarvan we het uitwendig moment en de oplegreactie nodig hebben als functie van de rotatie. In onze constructie komt dat overeen met het inwendige moment en de dwarskracht op dat uiteinde:
 
     ```{figure} ./theorie_data/VMN1_krachten.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     ```
 
     Hieruit volgt:
@@ -258,9 +222,7 @@ figclass: sticky-margin
     Waarvan we de beide oplegreacties bij $\rm{B}$ nodig hebben als functie van de verplaatsing. In onze constructie komt dat overeen met het inwendige moment en de dwarskracht op dat uiteinde:
 
     ```{figure} ./theorie_data/VMN2_krachten.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     ```
 
     Hieruit volgt:
@@ -280,9 +242,7 @@ figclass: sticky-margin
     Waarvan we het uitwendig moment en de oplegreactie nodig hebben als functie van de rotatie. In onze constructie komt dat overeen met het inwendige moment en de dwarskracht op dat uiteinde:
 
     ```{figure} ./theorie_data/VMN3_krachten.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     ```
 
     Hieruit volgt:
@@ -301,9 +261,7 @@ figclass: sticky-margin
     Waarvan we de beide oplegreacties bij $\rm{B}$ nodig hebben als functie van de verplaatsing. In onze constructie komt dat overeen met het inwendige moment en de dwarskracht op dat uiteinde:
 
     ```{figure} ./theorie_data/VMN4_krachten.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     ```
 
     Hieruit volgt:
@@ -322,9 +280,7 @@ figclass: sticky-margin
     Waarvan we de beide oplegreacties bij $\rm{B}$ nodig hebben als functie van de verplaatsing. In onze constructie komt dat overeen met het inwendige moment en de dwarskracht op dat uiteinde:
 
     ```{figure} ./theorie_data/VMN5_krachten.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     ```
 
     Hieruit volgt:
@@ -339,16 +295,13 @@ figclass: sticky-margin
 
 3. Gebruik evenwichtsvoorwaarden om de vrijheidsgraden op te lossen.
 
-    ::::::{prf:example}
-    :nonumber: true
+    ::::::{example}
     :label: verplaats_2_3
 
     Nu alle snedekrachten in $\rm{B}$ bekend zijn, kunnen we de evenwichtsvoorwaarden voor knoop $\rm{B}$ opstellen:
 
      ```{figure} ./theorie_data/evenwicht_B.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
-    :number:
     ```
 
     Dit geeft:
@@ -384,13 +337,10 @@ Dit onderwerp is in [les 13](https://collegerama.tudelft.nl/Mediasite/Channel/pu
 
 ## Extra opgaves
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 De opgaves van Hartsuijker en Welleman, en de tentamen van 2013 en 2016 zijn geen onderdeel van de CC BY licentie van dit boek. Op deze opgaves zijn alle rechten voorbehouden of geldt de licentie zoals genoemd op de betreffende websites.
 
-```
 ````
 
 - Opgaves 4.4 - 4.33, 4.35, 4.36 in hoofdstuk 4.5 van het boek Mechanica, Statisch onbepaalde constructies en bezwijkanalyse {cite:p}`Hartsuijker2016`. Er zijn helaas geen antwoorden beschikbaar. Je kan de constructies doorrekenen met MatrixFrame om je antwoorden te controleren.

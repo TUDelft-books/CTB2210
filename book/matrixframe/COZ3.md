@@ -1,10 +1,7 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [pagina over de krachtenmethode voor vakwerkconstructies](https://oit.tudelft.nl/CEG-mechanics-BSc/NL/statically_inderminate/force_method/extension.html) van {cite:ts}`CEG_mechanics_BSc`
 
-```
 ````
 
 # COZ opgave 2.7
@@ -21,8 +18,6 @@ Als je nog geen toegang hebt tot deze toets, registreer je dan via [deze link](h
 Gegeven is de volgende constructie:
 
 ```{figure-start} coz_data/constructie3.svg
-:align: center
-:number:
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_williot
 ```
@@ -34,49 +29,42 @@ $$0 < EA_{\rm{CD}}, EA_{\rm{BE}} \ll EI, EA_{\rm{ADE}}$$
 
 Los de krachtsverdeling en vervormingen op met MatrixFrame.
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is de verticale oplegreactie bij $\rm{B}$?
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 $75 \, \rm{kN}$ omhoog
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is de normaalkracht in $\rm{CD}$?
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 $22.5 \, \rm{kN}$
 
 ::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{exercise}
 
 Wat is de normaalkracht in $\rm{BE}$?
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 $-75 \, \rm{kN}$
 
 ::::
 
-::::{admonition} Uitwerking MatrixFramebestand
-:class: solution, dropdown
+::::{uitwerking} Uitwerking MatrixFramebestand
 
 Het bestand van dit voorbeeld is [hier](./coz_data/coz3.mxf) te downloaden.
 

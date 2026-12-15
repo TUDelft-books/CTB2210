@@ -3,27 +3,21 @@
 Gegeven is de volgende constructie:
 
 ```{figure} ./lesson_data/constructie1.svg
-:align: center
 :figclass: sticky-margin
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
 :::::{exercise}
-:nonumber: true
 
 Laat zien dat deze constructie inwendig tweedegraads statisch onbepaald is.
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De constructie is open, dus de inwendige graad is gelijk aan de uitwendige graad. De vormvaste scharnierende delen zijn de volgende:
 
 ```{figure} ./lesson_data/stat_bepaald.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -35,8 +29,6 @@ Er zijn dus $3 + 1 + 2 + 2 = 8$ onbekenden en $3 + 3 = 6$ evenwichtsvergelijking
 De inwendige graad van statische onbepaaldheid kan ook volledig worden berekend (zonder deze gelijk te stellen aan de uitwendige graad):
 
 ```{figure} ./lesson_data/inwendig.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -46,8 +38,7 @@ Er zijn $3 + 3 + 3 + 2 + 1 +  1 + 1 + 1 = 15$ onbekenden en $3 + 3 + 3 + 2 + 1 +
 
 ::::
 
-::::::{admonition} Veelgemaakte fouten
-:class: remark, dropdown
+::::::{veelgemaakte-fouten}
 
 **Statische bepaaldheid berekend met # oplegreacties - 3 evenwichtsvergelijkingen - # scharnieren**
 
@@ -58,8 +49,6 @@ Deze aanpak werkt niet in het algemeen, maar geeft in dit geval wel het juiste a
 Het element $\rm{BC}$ is een pendelstaaf, dus de inwendige krachten in dit element zijn uitsluitend normaalkrachten. Daarom kan het aantal onbekenden aan de uiteinden van dit element worden teruggebracht tot één per uiteinde. Voor het element geldt dan één evenwichtsvergelijking. Ook kan het aantal evenwichtsvergelijkingen voor de aangesloten elementen afnemen wanneer de inwendige statische onbepaaldheid wordt berekend. Een juiste aanpak is:
 
 ```{figure} ./lesson_data/pendelstaaf.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -68,7 +57,6 @@ Er zijn fouten gemaakt in het aantal onbekenden aan de aansluitingen $\rm{B}$ en
 ::::::
 
 :::::{exercise}
-:nonumber: true
 
 Geef vijf verschillende statisch bepaalde varianten van deze constructie voor het toepassen van de krachtmethode. Het maken van een identieke aanpassing op twee punten in hetzelfde element telt niet als een andere variant.
 
@@ -79,21 +67,17 @@ Voor elk van de varianten:
 
 :::::
 
-::::::{admonition} Uitwerking
-:class: solution, dropdown
+::::::{uitwerking}
 
 Bijvoorbeeld de volgende varianten:
 
 :::::{grid}
-:class-container: center-grid
 :gutter: 1
 
 ::::{grid-item-card}
 :columns: 6
 
 ```{figure} ./lesson_data/variant1.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -101,8 +85,6 @@ Deze variant vervormt als volgt t.g.v. de
 verdeelde belasting:
 
 ```{figure} ./lesson_data/variant1_def.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -114,8 +96,6 @@ En is dus geen mechanisme.
 :columns: 6
 
 ```{figure} ./lesson_data/variant2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -123,8 +103,6 @@ Deze variant vervormt als volgt t.g.v. de
 verdeelde belasting:
 
 ```{figure} ./lesson_data/variant2_def.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 :name: variant2_def
 ```
@@ -137,8 +115,6 @@ En is dus geen mechanisme.
 :columns: 6
 
 ```{figure} ./lesson_data/variant3.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -146,8 +122,6 @@ Deze variant vervormt als volgt t.g.v. de
 verdeelde belasting:
 
 ```{figure} ./lesson_data/variant3_def.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -159,8 +133,6 @@ En is dus geen mechanisme.
 :columns: 6
 
 ```{figure} ./lesson_data/variant4.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -168,8 +140,6 @@ Deze variant vervormt als volgt t.g.v. de
 verdeelde belasting:
 
 ```{figure} ./lesson_data/variant4_def.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -180,31 +150,25 @@ En is dus geen mechanisme.
 :::::
 ::::::
 
-::::::{admonition} Veelgemaakte fouten
-:class: remark, dropdown
+::::::{veelgemaakte-fouten}
 
 **Een mechanisme gemaakt**
 
 De scharnierende oplegging bij $\rm{B}$ vervangen door een horizontale roloplegging of de oplegging helemaal weggelaten. Dit is geen statisch bepaalde variant, omdat de constructie dan een mechanisme is:
 
 :::::{grid}
-:class-container: center-grid
 :gutter: 1
 
 ::::{grid-item-card}
 :columns: 6
 
 ```{figure} ./lesson_data/variant5.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
 Deze variant vervormt onder invloed van de statisch onbepaalde kracht als volgt:
 
 ```{figure} ./lesson_data/variant5_def.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -215,16 +179,12 @@ Deze variant vervormt onder invloed van de statisch onbepaalde kracht als volgt:
 
 
 ```{figure} ./lesson_data/variant6.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
 Deze variant vervormt onder invloed van de statisch onbepaalde kracht als volgt:
 
 ```{figure} ./lesson_data/variant6_def.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -239,9 +199,7 @@ Deze variant vervormt onder invloed van de statisch onbepaalde kracht als volgt:
 Gegeven de volgende constructie. Merk op dat de verticale roloplegging bij $\rm{C}$ is verwijderd.
 
 ```{figure-start} ./lesson_data/constructie2.svg
-:align: center
 :figclass: sticky-margin
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -253,20 +211,16 @@ Gegeven de volgende constructie. Merk op dat de verticale roloplegging bij $\rm{
 ```
 
 :::::{exercise}
-:nonumber: true
 
 Los je statisch onbepaalde kracht op met behulp van de krachtmethode op basis van een statisch bepaalde constructie naar keuze.
 
 :::::
 
-::::::{admonition} Uitwerking
-:class: solution, dropdown
+::::::{uitwerking}
 
 De constructie is eerstegraads statisch onbepaald. Deze zou als volgt kunnen worden aangepast:
 
 ```{figure} ./lesson_data/statisch_bepaald.svg
-:align: center
-:number:
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
@@ -277,8 +231,6 @@ De constructie is eerstegraads statisch onbepaald. Deze zou als volgt kunnen wor
 Een andere mogelijke oplossing is de constructie als volgt aan te passen:
 
 ```{figure} ./lesson_data/stat_bepaald_2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -289,14 +241,10 @@ Ook andere oplossingen zijn mogelijk.
 Dit geeft de volgende vervormingen:
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure} ./lesson_data/vervorming_1.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 :name: vervorming_1
 ```
@@ -304,11 +252,8 @@ Dit geeft de volgende vervormingen:
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure} ./lesson_data/vervorming_2.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 :name: vervorming_2
 ```
@@ -316,11 +261,8 @@ Dit geeft de volgende vervormingen:
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure} ./lesson_data/vervorming_3.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 :name: vervorming_3
 ```
@@ -336,8 +278,6 @@ $$ \varphi_{\rm{D}}^{\rm{AD}} = - \cfrac{M_{\rm{D}} \cdot 3}{3 \cdot 62720} = - 
 De zakking van $\rm{C}$ kan worden berekend met de verlenging van een starre staaf, daarvoor moet eerst de normaalkracht in $\rm{BC}$ worden berekend:
 
 ```{figure} ./lesson_data/VLS_CD.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -369,18 +309,15 @@ $$
 
 ::::::
 
-::::::{admonition} Veelgemaakte fouten
-:class: remark, dropdown
+::::::{veelgemaakte-fouten}
 
 **Verlenging van $\rm{BC}$ niet meegenomen**
 
 De verlenging van $\rm{BC}$ is niet meegenomen in de vervormingen, terwijl deze wel invloed heeft op de vormveranderingsvoorwaarde. Zoals in de onderstaande figuren te zien is, vergroot de verlenging van $\rm{BC}$ de rotatie bij $\rm{D}$.
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 :::{fetch} {ref}`vervorming_1`
 :::
@@ -388,7 +325,6 @@ De verlenging van $\rm{BC}$ is niet meegenomen in de vervormingen, terwijl deze 
 ::::
 
 ::::{grid-item}
-:columns: auto
 
 :::{fetch} {ref}`vervorming_2`
 :::
@@ -413,16 +349,12 @@ Met de krachtmethode is een statisch bepaalde constructie gemaakt, dus de vergee
 **Statisch bepaalde constructie die niet eenvoudig met vergeet-me-nietjes op te lossen is**
 
 ```{figure} ./lesson_data/variant7.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
 Deze variant vervormt onder invloed van de statisch onbepaalde kracht als volgt:
 
 ```{figure} ./lesson_data/variant7_def.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
 ```
 
@@ -431,7 +363,6 @@ Deze is niet eenvoudig met de vergeet-me-nietjes op te lossen.
 ::::::
 
 :::::{exercise}
-:nonumber: true
 
 Vanwege welke beperking(en) is het, voor de matrixmethode zoals die in deze cursus is behandeld, niet mogelijk om de matrixmethode toe te passen op deze constructie. Ter informatie, de matrixmethode in deze cursus was gebaseerd op deze enkele stijfheidsmatrix:
 
@@ -441,8 +372,7 @@ $$
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De constructie heeft:
 
@@ -454,8 +384,7 @@ Welke allemaal niet meegenomen worden in de elementsstijfheidsmatrix zoals die i
 
 ::::
 
-::::::{admonition} Veelgemaakte fouten
-:class: remark, dropdown
+::::::{veelgemaakte-fouten}
 
 **Numerieke waarden van de stijfheden ontbreken**
 

@@ -4,9 +4,7 @@ Gegeven is de volgende constructie:
 
 ```{figure} lesoefeningen_data/structure_1.svg
 ---
-align: center
 figclass: sticky-margin
-number:
 source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrixframe
 ---
 
@@ -14,10 +12,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 Bepaal de oplegreacties en het krachtsverloop in de constructie met MatrixFrame.
 
-::::{question} Opgave
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-multiple-choice}
 :showanswer:
 
 Voer de geometrie in en ga verder met de profielgegevens. Welke profielgegeven vul je in om tot het juiste antwoord te komen?
@@ -32,19 +27,13 @@ Voer de geometrie in en ga verder met de profielgegevens. Welke profielgegeven v
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Je kan zelf wat verzinnen omdat de constructie statisch bepaald is. De oplegreacties en krachtsverdeling zijn onafhankelijk van de stijfheidsgegevens van de constructie. Er zijn wel profielgegevens nodig om voor de berekening, maar deze kunnen willekeurig zijn.
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -63,8 +52,7 @@ M[1]
 
 ::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 - Rondom A moeten de staven star verbonden worden, dus daar zijn geen scharnierende aansluitingen nodig.
 - Rondom B moeten de twee staven scharnierend aan elkaar verbonden worden. Dat kan met een scharnierende aansluiting op één uiteinde of op alle twee de uiteindes.
@@ -73,12 +61,7 @@ M[1]
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -95,13 +78,10 @@ MAP[59.72;1]
 
 ::::
 
-::::{admonition} Oplossing
-:class: solution, dropdown
+::::{antwoord}
 
 ```{figure} lesoefeningen_data/image.png
 ---
-align: center
-number:
 source: screenshot MatrixFrame
 ---
 
@@ -109,8 +89,6 @@ source: screenshot MatrixFrame
 
 ```{figure} lesoefeningen_data/image_1.png
 ---
-align: center
-number:
 source: screenshot MatrixFrame
 ---
 
@@ -118,8 +96,6 @@ source: screenshot MatrixFrame
 
 ```{figure} lesoefeningen_data/image_2.png
 ---
-align: center
-number:
 source: screenshot MatrixFrame
 ---
 
@@ -127,8 +103,7 @@ source: screenshot MatrixFrame
 
 ::::
 
-::::{admonition} Uitwerking MatrixFramebestand
-:class: solution, dropdown
+::::{uitwerking} Uitwerking MatrixFramebestand
 
 Het bestand van dit voorbeeld is [hier](./lesoefeningen_data/lesoefening_1.mxf) te downloaden.
 

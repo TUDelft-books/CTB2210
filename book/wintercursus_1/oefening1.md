@@ -1,11 +1,8 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
+````{bronvermelding}
 
 Deze oefening is aangepast de [les van 19 oktober](https://oit.tudelft.nl/CT1000/2025/week_7/session_1/intro.html) van {cite:ts}`CT1000`
 
 
-```
 ````
 
 # Begeleide oefening 1: Krachtenmethode
@@ -13,18 +10,12 @@ Deze oefening is aangepast de [les van 19 oktober](https://oit.tudelft.nl/CT1000
 Gegeven is de volgende constructie:
 
 ```{figure} ./lesoefening1_data/constructie.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 :figclass: sticky-margin
 ```
 
-::::{question} Opgave
-:type: multiple-choice
+::::{question-multiple-choice}
 :variant: single-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 
 Is de graad van uitwendige statisch onbepaaldheid gelijk aan de graad inwendige statisch onbepaaldheid?
@@ -40,12 +31,7 @@ Is de graad van uitwendige statisch onbepaaldheid gelijk aan de graad inwendige 
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -60,12 +46,7 @@ Er zijn {gap} onbekende oplegreacties en {gap} onbekende verbindingskrachten. Da
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -78,12 +59,7 @@ Er zijn {gap} evenwichtsvergelijkingen
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -96,11 +72,8 @@ De constructie is {gap}ste/de graads uitwendig statisch onbepaald
 
 ::::
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: multiple-select
-:admonition:
-:class: exercise
-:nocaption:
 :showanswer:
 :columns: 1 2 3 3
 
@@ -108,62 +81,46 @@ Welke van de volgende is geen optie om de constructie statisch bepaald te maken 
 ---
 [ ]
 ```{figure} ./lesoefening1_data/optie1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 :class: no-zoomies
 ```
 > Dit is een statisch bepaalde constructie
 [x] 
 ```{figure} ./lesoefening1_data/optie2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 :class: no-zoomies
 ```
 [ ] 
 ```{figure} ./lesoefening1_data/optie3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 :class: no-zoomies
 ```
 > Dit is een statisch bepaalde constructie
 [x] 
 ```{figure} ./lesoefening1_data/optie4.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 :class: no-zoomies
 ```
 [x] 
 ```{figure} ./lesoefening1_data/optie5.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 :class: no-zoomies
 ```
 [ ] 
 ```{figure} ./lesoefening1_data/optie6.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 :class: no-zoomies
 ```
 > Dit is een statisch bepaalde constructie
 [ ] 
 ```{figure} ./lesoefening1_data/optie7.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 :class: no-zoomies
 ```
 > Dit is een statisch bepaalde constructie
 [x] 
 ```{figure} ./lesoefening1_data/optie8.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 :class: no-zoomies
 ```
 ---
@@ -178,9 +135,7 @@ Welke van de volgende is geen optie om de constructie statisch bepaald te maken 
 Er wordt gekozen voor het volgende statisch bepaalde systeem:
 
 ```{figure-start} ./lesoefening1_data/statisch_onbepaald_krachtenmethode.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 :figclass: sticky-margin
 ```
 
@@ -190,12 +145,7 @@ Er wordt gekozen voor het volgende statisch bepaalde systeem:
 ```{figure-end}
 ```
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -213,15 +163,12 @@ M[0]
 
 ::::
 
-:::::::{admonition} Uitwerking
-:class: solution, dropdown
+:::::::{uitwerking}
 
 Het moment in $\rm{B}$ kan worden gevonden met behulp van evenwicht:
 
 ```{figure} lesoefening1_data/MB.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 ```
 
 $$
@@ -231,9 +178,7 @@ $$
 Met vergeet-me-nietjes kan de rotatie van $\rm{B}$ worden gevonden:
 
 ```{figure} lesoefening1_data/AB.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 ```
 
 $$
@@ -243,9 +188,7 @@ $$
 De verplaatsing van $\rm{C}$ kan worden gevonden door de rotatie van $\rm{B}$ over de lengte van ligger $\rm{BC}$ door te trekken en daar nog extra doorbuiging door een vergeet-me-nietje bij op te tellen:
 
 ```{figure} lesoefening1_data/BCw.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 ```
 
 $$
@@ -255,9 +198,7 @@ $$
 Voor het andere deel kan de verplaatsing van $\rm{C}$ worden gevonden met behulp van de relaties voor een staaf onder trek:
 
 ```{figure} lesoefening1_data/CD.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_2
-:number:
 ```
 
 $$
@@ -266,12 +207,7 @@ $$
 
 :::::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 :showanswer:
 
 ---
@@ -285,8 +221,7 @@ $N_{\rm{BC}}= $ {gap} $\rm{kN}$
 
 ::::
 
-:::::::{admonition} Uitwerking
-:class: solution, dropdown
+:::::::{uitwerking}
 
 $$
 \begin{align*}
