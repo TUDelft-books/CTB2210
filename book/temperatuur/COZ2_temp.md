@@ -35,16 +35,6 @@ Bepaal de verplaatsing van $\rm{D}$ enkel ten gevolge van de puntlast.
 
 ::::
 
-% solution_start
-
-::::{antwoord}
-
-- $ \cfrac{\sqrt{5} \cdot 100}{12} \approx 18.6 \ \rm{mm} $ (→)
-- Geen verticale verplaatsing
-
-::::
-
-% solution_end
 
 ::::{exercise}
 
@@ -52,12 +42,3 @@ Bepaal de verplaatsing van $\rm{D}$ enkel ten gevolge van de temperatuurverander
 
 ::::
 
-% solution_start
-
-::::{antwoord}
-
-- Geen horizontale verplaatsing
-- $2 \cdot \sqrt{5} +  5.25\approx 9.72 \ \rm{mm} $ ↑
-
-::::
-% solution_end
