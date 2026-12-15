@@ -1,6 +1,6 @@
 teachbooks #BUMP
 
-git+https://github.com/TeachBooks/TeachBooks-Favourites@all_authors #BUMP15-12
+git+https://github.com/TeachBooks/TeachBooks-Favourites@all_authors #BUMP15-12_2
 
 sphinx-tudelft-theme
 sphinx-apa-references
