@@ -21,9 +21,10 @@ Welke van de volgende constructies is GEEN geldig model om met behulp van de kra
 Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in deze figuren maar de afwezigheden zijn geen reden om de modellen af te wijzen.
 
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -33,6 +34,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -42,6 +44,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant3.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -51,6 +54,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant4.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -60,6 +64,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant5.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -76,9 +81,10 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 
 De volgende varianten zijn mechanismes:
 
-:::::::{grid}
+:::::::{grid-center}
 
 ::::::{grid-item-card}
+:columns: auto
 
 :::{fetch} {numref}`variant1`
 :::
@@ -93,6 +99,7 @@ Die als volgt kan vervormen:
 ::::::
 
 ::::::{grid-item-card}
+:columns: auto
 
 :::{fetch} {numref}`variant2`
 :::
@@ -153,9 +160,10 @@ Welke van de volgende constructies is een geldig model om met behulp van de krac
 
 Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in deze figuren maar de afwezigheden zijn geen reden om de modellen af te wijzen.
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -165,6 +173,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -174,6 +183,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_3.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -183,6 +193,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_4.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -192,6 +203,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_5.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -201,6 +213,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_6.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -210,6 +223,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_7.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -219,6 +233,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_8.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -228,6 +243,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant2_9.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -244,9 +260,10 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 
 De volgende varianten zijn mechanismes:
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item-card}
+:columns: auto
 
 :::{fetch} {numref}`variant2_5`
 :::
@@ -260,6 +277,7 @@ Die als volgt kan vervormen:
 ::::
 
 ::::{grid-item-card}
+:columns: auto
 
 :::{fetch} {numref}`variant2_9`
 :::
@@ -335,9 +353,10 @@ Welke van de volgende constructies is een geldig model om met behulp van de krac
 
 Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in deze figuren maar de afwezigheden zijn geen reden om de modellen af te wijzen.
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant3_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -347,6 +366,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant3_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -356,6 +376,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant3_3.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -365,6 +386,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant3_4.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -374,6 +396,7 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/variant3_5.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -390,9 +413,10 @@ Vormveranderingsvoorwaardes en statisch onbepaalde krachten zijn niet getoond in
 
 De volgende varianten zijn mechanismes:
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item-card}
+:columns: auto
 
 :::{fetch} {numref}`variant3_2`
 :::
@@ -406,6 +430,7 @@ Die als volgt kan vervormen:
 ::::
 
 ::::{grid-item-card}
+:columns: auto
 
 :::{fetch} {numref}`variant3_3`
 :::
@@ -467,9 +492,10 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
 Waarvan de vervormingen getekend kunnen worden:
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/vervormingen_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald
@@ -478,6 +504,7 @@ Waarvan de vervormingen getekend kunnen worden:
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure}  ./TOZ_data/vervormingen_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/TOZ_statisch_onbepaald

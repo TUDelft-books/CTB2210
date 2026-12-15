@@ -11,9 +11,10 @@ In dit vak beperken we ons tot de toepassing van de matrixmethode op constructie
 
 Het eerste verschil van de matrixmethode met de verplaatsingenmethode is het aantal vrijheidsgraden. Waar bij de verplaatsingenmethode slechts enkele vrijheidsgraden worden gekozen, worden bij de matrixmethode de rotaties van alle knopen als vrijheidsgraden gekozen. Daarbij worden alle rotaties en momenten in dezelfde richting genomen.
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure-start} ./theorie_data/verplaats.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrix
@@ -27,6 +28,7 @@ Verplaatsingenmethode
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure-start} ./theorie_data/matrixmethode.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/matrix

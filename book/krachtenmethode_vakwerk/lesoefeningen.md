@@ -216,9 +216,10 @@ Schets de vervormde statisch onbepaalde constructie onder invloed van de $26 \, 
 ---
 =
 
-::::{grid} 2
+::::{grid-center} 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./lesoefeningen_data/optie_8.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_vakwerk

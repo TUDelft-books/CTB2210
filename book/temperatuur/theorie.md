@@ -96,9 +96,10 @@ Voor dit systeem krijgen we met een koppel (↻) op het uiteinde van de balk dez
 
 Nu kunnen we verder met de krachtenmethode zoals we die gewend zijn. De verplaatsingen van de krachten kunnen we eerst schetsen:
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure} ./theorie_data/verplaats_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
@@ -107,6 +108,7 @@ Nu kunnen we verder met de krachtenmethode zoals we die gewend zijn. De verplaat
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure} ./theorie_data/verplaats_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
@@ -128,9 +130,10 @@ B_{\rm{v}} &= 1.5 \ \rm{kN}
 
 De momentenlijn en verplaatsingen kunnen nu gevonden worden. Voor de momentenlijn dient de kinematisch equivalente belasting van $6 \ \rm{kNm}$ niet te worden meegenomen, maar voor de verplaatsingen wel. Dit geeft:
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure} theorie_data/M-line.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
@@ -139,6 +142,7 @@ De momentenlijn en verplaatsingen kunnen nu gevonden worden. Voor de momentenlij
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure} theorie_data/disp_total.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid

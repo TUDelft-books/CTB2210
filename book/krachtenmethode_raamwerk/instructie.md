@@ -147,9 +147,10 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     ``````{tab-item} Horizontale oplegging bij $\rm{B}$ loslaten en scharnier toevoegen in $\rm{B}$
     :sync: keyraam_1
     
-    :::::{grid}
+    :::::{grid-center}
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie_1_verplaatsingen_1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
@@ -157,6 +158,7 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     ::::
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie_1_verplaatsingen_2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
@@ -172,9 +174,10 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     ``````{tab-item} Horizontale oplegging bij $\rm{B}$ en $\rm{C}$ loslaten
     :sync: keyraam_2
 
-    :::::{grid}
+    :::::{grid-center}
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie_2_verplaatsingen_1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
@@ -182,6 +185,7 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     ::::
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie_2_verplaatsingen_2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
@@ -198,9 +202,10 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     ``````{tab-item} Horizontale en verticale oplegging bij $\rm{A}$ loslaten
     :sync: keyraam_3
 
-    :::::{grid}
+    :::::{grid-center}
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie_3_verplaatsingen_1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
@@ -208,6 +213,7 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     ::::
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie_3_verplaatsingen_2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
@@ -222,9 +228,10 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     ``````{tab-item} Horizontale oplegging bij $\rm{A}$ loslaten en scharnier toevoegen in $\rm{B}$
     :sync: keyraam_4
 
-    :::::{grid}
+    :::::{grid-center}
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie_4_verplaatsingen_1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2
@@ -232,6 +239,7 @@ $$EI = 5 \ \rm{MNm^2}, EA >> EI$$
     ::::
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie_4_verplaatsingen_2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_2

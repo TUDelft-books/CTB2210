@@ -63,9 +63,10 @@ figclass: sticky-margin
 
     Welke kan worden beschreven met:
 
-    :::::{grid}
+    :::::{grid-center}
 
     ::::{grid-item}
+    :columns: auto
     
     ```{figure-start} ./theorie_data/verplaats_1_VMN1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
@@ -80,6 +81,7 @@ figclass: sticky-margin
     ::::
 
     ::::{grid-item}
+    :columns: auto
     
     ```{figure-start} ./theorie_data/verplaats_1_VMN2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
@@ -108,9 +110,10 @@ figclass: sticky-margin
 
     Welke kan worden beschreven met:
 
-    :::::{grid}
+    :::::{grid-center}
 
     ::::{grid-item}
+    :columns: auto
     
     ```{figure-start} ./theorie_data/verplaats_2_VMN1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
@@ -125,6 +128,7 @@ figclass: sticky-margin
     ::::
 
     ::::{grid-item}
+    :columns: auto
     
     ```{figure-start} ./theorie_data/verplaats_2_VMN2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden
@@ -153,9 +157,10 @@ figclass: sticky-margin
 
     Waarvan de vervorming van $\rm{BC}$ kan worden beschreven met:
     
-    :::::{grid}
+    :::::{grid-center}
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure-start} ./theorie_data/verplaats_3_VMN.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/verplaatsingenmethode_vrijheidsgraden

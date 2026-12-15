@@ -71,7 +71,7 @@ Voor elk van de varianten:
 
 Bijvoorbeeld de volgende varianten:
 
-:::::{grid}
+:::::{grid-center}
 :gutter: 1
 
 ::::{grid-item-card}
@@ -156,7 +156,7 @@ En is dus geen mechanisme.
 
 De scharnierende oplegging bij $\rm{B}$ vervangen door een horizontale roloplegging of de oplegging helemaal weggelaten. Dit is geen statisch bepaalde variant, omdat de constructie dan een mechanisme is:
 
-:::::{grid}
+:::::{grid-center}
 :gutter: 1
 
 ::::{grid-item-card}
@@ -240,9 +240,10 @@ Ook andere oplossingen zijn mogelijk.
 
 Dit geeft de volgende vervormingen:
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure} ./lesson_data/vervorming_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
@@ -252,6 +253,7 @@ Dit geeft de volgende vervormingen:
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure} ./lesson_data/vervorming_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
@@ -261,6 +263,7 @@ Dit geeft de volgende vervormingen:
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure} ./lesson_data/vervorming_3.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_stat_onb
@@ -315,9 +318,10 @@ $$
 
 De verlenging van $\rm{BC}$ is niet meegenomen in de vervormingen, terwijl deze wel invloed heeft op de vormveranderingsvoorwaarde. Zoals in de onderstaande figuren te zien is, vergroot de verlenging van $\rm{BC}$ de rotatie bij $\rm{D}$.
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item}
+:columns: auto
 
 :::{fetch} {ref}`vervorming_1`
 :::
@@ -325,6 +329,7 @@ De verlenging van $\rm{BC}$ is niet meegenomen in de vervormingen, terwijl deze 
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 :::{fetch} {ref}`vervorming_2`
 :::

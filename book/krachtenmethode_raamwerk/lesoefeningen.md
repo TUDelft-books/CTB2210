@@ -21,9 +21,10 @@ Gegeven is de volgende 1ste graads statisch onbepaalde constructie:
 
 Gegeven zijn de volgende statisch bepaalde systeem.
 
-`````{grid} 2
+`````{grid-center} 2
 
 ````{grid-item}
+:columns: auto
 
 ```{figure} ./lesoefeningen_data/statisch_bepaald_systeem_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/krachtenmethode_raamwerk_3

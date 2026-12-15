@@ -12,9 +12,10 @@ De krachtenmethode is een aanpak om statisch onbepaalde constructies door te rek
     ```````{tab-set}
     ``````{tab-item} Weghalen oplegging
 
-    `````{grid} 2
+    `````{grid-center} 2
 
     ````{grid-item}
+    :columns: auto
 
     ```{figure} theorie_data/aanpas_1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
@@ -41,9 +42,10 @@ De krachtenmethode is een aanpak om statisch onbepaalde constructies door te rek
     ``````
     ``````{tab-item} Splitsen constructie bij pendelstaven
 
-    `````{grid} 2
+    `````{grid-center} 2
 
     ````{grid-item}
+    :columns: auto
 
     ```{figure} theorie_data/aanpas_2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
@@ -65,9 +67,10 @@ De krachtenmethode is een aanpak om statisch onbepaalde constructies door te rek
     `````
     ``````
     ``````{tab-item} Toevoegen scharnieren
-    `````{grid} 2
+    `````{grid-center} 2
 
     ````{grid-item}
+    :columns: auto
 
     ```{figure} theorie_data/aanpas_3.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
@@ -150,9 +153,10 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
     Er zijn hier enkele opties, waarvan er enkele hieronder worden getoond:
 
-    ::::{grid} 3
+    ::::{grid-center} 3
 
     :::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
@@ -161,6 +165,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     :::
 
     :::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
@@ -169,6 +174,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     :::
 
     :::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie3.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
@@ -180,9 +186,10 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
     De mogelijke vervormingen van elke constructie kunnen geschetst worden.
     
-    ::::{grid} 3
+    ::::{grid-center} 3
 
     :::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/verpl_2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
@@ -191,6 +198,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     :::
 
     :::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie2_verpl.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
@@ -199,6 +207,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     :::
 
     :::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/optie3_verpl.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/krachtenmethode_rek
@@ -234,7 +243,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
     Zonder een berekening te maken kunnen we voor de afzonderlijke krachten de verplaatsingen schetsen:
 
-    ::::{grid} 2
+    ::::{grid-center} 2
 
     :::{grid-item}
 

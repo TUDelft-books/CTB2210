@@ -61,9 +61,10 @@ We behandelen beide aanpakken op de volgende constructie:
 
     Met behulp van vergeet-me-nietjes kunnen de rotaties worden gevonden ten gevolge van de momenten en verdeelde belasting.
 
-    :::::{grid}
+    :::::{grid-center}
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/verplaatsing_5.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
@@ -72,6 +73,7 @@ We behandelen beide aanpakken op de volgende constructie:
     ::::
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/verplaatsing_6.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid

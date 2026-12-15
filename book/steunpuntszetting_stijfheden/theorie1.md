@@ -70,9 +70,10 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 
     Met behulp van vergeet-me-nietjes kunnen de rotaties worden gevonden ten gevolge van de momenten en verdeelde belasting. De staaf roteert ook nog als geheel, deze rotatie moet ook worden meegenomen. 
 
-    :::::{grid}
+    :::::{grid-center}
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/verplaatsing_1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
@@ -81,6 +82,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     ::::
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/verplaatsing_2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
@@ -88,6 +90,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     ::::
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/verplaatsing_3.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid
@@ -95,6 +98,7 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
     ::::
 
     ::::{grid-item}
+    :columns: auto
 
     ```{figure} ./theorie_data/verplaatsing_4.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/steunpunt_temp_stijfheid

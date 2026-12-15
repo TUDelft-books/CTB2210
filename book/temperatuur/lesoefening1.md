@@ -72,9 +72,10 @@ Teken de vervormde constructie ten gevolge van afzonderlijk de verdeelde belasti
 ---
 =
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure} intro_data//verplaats_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur2
@@ -83,6 +84,7 @@ Teken de vervormde constructie ten gevolge van afzonderlijk de verdeelde belasti
 ::::
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure} intro_data/verplaats_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/temperatuur2
