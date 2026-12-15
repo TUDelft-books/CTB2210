@@ -135,6 +135,10 @@ sphinx:                                              # Options passed on to the 
         base: grid-item
         options:
           columns: auto
+      grid-item-card:
+        base: grid-item-card
+        options:
+          columns: auto
       grid:
         base: grid
         options:

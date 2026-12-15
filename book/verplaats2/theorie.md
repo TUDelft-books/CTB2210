@@ -53,6 +53,7 @@ figclass: sticky-margin
     :gutter: 1
 
     ::::::{grid-item-card} De rotatie van $\rm{B}$
+    :columns: 12
     
     De rotatie van $\rm{B}$ (waarbij we de verplaatsing van $\rm{B}$ niet meenemen) geeft de volgende verplaatsing:
 
@@ -193,6 +194,7 @@ figclass: sticky-margin
     :gutter: 1
 
     ::::::{grid-item-card} De rotatie van $\rm{B}$ op gedeelte $\rm{AB}$
+    :columns: 12
 
     Allereerst wordt de invloed van de rotatie $\varphi_{\rm{B}}$ op gedeelte $\rm{AB}$ bekeken. Daarvoor geldt het volgende vergeet-me-nietje:
 
@@ -213,6 +215,7 @@ figclass: sticky-margin
     ::::::
 
     ::::::{grid-item-card} De verplaatsing van $\rm{B}$ op gedeelte $\rm{AB}$.
+    :columns: 12
 
     Vervolgens wordt de invloed van de verplaatsing $w_{\rm{B}}$ op gedeelte $\rm{AB}$ bekeken. Daarvoor geldt het volgende vergeet-me-nietje:
       
@@ -233,6 +236,7 @@ figclass: sticky-margin
     ::::::
 
     ::::::{grid-item-card} De rotatie van $\rm{B}$ op gedeelte $\rm{BC}$
+    :columns: 12
 
     Aan de rechterkant beginnen we met de invloed van de rotatie $\varphi_{\rm{B}}$ op gedeelte $\rm{BC}$. Daarvoor geldt het volgende vergeet-me-nietje:
       
@@ -252,6 +256,7 @@ figclass: sticky-margin
     ::::::
     
     ::::::{grid-item-card} De verplaatsing van $\rm{B}$ op gedeelte $\rm{AB}$
+    :columns: 12
 
     Ten derde wordt de invloed van de verplaatsing $w_{\rm{B}}$ op gedeelte $\rm{AB}$ bekeken. Daarvoor geldt het volgende vergeet-me-nietje, leidend tot snedekrachten in de getoonde richting:
 
@@ -271,6 +276,7 @@ figclass: sticky-margin
     ::::::
 
     ::::::{grid-item-card} De invloed van $44.8 \ \rm{kN}$ op gedeelte $\rm{BC}$
+    :columns: 12
 
     Tot slot moet ook nog de invloed van de puntlast van $44.8 \ \rm{kN}$ op gedeelte $\rm{BC}$ worden meegenomen:
 

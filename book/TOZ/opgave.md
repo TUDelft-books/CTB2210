@@ -79,7 +79,6 @@ De volgende varianten zijn mechanismes:
 :::::::{grid}
 
 ::::::{grid-item-card}
-:columns: auto
 
 :::{fetch} {numref}`variant1`
 :::
@@ -94,7 +93,6 @@ Die als volgt kan vervormen:
 ::::::
 
 ::::::{grid-item-card}
-:columns: auto
 
 :::{fetch} {numref}`variant2`
 :::
@@ -249,7 +247,6 @@ De volgende varianten zijn mechanismes:
 :::::{grid}
 
 ::::{grid-item-card}
-:columns: auto
 
 :::{fetch} {numref}`variant2_5`
 :::
@@ -263,7 +260,6 @@ Die als volgt kan vervormen:
 ::::
 
 ::::{grid-item-card}
-:columns: auto
 
 :::{fetch} {numref}`variant2_9`
 :::
@@ -397,7 +393,6 @@ De volgende varianten zijn mechanismes:
 :::::{grid}
 
 ::::{grid-item-card}
-:columns: auto
 
 :::{fetch} {numref}`variant3_2`
 :::
@@ -411,7 +406,6 @@ Die als volgt kan vervormen:
 ::::
 
 ::::{grid-item-card}
-:columns: auto
 
 :::{fetch} {numref}`variant3_3`
 :::
