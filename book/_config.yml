@@ -71,6 +71,9 @@ sphinx:                                              # Options passed on to the 
     git_author_exclude:
       - copilot-swe-agent[bot]
       - github-actions[bot]
+    git_exclude_commits:
+      - 6fc025c45505f8e8c18c26f936415dac1b62ccb9
+      - 12913459cce83c0470cc936e06c28891f184f88c
     todo_include_todos: true
     katex_prerender: true
     katex_inherit_font: true
