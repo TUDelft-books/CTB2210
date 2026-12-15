@@ -121,15 +121,6 @@ $$\varphi_{\rm{C}} = \cfrac{M_{\rm{AC}} \cdot 5}{4 \cdot 320000} \to M_{\rm{AC}}
 
 ::::
 
-:::::{exercise}
-
-Los $\varphi_{\rm{C}}$ op als functie van $n$.
-
-```{h5p} https://tudelft.h5p.com/content/1292772355640589157/embed
-```
-
-:::::
-
 ::::{question-short-answer}
 :showanswer:
 
