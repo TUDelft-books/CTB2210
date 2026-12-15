@@ -192,7 +192,7 @@ De verplaatsing van $\rm{C}$ kan worden gevonden door de rotatie van $\rm{B}$ ov
 ```
 
 $$
-w_{\rm{C}}^{\rm{BC}} = -\varphi_{\rm{B}} \cdot 3 + \cfrac{N_{\rm{CD}} \cdot 3^3}{3 \cdot 42000} = \cfrac{-9}{500} + \cfrac{1}{2000} \cdot N_{\rm{CD}} = -0.018 + 5 \cdot 10^{-4} \cdot N_{\rm{CD}}
+w_{\rm{C}}^{\rm{BC}} = -\varphi_{\rm{B}} \cdot 3 + \cfrac{N_{\rm{CD}} \cdot 3^3}{3 \cdot 42000} = \cfrac{-9}{500} + \cfrac{1}{3500} \cdot N_{\rm{CD}} + \cfrac{3}{14000} \cdot N_{\rm{CD}} = -0.018 + 5 \cdot 10^{-4} \cdot N_{\rm{CD}}
 $$
 
 Voor het andere deel kan de verplaatsing van $\rm{C}$ worden gevonden met behulp van de relaties voor een staaf onder trek:
