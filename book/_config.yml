@@ -132,9 +132,10 @@ sphinx:                                              # Options passed on to the 
         options:
           nonumber: true
       assumption:
-        base: "prf:assumption"
+        base: admonition
+        argument: Aanname
         options:
-          nonumber: true
+          class: assumption
       grid-center:
         base: grid
         options:
