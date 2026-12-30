@@ -3,11 +3,11 @@
 
 Je kunt naar dit boek verwijzen als:
 
-> Tom van Woudenberg van de Technische Universiteit Delft (2026) _CTB2210 - Constructiemechanica 3_. https://oit.tudelft.nl/CTB2210. Bronbestanden op https://github.com/TUDelft-books/CTB2210. CC BY 4.0.
+> Tom van Woudenberg - Verhoef van de Technische Universiteit Delft (2026) _CTB2210 - Constructiemechanica 3_. https://oit.tudelft.nl/CTB2210. Bronbestanden op https://github.com/TUDelft-books/CTB2210. CC BY 4.0.
 
 Je kunt naar individuele hoofdstukken of pagina's binnen dit boek verwijzen als:
 
-> `<Titel van Hoofdstuk of Pagina>`. in Tom van Woudenberg van de Technische Universiteit Delft (2026) _CTB2210 - Constructiemechanica 3_. `<url naar specifieke pagina op de boekwebsite>`. Bronbestanden op `<link naar specifieke commit / bestand in github repo>`. CC BY 4.0.
+> `<Titel van Hoofdstuk of Pagina>`. in Tom van Woudenberg - Verhoef van de Technische Universiteit Delft (2026) _CTB2210 - Constructiemechanica 3_. `<url naar specifieke pagina op de boekwebsite>`. Bronbestanden op `<link naar specifieke commit / bestand in github repo>`. CC BY 4.0.
 
 We verwachten dat de inhoud van dit boek aanzienlijk zal veranderen gedurende de duur van het vak. Daarnaast zal per jaar de inhoud drastischer worden aangepast. Daarom raden we aan om direct de broncode te gebruiken met de bovenstaande referentie naar de GitHub-repository, inclusief datum en bestandsnaam.
 
@@ -24,7 +24,7 @@ Dit boek is [CC BY 4.0 gelicenseerd](https://creativecommons.org/licenses/by/4.0
 (editor)=
 ## Over de auteur 👨‍🏫
 
-### Tom van Woudenberg
+### Tom van Woudenberg - Verhoef
 
 ```{figure} figures/Tom.jpg
 :width: 300px
